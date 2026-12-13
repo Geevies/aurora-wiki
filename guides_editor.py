@@ -7,6 +7,7 @@ import re
 import subprocess
 from html import escape
 from pathlib import Path
+from uuid import uuid4
 
 import nh3
 from bs4 import BeautifulSoup, Tag
@@ -131,7 +132,8 @@ def section_blocks(nodes):
     return parts
 
 
-def render(docs, edits, imported):
+def render(docs, state, imported):
+    edits = state.get("sections", state)
     parts = article_sections(imported)
     sections = {section_id: html for section_id, html in parts if section_id}
     if not sections:
@@ -145,7 +147,7 @@ def render(docs, edits, imported):
         f'<div data-guides-section="{escape(section_id)}">{edits.get(section_id, {}).get("html", html)}</div>' if section_id else html
         for section_id, html in parts
     )
-    revision = digest(encode([imported, edits]))
+    revision = digest(encode([imported, state]))
     page = docs / PAGE
     source = page.read_text(encoding="utf-8")
     source = EDITOR_BLOCK.sub("", EDITOR_ASSETS.sub("", source))
@@ -173,17 +175,19 @@ def rollback(ref):
     if not isinstance(ref, str) or not re.fullmatch(r"[0-9a-f]{40}", ref):
         raise ValueError("Select an existing revision or the original import.")
     subprocess.run(["git", "merge-base", "--is-ancestor", ref, "HEAD"], check=True)
-    return json.loads(subprocess.check_output(["git", "show", f"{ref}:{EDITS.as_posix()}"], encoding="utf-8"))
+    state = json.loads(subprocess.check_output(["git", "show", f"{ref}:{EDITS.as_posix()}"], encoding="utf-8"))
+    return state.get("sections", state)
 
 
 def publish(docs, request):
     imported = read_json(docs / IMPORT)
-    edits = read_json(EDITS)
-    if not isinstance(request, dict) or request.get("base") != digest(encode([imported, edits])):
+    state = read_json(EDITS)
+    if not isinstance(request, dict) or request.get("base") != digest(encode([imported, state])):
         raise ValueError("Guides changed since you opened the editor. Reload before publishing.")
     if set(request) == {"base", "restore"}:
         edits = rollback(request["restore"])
     elif set(request) == {"base", "section", "html"}:
+        edits = state.get("sections", state)
         sections = {section_id: html for section_id, html in article_sections(imported) if section_id}
         section_id = request["section"]
         if not isinstance(section_id, str) or section_id not in sections:
@@ -191,8 +195,11 @@ def publish(docs, request):
         edits[section_id] = {"import": digest(sections[section_id]), "html": clean_section(request["html"])}
     else:
         raise ValueError("Paste the publish request copied from the Guides editor.")
-    render(docs, edits, imported)
-    EDITS.write_text(encode(edits), encoding="utf-8", newline="\n")
+    # Restoring content still creates a new revision. A draft prepared before
+    # a publish and rollback must be reviewed again before it can overwrite it.
+    state = {"revision": uuid4().hex, "sections": edits}
+    render(docs, state, imported)
+    EDITS.write_text(encode(state), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

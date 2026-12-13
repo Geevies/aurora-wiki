@@ -39,11 +39,12 @@ jobs:
           python -m pip install -r requirements.txt
           printf '%s' "$PUBLISH_REQUEST" > "$RUNNER_TEMP/guides-request.json"
           python guides_editor.py publish --request "$RUNNER_TEMP/guides-request.json"
+          operation=$(python -c 'import json, sys; print("Restore" if "restore" in json.load(open(sys.argv[1])) else "Publish")' "$RUNNER_TEMP/guides-request.json")
           git add -- edits/guides.json docs/pages/guides-572cd72feb9a.html
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m "Publish Guides revision by $EDITOR_LOGIN"
+            git commit -m "$operation Guides revision by $EDITOR_LOGIN"
             git push origin HEAD:main
           fi
       - uses: actions/upload-pages-artifact@v3
