@@ -168,7 +168,7 @@ def shell(title, body, prefix, records, source, attribution, home=False, autowik
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c1219">
-  <link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{prefix}assets/scc-chainlink.png" type="image/png" sizes="358x358">
   <link rel="stylesheet" href="{prefix}assets/site.css?v={SITE_CSS_VERSION}">
   <script defer src="{prefix}assets/site.js" data-root="{prefix}./"></script>
   {extra_head}<title>{escape(title)}</title>
@@ -177,8 +177,7 @@ def shell(title, body, prefix, records, source, attribution, home=False, autowik
   <a class="skip-link" href="#main">Skip to content</a>
   <header id="top" class="masthead">
     <div class="frame masthead-inner">
-      <a class="brand" href="{prefix}index.html"><span class="brand-mark" aria-hidden="true"></span>
-        <span>Aurora<span class="brand-sub">Information Uplink</span></span></a>
+      <a class="brand" href="{prefix}index.html"><img src="{prefix}assets/aurora-station-banner.png" width="224" height="48" alt="Aurora Station, Heavy Roleplay Server"></a>
       <nav aria-label="Primary">{nav}</nav>
       <button class="search-open" type="button" hidden>Search <kbd aria-hidden="true">/</kbd></button>
     </div>
