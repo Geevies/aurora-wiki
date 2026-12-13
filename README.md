@@ -1,6 +1,6 @@
 # Aurora Information Uplink
 
-A community mirror of the [Aurora Station wiki](https://wiki.aurorastation.org/index.php/Main_Page) with a custom theme, an article directory, and client-side search. The mirror is a read-only snapshot. Each article links to its original page and contributor history.
+A community mirror of the [Aurora Station wiki](https://wiki.aurorastation.org/index.php/Main_Page) with a custom theme, an article directory, and client-side search. Each article links to its original page and contributor history.
 
 The Auto-Wiki tab lets readers choose guns or food. Each catalog loads its categories, cards, and sprite files from [the Aurora.3 fork](https://geevies.github.io/Aurora.3/auto-wiki.html) at runtime. Publishing new game data does not require rebuilding this mirror.
 
@@ -15,9 +15,18 @@ python build.py
 python -m http.server 8000 --directory docs
 ```
 
-Open [the local preview](http://localhost:8000/). GitHub Pages serves the committed `docs/` folder on `main`. The output uses relative links and includes `.nojekyll`.
+Open [the local preview](http://localhost:8000/). The Publish Aurora Wiki workflow deploys the committed `docs/` folder from `main` to GitHub Pages. The output uses relative links and includes `.nojekyll`.
 
 The crawler uses the public MediaWiki article list when it responds, then follows links in rendered articles. It limits requests to two per second and keeps response data in the ignored `.cache/` folder. Pages that return errors are recorded and can be retried with `python crawl.py --retry`. To refresh already captured pages, start a fresh crawl with a separate cache, such as `python crawl.py --cache .cache/refresh` followed by `python build.py --cache .cache/refresh`. Review the generated snapshot before pushing it.
+
+## Edit or restore Guides
+
+1. Open the [Guides page](https://geevies.github.io/aurora-wiki/pages/guides-572cd72feb9a.html), choose **Edit Guides**, and select a section. The editor supports text, emphasis, lists, and links. Imported section titles and the navigation table stay in place.
+2. Choose **Preview** to see the draft on the real page. Choose **Copy request**, then **Open GitHub to publish**.
+3. Sign in to GitHub with an account that has write access to this repository. Choose **Run workflow** on `main`, paste the copied text into **Publish request**, and run it. The workflow commits the edit and deploys Pages. Open the run to see its progress.
+4. To roll back, choose **Version history** in the editor, select an older revision or the original import, and choose **Prepare rollback**. Copy and publish that request the same way. Restoring adds a commit to the history.
+
+Edits are stored in `edits/guides.json` and reapplied during snapshot builds. Publication checks that the live revision still matches the copy the editor opened. A new crawl that changes an edited source section stops the build so the mirror edit can be reconciled with the upstream copy.
 
 ## Coverage and attribution
 

@@ -13,6 +13,7 @@ import nh3
 from bs4 import BeautifulSoup
 
 from crawl import HOME, ORIGIN, article_parts, linked_title, source_url
+from guides_editor import EDITS, IMPORT, PAGE, import_article, read_json, render as render_guides_editor
 
 
 ROOT = Path(__file__).resolve().parent
@@ -410,6 +411,9 @@ def build(cache, out, archives=()):
         newline="\n",
     )
     write_autowiki(out, destinations)
+    if PAGE.as_posix() in pages:
+        import_article(out)
+        render_guides_editor(out, read_json(ROOT / EDITS), read_json(out / IMPORT))
     archived = sum("archived_on" in record for record in canonical_pages.values())
     unresolved = sum(title not in destinations for title, entry in manifest.items() if "error" in entry)
     print(f"Built {len(search)} pages ({archived} archived). {len(records) - len(search)} aliases and {unresolved} unresolved live URLs.")
