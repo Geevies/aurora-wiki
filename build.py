@@ -17,6 +17,7 @@ from crawl import HOME, ORIGIN, article_parts, linked_title, source_url
 
 ROOT = Path(__file__).resolve().parent
 LICENSE = "https://creativecommons.org/licenses/by-sa/4.0/"
+AUTOWIKI_SOURCE = "https://geevies.github.io/Aurora.3/auto-wiki.html"
 ARCHIVE_LINKS = {
     "WikiTeam export": "https://archive.org/details/wiki-wiki.aurorastation.org-20250921",
     "Common Crawl": "https://commoncrawl.org/",
@@ -140,7 +141,7 @@ def credits(soup, source, title, record):
     return attribution
 
 
-def shell(title, body, prefix, records, source, attribution, home=False):
+def shell(title, body, prefix, records, source, attribution, home=False, autowiki=False):
     nav = "".join(
         f'<a href="{escape(url)}">{label}</a>'
         for label, url in (
@@ -150,6 +151,16 @@ def shell(title, body, prefix, records, source, attribution, home=False):
             ("Lore", destination("The_Orion_Spur", records, prefix)),
         )
     )
+    if autowiki:
+        nav += f'<a href="{prefix}auto-wiki.html" aria-current="page">Auto-Wiki</a>'
+        stylesheet = urljoin(AUTOWIKI_SOURCE, "assets/autowiki.css")
+        extra_head = (
+            f'<link rel="stylesheet" href="{stylesheet}">\n'
+            f'<script type="module" src="{prefix}assets/autowiki-remote.js"></script>\n'
+        )
+    else:
+        nav += f'<a href="{prefix}auto-wiki.html">Auto-Wiki</a>'
+        extra_head = ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -159,7 +170,7 @@ def shell(title, body, prefix, records, source, attribution, home=False):
   <link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="{prefix}assets/site.css">
   <script defer src="{prefix}assets/site.js" data-root="{prefix}./"></script>
-  <title>{escape(title)}</title>
+  {extra_head}<title>{escape(title)}</title>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -259,6 +270,24 @@ def write_redirect(out, title, canonical):
     (out / route(title)).write_text(html, encoding="utf-8", newline="\n")
 
 
+def write_autowiki(out, records):
+    body = f"""
+    <div class="article-heading">
+      <h1>Auto-Wiki</h1>
+      <p>In-game gun and food recipe data from the <a href="{AUTOWIKI_SOURCE}">Aurora.3 Auto-Wiki</a>.</p>
+    </div>
+    <div id="autowiki-content" data-source="{AUTOWIKI_SOURCE}"></div>
+    <p id="autowiki-load-status" role="status" hidden></p>
+    <button id="autowiki-retry" class="button secondary" type="button" hidden>Retry loading Auto-Wiki</button>
+    <noscript><p><a href="{AUTOWIKI_SOURCE}">Open the Auto-Wiki on Aurora.3</a>.</p></noscript>
+"""
+    credit = f'<p>Auto-Wiki data and existing artwork are published on the <a href="{AUTOWIKI_SOURCE}">Aurora.3 fork’s Pages site</a>.</p>'
+    (out / "auto-wiki.html").write_text(
+        shell("Auto-Wiki · Aurora Information Uplink", body, "", records, source_url(HOME), credit, autowiki=True),
+        encoding="utf-8", newline="\n",
+    )
+
+
 def build(cache, out, archives=()):
     manifest = json.loads((cache / "manifest.json").read_text(encoding="utf-8"))
     records = {}
@@ -351,6 +380,7 @@ def build(cache, out, archives=()):
         encoding="utf-8",
         newline="\n",
     )
+    write_autowiki(out, destinations)
     archived = sum("archived_on" in record for record in canonical_pages.values())
     unresolved = sum(title not in destinations for title, entry in manifest.items() if "error" in entry)
     print(f"Built {len(search)} pages ({archived} archived). {len(records) - len(search)} aliases and {unresolved} unresolved live URLs.")
