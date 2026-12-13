@@ -29,9 +29,8 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -.035em; }
 .masthead { background: #0d151e; border-bottom: 1px solid var(--edge); }
 .masthead-inner { min-height: 78px; display: flex; align-items: center; gap: clamp(1rem, 4vw, 3.4rem); }
 .brand { display: inline-flex; align-items: center; gap: .7rem; color: var(--text); font-weight: 750; font-size: 1.15rem; text-decoration: none; line-height: 1.25; white-space: nowrap; }
-.brand-mark { width: 2rem; height: 2rem; position: relative; flex: none; }
-.brand-mark::before, .brand-mark::after { content: ""; position: absolute; inset: 5px; border: 2px solid var(--aurora); border-radius: 2px 10px 2px 10px; transform: rotate(45deg); }
-.brand-mark::after { inset: 11px 4px; border: 0; border-top: 2px solid var(--aurora); border-radius: 0; transform: rotate(-28deg); }
+/* SCC artwork from https://wiki.aurorastation.org/index.php/File:SCC_logo.png */
+.brand-mark { width: 2.25rem; height: 2.25rem; flex: none; background: url("scc-chainlink.png") center / contain no-repeat; }
 .brand-sub { display: block; font-size: .69rem; color: var(--muted); font-weight: 550; letter-spacing: .025em; }
 .masthead nav { display: flex; flex-wrap: wrap; gap: .5rem clamp(.75rem, 3vw, 1.8rem); }
 .masthead nav a { color: var(--muted); font-weight: 650; text-decoration: none; font-size: .87rem; }
