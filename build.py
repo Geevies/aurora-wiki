@@ -156,11 +156,9 @@ def shell(title, body, prefix, records, source, attribution, home=False, autowik
     if autowiki == "selector":
         extra_head = f'<link rel="stylesheet" href="{prefix}assets/autowiki-selector.css">\n'
     elif autowiki == "catalog":
-        stylesheet = urljoin(AUTOWIKI_SOURCE, "assets/autowiki.css")
-        extra_head = (
-            f'<link rel="stylesheet" href="{stylesheet}">\n'
-            f'<script type="module" src="{prefix}assets/autowiki-remote.js"></script>\n'
-        )
+        loader = ROOT / "assets/autowiki-remote.js"
+        version = hashlib.sha256(loader.read_bytes()).hexdigest()[:12]
+        extra_head = f'<script type="module" src="{prefix}assets/autowiki-remote.js?v={version}"></script>\n'
     else:
         extra_head = ""
     return f"""<!doctype html>
