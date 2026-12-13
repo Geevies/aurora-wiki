@@ -141,7 +141,7 @@ def credits(soup, source, title, record):
     return attribution
 
 
-def shell(title, body, prefix, records, source, attribution, home=False, autowiki=False):
+def shell(title, body, prefix, records, source, attribution, home=False, autowiki=None):
     nav = "".join(
         f'<a href="{escape(url)}">{label}</a>'
         for label, url in (
@@ -151,15 +151,17 @@ def shell(title, body, prefix, records, source, attribution, home=False, autowik
             ("Lore", destination("The_Orion_Spur", records, prefix)),
         )
     )
-    if autowiki:
-        nav += f'<a href="{prefix}auto-wiki.html" aria-current="page">Auto-Wiki</a>'
+    current = ' aria-current="page"' if autowiki == "selector" else ""
+    nav += f'<a href="{prefix}auto-wiki.html"{current}>Auto-Wiki</a>'
+    if autowiki == "selector":
+        extra_head = f'<link rel="stylesheet" href="{prefix}assets/autowiki-selector.css">\n'
+    elif autowiki == "catalog":
         stylesheet = urljoin(AUTOWIKI_SOURCE, "assets/autowiki.css")
         extra_head = (
             f'<link rel="stylesheet" href="{stylesheet}">\n'
             f'<script type="module" src="{prefix}assets/autowiki-remote.js"></script>\n'
         )
     else:
-        nav += f'<a href="{prefix}auto-wiki.html">Auto-Wiki</a>'
         extra_head = ""
     return f"""<!doctype html>
 <html lang="en">
@@ -271,21 +273,50 @@ def write_redirect(out, title, canonical):
 
 
 def write_autowiki(out, records):
+    choices = (
+        ("guns", "guns", "Guns", "Compare damage, armor penetration, and ammunition.",
+         "04d30f98e3e525705eb3c758df704ccbdba93b52af7822d271d059417796b5c4.png"),
+        ("recipes", "food", "Food recipes", "Browse dishes by category and see what to cook with.",
+         "22922533f846c204ea2e924a38d0d8b4644fe13b735d1161ff4b01295a06caa3.png"),
+    )
+    cards = []
+    for anchor, path, title, description, filename in choices:
+        sprite = urljoin(AUTOWIKI_SOURCE, f"assets/autowiki-sprites/{filename}")
+        cards.append(
+            f'<a class="autowiki-choice" id="{anchor}" href="auto-wiki-{path}.html">'
+            f'<img src="{sprite}" alt=""><h2>{title}</h2><p>{description}</p>'
+            f'<span>Browse {title.lower()} →</span></a>'
+        )
     body = f"""
     <div class="article-heading">
       <h1>Auto-Wiki</h1>
-      <p>In-game gun and food recipe data from the <a href="{AUTOWIKI_SOURCE}">Aurora.3 Auto-Wiki</a>.</p>
     </div>
-    <div id="autowiki-content" data-source="{AUTOWIKI_SOURCE}"></div>
-    <p id="autowiki-load-status" role="status" hidden></p>
-    <button id="autowiki-retry" class="button secondary" type="button" hidden>Retry loading Auto-Wiki</button>
-    <noscript><p><a href="{AUTOWIKI_SOURCE}">Open the Auto-Wiki on Aurora.3</a>.</p></noscript>
+    <nav class="autowiki-choices" aria-label="Choose an Auto-Wiki catalog">{"".join(cards)}</nav>
 """
     credit = f'<p>Auto-Wiki data and existing artwork are published on the <a href="{AUTOWIKI_SOURCE}">Aurora.3 fork’s Pages site</a>.</p>'
     (out / "auto-wiki.html").write_text(
-        shell("Auto-Wiki · Aurora Information Uplink", body, "", records, source_url(HOME), credit, autowiki=True),
+        shell("Auto-Wiki · Aurora Information Uplink", body, "", records, source_url(HOME), credit, autowiki="selector"),
         encoding="utf-8", newline="\n",
     )
+    for path, title, subtitle in (
+        ("guns", "Guns", "Base damage and armor penetration by projectile and loadout."),
+        ("food", "Food recipes", "Ingredients, appliances, and result reagents."),
+    ):
+        filename = f"auto-wiki-{path}.html"
+        source = urljoin(AUTOWIKI_SOURCE, filename)
+        body = f"""
+    <p class="breadcrumb"><a href="auto-wiki.html">Auto-Wiki</a></p>
+    <div class="article-heading"><h1>{title}</h1><p>{subtitle}</p></div>
+    <div id="autowiki-content" data-source="{source}"></div>
+    <p id="autowiki-load-status" role="status" hidden></p>
+    <button id="autowiki-retry" class="button secondary" type="button" hidden>Retry loading {title.lower()}</button>
+    <noscript><p><a href="{source}">Open this catalog on Aurora.3</a>.</p></noscript>
+"""
+        (out / filename).write_text(
+            shell(f"{title} · Auto-Wiki · Aurora Information Uplink", body, "", records, source_url(HOME), credit,
+                  autowiki="catalog"),
+            encoding="utf-8", newline="\n",
+        )
 
 
 def build(cache, out, archives=()):

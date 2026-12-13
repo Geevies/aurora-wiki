@@ -1,3 +1,5 @@
+import { enableCatalog } from "./autowiki-catalog.js";
+
 const mount = document.querySelector("#autowiki-content");
 const message = document.querySelector("#autowiki-load-status");
 const retry = document.querySelector("#autowiki-retry");
@@ -10,9 +12,10 @@ const tags = new Set([
 ]);
 const attributes = new Set([
   "alt", "aria-label", "autocomplete", "class", "data-autowiki-entry", "data-projectile-stats",
+  "data-autowiki-catalog", "data-autowiki-category",
   "decoding", "for", "hidden", "id", "loading", "role", "title", "type",
 ]);
-const anchors = new Set(["#guns", "#recipes"]);
+const categoryAnchor = /^#[a-z][a-z0-9-]*$/;
 
 function importContent(node) {
   if (node.nodeType === Node.TEXT_NODE) return document.createTextNode(node.textContent);
@@ -21,7 +24,7 @@ function importContent(node) {
   for (const { name, value } of node.attributes) {
     if (attributes.has(name)) copy.setAttribute(name, value);
   }
-  if (node.localName === "a" && anchors.has(node.getAttribute("href"))) {
+  if (node.localName === "a" && categoryAnchor.test(node.getAttribute("href"))) {
     copy.setAttribute("href", node.getAttribute("href"));
   }
   if (node.localName === "img") {
@@ -36,25 +39,6 @@ function importContent(node) {
   return copy;
 }
 
-function enableFilter() {
-  const filter = mount.querySelector("#autowiki-filter");
-  const query = filter.querySelector("input");
-  const count = filter.querySelector("#autowiki-status");
-  const entries = Array.from(mount.querySelectorAll("[data-autowiki-entry]"), (card) => [
-    card, card.textContent.toLocaleLowerCase(),
-  ]);
-  filter.hidden = false;
-  query.addEventListener("input", () => {
-    const terms = query.value.toLocaleLowerCase().trim().split(/\s+/);
-    let shown = 0;
-    for (const [card, text] of entries) {
-      card.hidden = !terms.every((term) => text.includes(term));
-      if (!card.hidden) shown++;
-    }
-    count.textContent = `${shown} of ${entries.length} entries`;
-  });
-}
-
 async function load() {
   mount.setAttribute("aria-busy", "true");
   message.hidden = false;
@@ -65,18 +49,17 @@ async function load() {
     if (!response.ok) throw new Error("Auto-Wiki source unavailable");
     const template = document.createElement("template");
     template.innerHTML = await response.text();
-    const original = template.content.querySelector("main");
-    const navigation = original?.querySelector('nav[aria-label="Auto-Wiki sections"]');
-    const filter = original?.querySelector("#autowiki-filter");
-    const cards = original?.querySelector(".wiki-content");
-    if (!navigation || !filter?.querySelector("input") || !filter.querySelector("#autowiki-status") ||
-        !cards?.querySelector(".autowiki-guns") || !cards.querySelector(".autowiki-recipes")) {
-      throw new Error("Auto-Wiki page is missing its card sections");
+    const original = template.content.querySelector("main [data-autowiki-catalog]");
+    if (!original?.querySelector(".autowiki-categories a") ||
+        !original.querySelector("#autowiki-filter input") || !original.querySelector("#autowiki-status") ||
+        !original.querySelector("[data-autowiki-category] [data-autowiki-entry]")) {
+      throw new Error("Auto-Wiki page is missing its categories or cards");
     }
-    mount.replaceChildren(importContent(navigation), importContent(filter), importContent(cards));
-    enableFilter();
+    const catalog = importContent(original);
+    mount.replaceChildren(catalog);
+    enableCatalog(catalog);
     message.hidden = true;
-    if (anchors.has(location.hash)) mount.querySelector(location.hash)?.scrollIntoView();
+    if (categoryAnchor.test(location.hash)) mount.querySelector(location.hash)?.scrollIntoView();
   } catch {
     message.textContent = "Auto-Wiki couldn’t load from Aurora.3.";
     retry.hidden = false;

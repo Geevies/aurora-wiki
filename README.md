@@ -2,7 +2,7 @@
 
 A community mirror of the [Aurora Station wiki](https://wiki.aurorastation.org/index.php/Main_Page) with a custom theme, an article directory, and client-side search. The mirror is a read-only snapshot. Each article links to its original page and contributor history.
 
-The Auto-Wiki tab loads gun and food cards published on [the Aurora.3 fork](https://geevies.github.io/Aurora.3/auto-wiki.html). The cards, styles, and sprite files come from the fork at runtime, so publishing new game data does not require rebuilding this mirror.
+The Auto-Wiki tab lets readers choose guns or food. Each catalog loads its categories, cards, and sprite files from [the Aurora.3 fork](https://geevies.github.io/Aurora.3/auto-wiki.html) at runtime. Publishing new game data does not require rebuilding this mirror.
 
 ## Build a snapshot
 
