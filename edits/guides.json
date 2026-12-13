@@ -1,1 +1,6 @@
-{}
+{
+  "Quick_Start": {
+    "html": "<p>New to Aurora? Here's what you do!\n</p>\n<ul><li>Read our <a class=\"external text\" href=\"https://aurorastation.org/rules.html\" rel=\"noopener noreferrer\">rules</a> to avoid unnecessary banning from the server.</li>\n<li>Browse our <a class=\"mw-redirect\" href=\"../pages/new-player-lore-guide-39ade5292c5b.html\" title=\"Background summary\" rel=\"noopener noreferrer\"> Lore</a>. Aurora has its own expanded lore maintained by a group of developers</li>\n<li>Figure out how to make a <a class=\"mw-redirect\" href=\"../pages/character-creation-24ad2882583d.html\" title=\"Guides/Character Creation\" rel=\"noopener noreferrer\">character</a> taking advantage of said lore</li>\n<li>When you try out a new job, always look over the wiki page for that job. These are concentrated tips and how-to guides to get you started.</li></ul>\n<p>If you're still confused, feel free to ask in-game over the OOC channel, an adminhelp (F1), or by creating a thread on <a class=\"external text\" href=\"https://forums.aurorastation.org/\" rel=\"noopener noreferrer\">our forums</a>, or joining the <a class=\"external text\" href=\"https://discord.gg/3wgjgRN/\" rel=\"noopener noreferrer\">discord server</a> for Aurora, while faster, you may receive more in depth and helpful answers on the forums.\n</p>",
+    "import": "11db7ac3d738bd985f9012b339a98eb3be21fe9bfb33d967e860ae446fc60423"
+  }
+}
