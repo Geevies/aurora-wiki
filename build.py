@@ -16,6 +16,7 @@ from crawl import HOME, ORIGIN, article_parts, linked_title, source_url
 
 
 ROOT = Path(__file__).resolve().parent
+SITE_CSS_VERSION = hashlib.sha256((ROOT / "assets/site.css").read_bytes()).hexdigest()[:12]
 LICENSE = "https://creativecommons.org/licenses/by-sa/4.0/"
 AUTOWIKI_SOURCE = "https://geevies.github.io/Aurora.3/auto-wiki.html"
 ARCHIVE_LINKS = {
@@ -168,7 +169,7 @@ def shell(title, body, prefix, records, source, attribution, home=False, autowik
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c1219">
   <link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="{prefix}assets/site.css">
+  <link rel="stylesheet" href="{prefix}assets/site.css?v={SITE_CSS_VERSION}">
   <script defer src="{prefix}assets/site.js" data-root="{prefix}./"></script>
   {extra_head}<title>{escape(title)}</title>
 </head>
