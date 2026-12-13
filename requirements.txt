@@ -1,2 +1,3 @@
 beautifulsoup4==4.13.4
 nh3==0.2.21
+zstandard==0.25.0

@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1219">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/site.js" data-root=".././"></script>
+  <title>Guide to Thrusters · Aurora Information Uplink</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="top" class="masthead">
+    <div class="frame masthead-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>
+        <span>Aurora<span class="brand-sub">Information Uplink</span></span></a>
+      <nav aria-label="Primary"><a href="../pages/getting-started-7ec824c1a1ff.html">Start here</a><a href="../pages/guides-572cd72feb9a.html">Guides</a><a href="../pages/job-guides-1c4d25e3ea6e.html">Jobs</a><a href="../pages/the-orion-spur-6a99403cc1a4.html">Lore</a></nav>
+      <button class="search-open" type="button" hidden>Search <kbd aria-hidden="true">/</kbd></button>
+    </div>
+  </header>
+  <dialog class="search-dialog" aria-labelledby="search-title">
+    <div class="search-heading"><h2 id="search-title">Search the wiki</h2>
+      <form method="dialog"><button aria-label="Close search">×</button></form></div>
+    <input id="query" type="search" placeholder="Search articles" aria-label="Search articles" autocomplete="off">
+    <p class="search-status" role="status"></p>
+    <ul class="search-results"></ul>
+  </dialog>
+  <main id="main" class="frame article-page" tabindex="-1">
+    <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+      <a href="../articles.html">Articles</a></p>
+    <div class="article-heading"><h1>Guide to Thrusters</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Thrusters">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Foreword">Foreword</a></li><li><a href="#Overview">Overview</a></li><li><a href="#Layout">Layout</a></li><li><a href="#Methods">Methods</a></li><li><a href="#Thrusters">Thrusters</a></li><li><a href="#Thrusters_and_Thruster_Lines">Thrusters and Thruster Lines</a></li><li><a href="#Ideal_Thrust">Ideal Thrust</a></li><li><a href="#The_Pressure_Limitation">The Pressure Limitation</a></li><li><a href="#Combustion_and_Gasses">Combustion and Gasses</a></li><li><a href="#Fuel_and_Oxidizers">Fuel and Oxidizers</a></li><li><a href="#Burn_Ratio">Burn Ratio</a></li><li><a href="#Combustion">Combustion</a></li><li><a href="#Combustion_Chamber_Handling">Combustion Chamber Handling</a></li><li><a href="#Modifications_and_Experimentation">Modifications and Experimentation</a></li><li><a href="#Foreword_2">Foreword</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><h3><span class="mw-headline" id="Foreword">Foreword</span></h3>
+<p><i><small>To every action, there is always opposed an equal reaction; or, the mutual actions of two bodies upon each other are always equal, and directed to contrary parts.</small></i>
+</p>
+<div>
+</div>
+<p><b>So you're new, no one else has joined engineering, the bridge needs thrust, and you have no idea how to set up the thrusters? Skip to <a class="mw-selflink-fragment" href="#Cold_Setup" rel="noopener noreferrer">here</a>.</b>
+</p><p>It should be noted that it is <b>not required</b> for you to read this entire page before you get started with thrusters. Much of the guide has been written to serve as reference material as you progress on your journey, especially the advanced guide. However, if you’re a new <a href="../pages/atmospheric-technician-b52fd0da3891.html" title="Atmospheric Technician" rel="noopener noreferrer">Atmospheric Technician</a>, it’s definitely advised to read through the <a class="mw-selflink-fragment" href="#Basic_Guide" rel="noopener noreferrer">basic guide</a> in its entirety.
+</p><p>Generally, only atmospheric technicians should be expected to know how to utilize the burn chamber, as the thrusters are their responsibility. Regular <a href="../pages/engineer-d93352a70395.html" title="Engineer" rel="noopener noreferrer">Engineers</a> should never be held to the same standard as atmos techs in regards to thrusters, and can't be relied on to do anything advanced. Remember, regular engineers should really only be setting up the thrusters in the absence of an atmos tech, and even then they're only expected to do a simple cold phoron setup.
+</p>
+<h1><span class="mw-headline" id="Basic_Guide">Basic Guide</span></h1>
+<h3><span class="mw-headline" id="Overview">Overview</span></h3>
+<p>To best understand what you're doing, it is important to know how thrusters function. Luckily, this is not too hard.
+</p><p>Whenever someone on the bridge presses a movement button, the thruster nodules (the things sticking out the back of the ship that look like rocket engines) shoot out a bit of whatever gas is inside them and their connected pipe network. The type of gas and its pressure affect how much the ship accelerates each time a movement button is pressed. Any gas in the thruster will move the ship a little bit, but the higher the pressure, the faster the gas shoots out. The higher the <a href="../pages/guide-to-atmospherics-805a863b9418.html#Moles" title="Guide to Atmospherics" rel="noopener noreferrer">molar mass</a>, the more force you provide to move in the direction you want.
+</p><p>As far as molar mass goes, it's all about equal and opposite reactions. A good way to illustrate this is to the difference between throwing a small item, like a pen, and a larger item, like a crowbar, when the ship gravity goes out. Obviously, throwing the crowbar will move you more in the opposite direction from where you threw it.
+</p><p>For pressure, it's important to remember that (for our purposes) pressure refers to the force that a gas exerts on its container from the inside. This means that when an opening is made in a container, the pressure is proportional to how much force the gas escapes the container with. With the increase in force comes an increase in thrust per burn.
+</p><p>If that's too difficult to understand right away, you can get a basic idea of gas pressure by thinking of a big balloon: when you blow up a balloon very full and let it go, it at first moves quite quickly and steadily slows down as the pressure inside it diminishes.
+</p><p>To get back to the point, mass is the larger factor in thrust. Therefore, gases with higher molar masses are essential (hence the frequent use of phoron with its chunky molar mass). As for pressure, the unmodified thruster design allows for a maximum thruster line pressure of 15,000kPa. Whenever the thrusters are fired, some gas is expelled from the thrusters resulting in acceleration for the ship and a decrease of thruster line pressure as some gas escapes.
+</p>
+<h3><span class="mw-headline" id="Layout">Layout</span></h3>
+<p>Fuel and oxygen are moved from large tanks in Engineering Air Mixing through mixing equipment in the nacelles and finally into the burn chambers through fuel supply lines. Starboard and Port thrusters have separate phoron and hydrogen supply lines from each other, though they share the same oxygen supply line.
+</p><p><br>
+Each thruster also has an airlock to the exterior. Both thrusters are found in the aft of deck one, and are identical in layout. Starboard Propulsion can be entered directly through maintenance by all of engineering. Port Propulsion must be accessed through a segment of atmospherics called Air Mixing. Unlike the rest of atmospherics, regular engineers have access to this area through maintenance near the living quarters lift.
+</p><p>The far ends of the starboard and port wing frames on deck two each have a maneuvering thruster, as well. They are very low power (together offer only 0.05 gm/h acceleration per burn) but only require power to operate. You won’t ever have to worry about touching these, but it’s good to know they’re there.
+</p><p>Below, you can see a color coded map of a nacelle and the important things inside it.
+</p>
+<figure class="tright"><a href="https://wiki.aurorastation.org/index.php/File:Thrusterguidepic.png" rel="noopener noreferrer"><img alt="A diagram of port propulsion." loading="lazy" src="https://wiki.aurorastation.org/images/e/ee/Thrusterguidepic.png" width="500"></a><figcaption>A diagram of port propulsion.</figcaption></figure>
+<ul><li><span><b>Fuel Supply Monitors:</b> </span> One for phoron, one for hydrogen, these consoles allow you to pressurize a thuster’s phoron/hydrogen supply lines (purple/red pipes) anywhere up to 15,000kPa. The gas is drawn directly from their respective 3x3 storage tanks through vents, which act like pumps. (This means there is no backflow into the tank)</li>
+<li><span><b>Atmosphere Monitoring Console:</b> </span> This console provides live readouts of the combustion chamber’s pressure, temperature, and gas composition, as well as allowing you to fully control both the chamber’s input and output.</li>
+<li><span><b>Ignition Switch:</b> </span>Exactly what it sounds like. Pressing this will strike a spark in the combustion chamber, igniting any gases if possible.</li>
+<li><span><b>Fuel Mixer:</b> </span>Creates your fuel mix for the combustion chamber. You may set any ratio of phoron/hydrogen/oxygen you wish here. Draws phoron from the north purple pipe, hydrogen from the west red pipe, and oxygen from the south cyan pipe.</li>
+<li><span><b>Mixer Fuel Pumps:</b> </span> One for phoron, one for hydrogen, these pumps draw from their respective supply lines and control the mixer’s access to these fuels. They start offline.</li>
+<li><span><b>Mixer Oxygen Regulator:</b> </span> Best to leave untouched. Controls the mixer’s oxygen supply, and is automatically set to 15,000kPa. Takes its input directly from the output of the Oxygen Supply Tank in Atmospherics.</li>
+<li><span><b>Chamber Fuel Injector:</b></span> Acts as the chamber’s input. The injector pumps fresh fuel mix into the combustion chamber to be burned at a rate of up to 700 L/s. Unlike most devices, the injector has no pressurization limit, but its effectiveness will still be significantly impacted by any large difference between input and output pressures.</li>
+<li><span> <b>Heat Exchangers:</b> </span> Filled with pure phoron, these heat exchangers equalize the temperature of their contents and the atmosphere of the room they're in. Burning a hydrogen-oxygen mix will transfer the heat to the phoron inside these pipes, should you use the standard setup.</li>
+<li><b><span>Exterior Blast Door:</span></b>  In any emergencies involving a fiery death in propulsion, this is your best friend. Opening the exterior blast doors will vent the chamber very quickly.</li>
+<li><b><span>Burn Chamber Intake:</span></b>  This valve is what actually allow the phoron in to the heat exchange pipes to be heated in the thrusters.</li>
+<li><span><b>Phoron Bypass Pump/Valve:</b></span> Allows flow of phoron from the phoron supply line directly into the thruster line itself, if desired. Both a valve and a pump can do this - the valve is two-way, which will heat the phoron in a backflow effect. The pump is a one-way, allowing you to keep the thruster intake a closed circuit. Both have minor advantages and disadvantages.</li>
+<li><span> <b>Thrusters:</b> </span> Vroom-vroom. Thrusters are what make the ship go. They act as 200 L containers, open to their connected pipe network (the thruster line). There’s no way to physically interact with these except to destroy them, and they cannot be rebuilt or replaced in-game. Don’t lose them!</li></ul>
+<h3><span class="mw-headline" id="Methods">Methods</span></h3>
+<h4><span class="mw-headline" id="Cold_Setup">Cold Setup</span></h4>
+<p>The cold gas setup propels the ship by expelling pure, cold (20C) phoron out the thrusters. This setup is by far the quickest and simplest there is, and provides considerable thrust. This makes it a very appealing option for those who don’t care to spend much time or effort on thrusters, and should be your main go-to if you’re just a regular engineer or just an atmos tech who doesn't know how to make their own setup yet. Generally speaking, this is the preferred.
+</p><p>These steps should be performed on both the starboard and port thrusters for full effect:
+</p>
+<ul><li>Set target output pressure on <span> <b>Phoron Supply Monitor</b> </span> to 15,000 kPa.</li>
+<li>Set <span> <b>Phoron Bypass Pump/Valve</b> </span> target pressure to 15,000 kPa, and turn the pump on, or just turn the valve.</li></ul>
+<p>That’s it, really. If done correctly, you will see the meter in front of the pressure regulator begin to fill up to 15,000 kPa.
+</p><p><b>It's worth noting that this is the least fuel efficient method of propelling the ship, but if the SCC didn't want you doing it, it wouldn't be the recommended basic option. Despite the inefficiency, this setup can provide more thrust than a standard hot gas setup ever possibly could, providing the ship with an acceleration of ~1.34 Gm/h per burn when the thrusters are filled to 15,000 kPa.</b>
+</p>
+<h4><span class="mw-headline" id="Hot_Setup">Hot Setup</span></h4>
+<p>The hot gas setup propels the ship by igniting a fuel rich mixture of hydrogen and oxygen which heats the pure phoron that is ejected out of the thrusters. This typically produces superheated CO2, which provides ample pressure just from the high temperatures transferred to the phoron.
+</p><p>These steps should be performed on both the starboard and port thrusters for full effect:
+</p>
+<ul><li>(Optional) In Atmospherics just outside of Port Propulsion, set the max output pressure on the Oxygen Supply Monitor to 15,000kPa. This will help speed up fuel mixing.</li>
+<li>Fill the thruster intake the same way you do in the Cold Setup guide above. Then, turn the <b><span>Burn Chamber Intake</span></b> .</li>
+<li>Set the max output pressure on the <span> <b>Phoron Supply Monitor</b> </span> to 15,000kPa.</li>
+<li>Open the <span> <b>Fuel Mixer</b></span>, click configure, then click on the green button next to the port corresponding to the red pipeline. This will disconnect the Hydrogen line from the mixer, as it will not be used here. Leave the ratios kept at 40% West (Hydrogen), and 60% South (Oxygen). Once done, turn the Fuel Mixer back on.</li>
+<li>Turn on the <span> <b>Mixer Hydrogen Pump</b> </span> just to the west of the mixer, and MAX its target pressure to 15,000kPa. Fuel mix should start filling the Chamber Fuel Injector line now.</li>
+<li>On the <span><b>Atmosphere Monitoring Console</b></span>, set input flow rate limit to 700 L/s and toggle power to “Injecting”. You should now see the chamber filling up with fuel mix on the console readout.</li>
+<li>Once the chamber reaches 500-1,000kPa, hit the <span><b>Ignition Switch</b></span>.</li>
+<li>Turn off injection on the  <span><b>Atmosphere Monitoring Console</b></span>. <b>IF YOU DO NOT DO THIS, YOU WILL MELT THE THRUSTER WALLS.</b></li></ul>
+<h4><span class="mw-headline" id="Emergency_Procedure">Emergency Procedure</span></h4>
+<p>Oh no, that damn meddling apprentice somehow totally screwed the thrusters, and everything is on fire! Oh, the humanity! Grab your voidsuit, some inflatables, and prepare to die a fiery death!
+</p><p>Most thruster accidents involve a rather hot phoron fire, or the superheated leftovers of one. Atmos voidsuits can handle up to 40,000 Kelvin, but regular engineering voidsuits can’t withstand more than 5,000 Kelvin, which some thruster fires can surpass. This means that unless you’re an atmos tech, you may need to act quickly once inside. For that reason, it’s advised that you check the damages on camera before approaching, and have a plan beforehand. Remember to check emergency shutter readings, too!
+</p><p>Luckily, most thruster related catastrophes can be handled with a quick two-step plan!
+TURN OFF CHAMBER INJECTION. If it’s off, leave it. The only thing that can sustain long lasting thruster room fires is the injection of new fuel mix through the combustion chamber. In the likely case of the chamber walls melting, the thruster room will be acting as part of the chamber.
+VENT THE AFFECTED AREA. If the chamber walls have melted, or if the problem is otherwise related to the chamber, simply OPEN THE <span> <b>EXTERIOR BLAST DOOR</b></span>. Otherwise, pry out some floor plating, or force open the thruster airlock. Don’t forget your magboots, or Sir Isaac Newton might be sweeping you off your feet.
+</p>
+<h4><span class="mw-headline" id="Afterword">Afterword</span></h4>
+<p>If you know the above, congratulations! You have the basic certifications of an atmospheric technician. There's more to learn, of course, but most players can stop here. Even if you do want to go further, though, remember that experimentation is half the fun of atmospherics. Still want more? If you're certain you're ready, then go on to the advanced guide.
+</p>
+<h1><span class="mw-headline" id="Advanced_Guide">Advanced Guide</span></h1>
+<p>This section of the guide is for those who want to take a much deeper dive into thrusters or wish for a better understanding of everything that’s going on behind the scenes. The concepts covered from here on are NOT at all required to be understood for most thruster operations, but can be useful if you intend to experiment with thrusters. It is mostly included for reference, but it can fast track you to advanced thruster knowledge without having to do some painstaking code dives and experiments on your own.
+</p><p>This section of the guide is, to tell the truth, a lot. Don’t let that discourage you if you have a particular interest in thrusters. You don’t need to know everything here to start experimenting with thrusters, but the more you know, the better you’ll know how to approach them in your own shenanigans. Always remember, even failed thruster experiments are good so long as you learned something from it. Just try not to blow up the ship in the process!
+</p><p><b>Again, this is advanced material. Do not discourage yourself if you can't learn everything at once.</b>
+</p>
+<h2><span class="mw-headline" id="Thrusters">Thrusters</span></h2>
+<h3><span class="mw-headline" id="Thrusters_and_Thruster_Lines">Thrusters and Thruster Lines</span></h3>
+<p>While not always identical in sprite, all thrusters are mechanically identical. Thrusters are 200 L containers which act as part of the network they’re attached to. This means that the pressure in the thrusters will always be the same as the pressure in the thruster line. When a thruster is fired, it expels 15 L from that container, multiplied by the engine’s thrust limiter modifier (0-1). By default, thrust limiters are set to 100%, corresponding to a value of 1. It’s the gas inside the expelled portion that ultimately determines the thrust.
+</p><p>The thruster line itself can have a significant impact on the performance of the thrusters. The larger the thruster line, the larger the volume of the thruster network. A larger volume network takes more burns to drain to a certain pressure than a smaller volume network, allowing the thruster line to better maintain higher pressures throughout extended use even if no new gas is being pumped in. Likewise, it takes more time to pump a larger network to those higher pressures.
+</p>
+<h3><span class="mw-headline" id="Ideal_Thrust">Ideal Thrust</span></h3>
+<p>As mentioned earlier, thrust is determined by the mass and pressure of the propellant. For ideal thrust, we want to maximize both factors. Mass is the larger factor here, by no small margin. To be precise, let’s look at the thrust equation. This equation allows you to calculate the thrust given by a single thruster when provided the propellant mass and pressure within the thruster.
+</p><p><a href="https://wiki.aurorastation.org/index.php/File:Thrustequation.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/c/c6/Thrustequation.png"></a>
+</p><p><b>Mass:</b> Total mass in the 200 L container of the thruster, not the mass used per burn. Can be found by solving for moles with the <a href="../pages/guide-to-atmospherics-805a863b9418.html#Math" title="Guide to Atmospherics" rel="noopener noreferrer">Ideal Gas Law</a>, and multiplying by molar mass of gas (make sure to account for gas composition). Measured in kg.<br>
+</p><p><b>Pressure:</b> Pressure in the thruster, measured in kPa. (Remember that 1 MPa = 1000 kPa)<br>
+</p><p><b>ThrustLim:</b> Thrust limiter setting. The bridge controls this from the engine consoles on a range from 0% - 100%, corresponding to values of 0 - 1. Set to 100% by default.
+</p><p>The molar mass of your propellant is crucial to how much thrust you get. Just to compare the gases you might see in the thrusters, the molar mass of phoron is about 10x that of CO2, and 200x that of hydrogen. Ship mass affects how much force it needs to move and is a coded variable. Most ships and shuttles can get by with just CO2, but for a ship as massive as the Horizon, phoron is a necessity for moving at any reasonable pace.
+</p><p>As can be seen in the thrust equation, pressure is a relatively insignificant factor compared to mass. This isn’t to say it's not relevant, however. With a combustion chamber at our disposal, achieving incredibly high pressures is almost trivial. Unfortunately, our ability to utilize that benefit is severely limited by other equipment.
+</p>
+<h3><span class="mw-headline" id="The_Pressure_Limitation">The Pressure Limitation</span></h3>
+<p>No matter what pressure the combustion chamber might reach, <b>all the devices we use in moving gas to the thruster line can only pressurize any given network to 15,000kPa at maximum.</b> This includes any gas pump, as well as the vents that pull gas from the combustion chamber and phoron supply tank. The only notable exceptions are gas mixers and filters, but they also tend to struggle past 15,000kPa.
+</p><p>It’s very important to recognize how you reached that 15,000kPa point. In a fixed volume environment such as the thrusters, pressure can be raised in two ways. One, force more gas in. Two, increase the temperature of the gas.
+</p><p>So, what does this mean? Why is this so important?
+</p><p>It means that a <i>hot molecule</i> of any given gas will always produce more thrust than a <i>cold one of the same type</i> due to its higher pressure. <b>However, between two pipelines of identical pressure, the cold one will have a higher density of gas due to most of its pressure coming from the quantity of gas, not temperature.</b> Recall the significance of mass in determining thrust. Since we can ensure that the thrusters can always reach 15,000kPa regardless of setup, using cold gas will always provide higher levels of thrust than hot gas of the same type, though suffering in fuel efficiency.
+</p><p>This doesn’t mean that high temperatures are eternally doomed to provide low thrust, however. There are ways to modify the thrusters to bypass the normal pressure limitations and allow for both high mass density and high pressures.
+</p>
+<h2><span class="mw-headline" id="Combustion_and_Gasses">Combustion and Gasses</span></h2>
+<p>Whilst the happenings of the combustion chamber are rather self evident, it can still help to take a closer look at precisely what’s going on in there.
+</p>
+<h3><span class="mw-headline" id="Fuel_and_Oxidizers">Fuel and Oxidizers</span></h3>
+<p>Much like in real life, combustion on Aurora follows the combustion triangle, meaning you require heat, fuel, and oxidizer for a fire. However, for better or worse, the similarities end there.
+</p><p>Contrary to all known laws of science and common sense, all combustion produces CO2 exclusively. It doesn’t matter what combination of fuel and oxidizer you have, you will always get CO2 as a result. It doesn’t make any sense, but that’s just how it works here.
+</p>
+<h4><span class="mw-headline" id="Fuels">Fuels</span></h4>
+<p><a href="https://wiki.aurorastation.org/index.php/File:Phoron_canister.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/7/72/Phoron_canister.png"></a> <b>Phoron (Ph)</b>. Has a molar heat capacity value of 200, and a molar mass of 0.405 kg/mol.<br>
+</p><p><a href="https://wiki.aurorastation.org/index.php/File:Hydrogen_canister.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/2/2b/Hydrogen_canister.png"></a> <b>Hydrogen (H2)</b>. Has a molar heat capacity value of 100, and a molar mass of 0.002 kg/mol.
+</p>
+<h4><span class="mw-headline" id="Oxidizers">Oxidizers</span></h4>
+<p><a href="https://wiki.aurorastation.org/index.php/File:Oxygen_canister.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/c/c5/Oxygen_canister.png"></a> <b>Oxygen (O2)</b>. Has a molar heat capacity value of 20, and a molar mass of 0.032 kg/mol.<br>
+</p><p><a href="https://wiki.aurorastation.org/index.php/File:Nitrous_canister.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/5/50/Nitrous_canister.png"></a> <b>Nitrous Oxide (N2O)</b>. Has a molar heat capacity value of 40, and a molar mass of 0.044 kg/mol.
+</p>
+<h4><span class="mw-headline" id="Products">Products</span></h4>
+<p><a href="https://wiki.aurorastation.org/index.php/File:Carbon_canister.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/e/e1/Carbon_canister.png"></a> <b>Carbon Dioxide (CO2)</b>. Has a molar heat capacity value of 30, and a molar mass of 0.044 kg/mol.
+</p>
+<h3><span class="mw-headline" id="Burn_Ratio">Burn Ratio</span></h3>
+<p>Similarly, the stoichiometric fuel-oxidizer ratio is the same between all gases. Burning a mixture of 40% fuel to 60% oxidizer will always use up all components, leaving behind pure CO2. This means that burning any mixture with more than 40% fuel will result in extra fuel left over while burning any mixture with more than 60% oxidizer will result in extra oxidizer left over. <br>
+The basic equation goes like this:<br>
+</p>
+<div> 2<b>Fuel</b> + 3<b>Oxidizer</b> = 3<b>Product</b> </div><p><br>
+</p><center><div class="toccolours mw-collapsible mw-collapsed">
+<p>The farther you are from the 40/60 ratio, the more extra oxidizer or fuel you’ll have, as well as a lower temperature combustion. To better display this relationship, this collapsible has a table of the results of some phoron-oxygen burns at several different ratios.
+</p>
+<div class="mw-collapsible-content">
+<p><a href="https://wiki.aurorastation.org/index.php/File:Thrustreactiontable.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/0/01/Thrustreactiontable.png"></a>
+<br>
+</p><p><b>Notice how as the burn ratio approaches 40/60, not only is the temperature increasing dramatically, but the high concentrations of phoron are being replaced with CO2, a much lighter gas. This has a two-pronged negative impact on thrust levels under the 15,000 kPa limitation.</b>
+</p>
+</div></div></center>
+<h3><span class="mw-headline" id="Combustion">Combustion</span></h3>
+<p>There are a couple more aspects to combustion that are rarely seen or touched, but are worth covering as they have plenty of potential for more creative projects.
+</p><p>The temperature that a combustion reaches depends strictly on the fuel-oxidizer ratio, as well as the combustion component’s temperature and molar heat capacity. What this means is that if you preheat the fuel or oxidizer beforehand, you can reach higher temperatures than are possible with regular 20C components. Otherwise, the final temperature for a given fuel-oxidizer mix will always be the same. It should be noted that the quantity of fuel mix has no importance here.
+</p><p>This also ties into flash points. You don’t always need a spark to cause combustion. If there’s already enough heat, combustion will occur spontaneously. This can occur not just within the combustion chamber, but also within closed systems such as pipes and canisters.
+</p><p>Autoignition temperature for all mixtures is 125C.
+</p>
+<h3><span class="mw-headline" id="Combustion_Chamber_Handling">Combustion Chamber Handling</span></h3>
+<p>The combustion chamber walls are tough, but reinforced plastitanium alloy isn’t indestructible. When exposed to flames at 6,000 K or higher, the chamber walls start to take damage. They aren’t quick to melt, but they will eventually.
+</p><p>So, how do you keep from turning the thruster room into the sector’s largest bonfire? There’s two ways.
+</p><p>The first is to simply make sure that your fuel mixer isn’t creating too hot of a mix. As a general rule of thumb, the higher the oxygen concentration, the hotter the burn. The highest concentration of oxygen you can have in your burn mix without burning hotter than 6,000 K depends on what fuel you're using. For phoron, it's 48% O2. For hydrogen, it's 41% O2.
+</p><p>The second way is to simply turn off the injection once the combustion starts. Without new fuel mix being injected, the combustion will run out of either fuel or oxidizer and simmer out. Both flame and sufficient temperature is required to melt the chamber walls, so the superheated gas alone is safe to hold.
+</p><p>Additionally, for the sake of efficiency, it can sometimes be beneficial to fill the chamber with a large amount of cold burn mix before ignition rather than ignite almost immediately. This is because pump performance dramatically suffers when pumping lower pressures to higher pressures. When you ignite a burn mix, the pressure will rapidly shoot up and make any further injection of fresh burn mix much slower.
+</p>
+<h2><span class="mw-headline" id="Modifications_and_Experimentation">Modifications and Experimentation</span></h2>
+<h3><span class="mw-headline" id="Foreword_2">Foreword</span></h3>
+<p>Well done for making it this far; at some point you probably began wondering what the practical application of all this knowledge was. This section is dedicated to covering that, with a caveat: It's not here to give you all the answers. Part of the fun of atmospherics is testing and putting things together in different ways, and if a wiki guide were to tell you how to do 99% of every advanced setup you'd want to do, then a lot of the fun would be lost.
+</p><p>However, it's also no fun to be left in the dark, so this section collects some general ideas on what you could do without getting in to too many specifics.
+</p><p>First things first, though: <b>it is strongly advised to perform any pipe related modifications before the pipes are filled.</b> When you unwrench a pipe segment, the contents of that particular segment are released into the air. If a pipe is full of phoron, that can be a problem. There are some exceptions; notable pieces of equipment that are safe to remove at any time include pumps, regulators, valves, and connectors.
+</p><p>If you’re experimenting with thrusters, try to be mindful of the ship's needs as well. Experimentation tends to be a large time commitment, and the bridge typically won’t want to wait the whole round for thrust. If you’re delving into uncharted territory, you might want to set one side of the ship up with a cold setup while you focus on messing with the other side. Otherwise, if you already have a solid idea on what you’re trying to do, great! Go get ‘em, champ.
+</p>
+<h4><span class="mw-headline" id="Improved_Gas_Flow">Improved Gas Flow</span></h4>
+<p>The simplest kind of modification you can make to the thrusters. The flow from the combustion chamber to the thruster line itself is bottlenecked by the <span><b>Thruster Pump/Regulator</b></span>. The regulator itself isn’t very useful here, as it can’t work as a pump. Maybe you could find some way to increase efficiency.
+</p>
+<h4><span class="mw-headline" id="Increased_Thruster_Line_Volume">Increased Thruster Line Volume</span></h4>
+<p>Another simple modification. While it’s not as useful as it once was now that <span> <b>Chamber Vents</b></span> can output at 15,000kPa instead of 5,000kPa, it can sometimes be beneficial to increase the volume of the thruster line to make it easier for thrusters to maintain higher or more stable pressures during extended use. There are plenty of ways to do this - use your imagination.
+</p>
+<h4><span class="mw-headline" id="One_Line">One Line</span></h4>
+<p>This is extremely simple but quite useful. There's a valve in space between the two thruster lines that connects the phoron intake for both, allowing you to heat up phoron going in to both thrusters' output pipes with just one burn chamber. Note that this will also heat the phoron entering the gas mixer, should that be relevant for what you are doing.
+</p>
+<h4><span class="mw-headline" id="Heat_Exchangers">Heat Exchangers</span></h4>
+<p>While the default setup includes heat exchangers, heat exchanger related designs are still on the advanced end of modifications, and as such are one of the more difficult but productive modifications to tackle.<br>
+</p><p>To reiterate: heat exchangers are devices that equalize temperatures between two networks or systems without allowing their contents to mix together. They come in two forms:
+</p>
+<ul><li><b>Heat Exchangers</b>: Also known as heat exchanger plates. In order to operate, a pair of these must be wrenched down facing each other. Each has an end for a pipeline to merge into. The attached pipe networks will automatically exchange heat with each other until their temperature equalizes.</li>
+<li><b>Heat Exchange Pipes</b>: Also known as radiators. These act just like regular pipes in terms of flow. Instead of equalizing two pipelines, these equalize the temperature of the pipe’s contents with the surrounding air. Essentially, heat transfer between an open and closed environment.</li></ul>
+<p>With these, you can modify the way heat is transferred to the phoron line in many different ways.
+</p>
+<h4><span class="mw-headline" id="Checking_Your_Work">Checking Your Work</span></h4>
+<p>If you plan to experiment with your own designs, it’s important to be able to measure your work and compare it to your other efforts to see if you’ve made an improvement, or if you’ve messed up in some way.
+</p><p>Besides keeping a close eye on your pipes with a gas analyzer, the best way to check your work is to confer with the bridge. Ask for a thrust and acceleration reading! Simply ask them to turn on the thrusters for a minute, and take a look at the acceleration on a navigation console or ask them for it yourself.
+</p><p>Note that if the bridge reports an acceleration of 1.0 Gm/h, it’s likely to be more in reality, as the helm’s default acceleration limiter is set to 1.0 gm/h. Furthermore, they'll likely try to tell you total thrust, propellant mass, etc. from the engine console; this information is worthless to you as you can already calculate most of that from the thruster bay. Insist upon the acceleration value if you want an accurate measurement.
+</p><p>If you’ve been working on just a single set of thrusters, you might want to ask the bridge to turn on/off specific thrusters to get the readings you want.
+</p>
+<center>
+<div class="table-scroll"><table>
+<tbody><tr>
+<td colspan="2"><div><b>Engineering Department</b></div>
+</td></tr>
+<tr>
+<td><b>Head of Department</b>
+</td>
+<td><a href="../pages/chief-engineer-9fc064ed0285.html" title="Chief Engineer" rel="noopener noreferrer">Chief Engineer</a>
+</td></tr>
+<tr>
+<td><b>Personnel</b>
+</td>
+<td><a href="../pages/engineer-d93352a70395.html" title="Engineer" rel="noopener noreferrer">Engineer</a> - <a href="../pages/atmospheric-technician-b52fd0da3891.html" title="Atmospheric Technician" rel="noopener noreferrer">Atmospheric Technician</a>
+</td></tr>
+<tr>
+<td><b>Useful Guides</b>
+</td>
+<td><a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">Guide to the INDRA</a> - <a href="../pages/turbine-engine-4d3b04df79aa.html" title="Turbine Engine" rel="noopener noreferrer">Turbine Engine</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Thrusters</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/integrated-electronics-74964710d6db.html" title="Integrated Electronics" rel="noopener noreferrer">Integrated Electronics</a>
+</td></tr></tbody></table></div>
+</center>
+<center>
+<div class="table-scroll"><table class="mw-collapsible mw-collapsed wikitable">
+<tbody><tr>
+<td colspan="2"><div><b>Guides of the Horizon</b></div>
+</td></tr>
+<tr>
+<td><b>General</b>
+</td>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
+</td></tr>
+<tr>
+<td><b>Command</b>
+</td>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Guide to Standard Procedure" rel="noopener noreferrer">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a>
+</td></tr>
+<tr>
+<td><b>Security</b>
+</td>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a>
+</td></tr>
+<tr>
+<td><b>Engineering</b>
+</td>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
+</td></tr>
+<tr>
+<td><b>Medical</b>
+</td>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" title="Guide to Chemistry" rel="noopener noreferrer">Guide to Chemistry</a>
+</td></tr>
+<tr>
+<td><b>Research</b>
+</td>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a>
+</td></tr>
+<tr>
+<td><b>Operations</b>
+</td>
+<td><a href="../pages/guide-to-mining-738263bb8077.html" title="Guide to Mining" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a>
+</td></tr>
+<tr>
+<td><b>Civilian</b>
+</td>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
+</td></tr>
+<tr>
+<td><b>Non-human</b>
+</td>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
+</td></tr>
+<tr>
+<td><b>Special</b>
+</td>
+<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
+</td></tr></tbody></table></div>
+</center></div></article></div></main>
+  <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
+    <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Thrusters">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>
+    <div class="credits"><p>Article by <a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Thrusters&amp;action=history">Aurora wiki contributors</a>. <a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Thrusters&amp;oldid=33829">Source revision 33829</a> · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Thrusters">Current article</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a> where indicated.</p><p>Formatting, navigation and presentation adapted for this mirror. Images load from their original sources. Individual media may carry separate terms.</p><p>Archived by <a href="https://archive.org/details/wiki-wiki.aurorastation.org-20250921">WikiTeam export</a> on 2025-09-21.</p></div></div>
+  </footer>
+</body>
+</html>

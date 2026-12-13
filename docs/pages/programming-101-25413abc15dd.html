@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1219">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/site.js" data-root=".././"></script>
+  <title>Programming 101 · Aurora Information Uplink</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="top" class="masthead">
+    <div class="frame masthead-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>
+        <span>Aurora<span class="brand-sub">Information Uplink</span></span></a>
+      <nav aria-label="Primary"><a href="../pages/getting-started-7ec824c1a1ff.html">Start here</a><a href="../pages/guides-572cd72feb9a.html">Guides</a><a href="../pages/job-guides-1c4d25e3ea6e.html">Jobs</a><a href="../pages/the-orion-spur-6a99403cc1a4.html">Lore</a></nav>
+      <button class="search-open" type="button" hidden>Search <kbd aria-hidden="true">/</kbd></button>
+    </div>
+  </header>
+  <dialog class="search-dialog" aria-labelledby="search-title">
+    <div class="search-heading"><h2 id="search-title">Search the wiki</h2>
+      <form method="dialog"><button aria-label="Close search">×</button></form></div>
+    <input id="query" type="search" placeholder="Search articles" aria-label="Search articles" autocomplete="off">
+    <p class="search-status" role="status"></p>
+    <ul class="search-results"></ul>
+  </dialog>
+  <main id="main" class="frame article-page" tabindex="-1">
+    <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+      <a href="../articles.html">Articles</a></p>
+    <div class="article-heading"><h1>Programming 101</h1><a href="https://wiki.aurorastation.org/index.php/Programming_101">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Lecture_1:_In_the_Very_Beginning">Lecture 1: In the Very Beginning</a></li><li><a href="#Lecture_1:_Homework:_Making_a_Calculator">Lecture 1: Homework: Making a Calculator</a></li><li><a href="#Lecture_2:_More?_What_Do_You_Mean_There&#x27;s_MORE_Than_Just_Variables_and_Functions?!">Lecture 2: More? What Do You Mean There&#x27;s MORE Than Just Variables and Functions?!</a></li><li><a href="#Setup">Setup</a></li><li><a href="#Setting_up_Visual_Studio_Code">Setting up Visual Studio Code</a></li><li><a href="#Downloading_the_Base_Project">Downloading the Base Project</a></li><li><a href="#Project_Structure_&amp;_Compiling">Project Structure &amp; Compiling</a></li><li><a href="#Hosting">Hosting</a></li><li><a href="#Helpful_Resources">Helpful Resources</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><p><br>
+</p>
+
+<h2><span class="mw-headline" id="Lecture_1:_In_the_Very_Beginning">Lecture 1: In the Very Beginning</span></h2>
+<p>Topic list:
+</p>
+<ul><li>General project outline and getting things rolling.
+<ul><li>Wtf the project files are and what are they meant for.</li>
+<li>Let's get it all running for a moment and print a pretty "HELLO WORLD".</li></ul></li>
+<li>The main function, what it is, what it does.</li>
+<li><b>VARIABLES</b>
+<ul><li>What they are. (The core of programming.)</li>
+<li>How to declare, name.</li>
+<li>What values can they be given?
+<ul><li>Let's ignore objects for now, primitives only.</li>
+<li>Numbers. Strings. null.</li></ul></li>
+<li>Operations on variables. Maths! Literally. Maths.</li></ul></li>
+<li><b>FUNCTIONS</b>
+<ul><li>Code is executed SEQUENTIALLY.</li>
+<li>Functions are the same as they are in maths. Including parameters!</li>
+<li>Let's do some debugging magic with introducing a new function.</li>
+<li>Return statement and values.</li>
+<li>Implement some basic maths functions with parameters and return statements.</li>
+<li>Don't worry about stateful code for the time being. Next lecture, when we get to objects, we'll also get to worry about state.</li>
+<li>DM reference manual plug. There are many functions that already exist made ready for you!</li></ul></li>
+<li><b>CONTROL STATEMENTS</b>
+<ul><li>if-else-if-else.
+<ul><li>What classifies as truthy? TRUE/FALSE, null, "", 0.</li></ul></li>
+<li>if-eles-if-else vs if if if.</li>
+<li>Control statements with return. So early returns.
+<ul><li>Make some kind of data validation function that later does maths. Eg. only add if data is in range of [A, B]. Return error otherwise and print shit appropriately.</li></ul></li></ul></li></ul>
+<h3><span class="mw-headline" id="Lecture_1:_Homework:_Making_a_Calculator">Lecture 1: Homework: Making a Calculator</span></h3>
+<p>Objective: We make a calculator!
+</p><p>The calculator, as a minimum, should be able to:
+</p>
+<ul><li>Take two inputs from the user.</li>
+<li>Execute <b>one</b> of the following binary mathematical operations, based on user input:
+<ul><li>Multiplication (a * b);</li>
+<li>Division (a / b);</li>
+<li>Addition (a + b);</li>
+<li>Deduction (a - b).</li></ul></li>
+<li>Output the result to world (via world &lt;&lt; somestuff).</li></ul>
+<p>I've taken the liberty of dividing the task up into sections. This should (hopefully) help you better digest it! I've also hidden some spoilers/advice for things that I perceive difficult. If you get stuck, feel free to expand and see if they help out! If not, feel free to pester me via Discord. Or ask in the #lectures channel in discord.
+</p>
+<h4><span class="mw-headline" id="Section_1:_User_Input">Section 1: User Input</span></h4>
+<p>Something we didn't learn how to do was to get input from the user. But we did learn about functions! As I said during the lecture, DM comes with a lot of ready-made functions. And the one we use to get input from the user is called, you'll never guess it, input()!
+</p><p>Here's a usage example:
+</p>
+<pre>/proc/main()
+    var/a = input("Please input a number for A") as num
+</pre>
+<p>The "as num" component will ensure that the input functions returns a number, otherwise you might get a piece of text, and we all remember what happened when we tried to do "42 + "a b c"". (Bad things.) The DM reference article describing the usage of input can be found <a class="external text" href="http://www.byond.com/docs/ref/#/proc/input" rel="noopener noreferrer">here</a>.
+</p><p>Beyond numbers A and B, there's one more thing the user must select: what operation to do. This will still require the input() proc, but we need to decide how the user will communicate their wishes to us. The easiest way is to use a number, eg: 0 means add, 1 means deduct, etcetera. But you can also use text strings! Or any other trick you can find in the reference manual or come up.
+</p><p>The final thing for this section is validation! Make sure to validate your inputs! If you allow for 0 - 3 to be equations, then the user inputting 69 should surely print an error! During an error, you should also communicate the error to the user! And obviously simply exit the main function using return.
+</p><p><b>Tips:</b>
+</p>
+<ul><li>Compose a list of invalid inputs per calculation. Document it somewhere and validate accordingly.</li>
+<li>Read the DM reference article about input. It actually explains a large deal, apparently.</li></ul>
+<p><b>Bonus:</b>
+</p>
+<ul><li>Make validation of input arguments a separate proc, that takes 3 parameters: a, b, and the action.</li>
+<li>Use a list of valid strings or numbers with the input proc. This should generate buttons, instead of a text prompt.</li></ul>
+<div class="toccolours mw-collapsible mw-collapsed">
+<p><b>Spoilers:</b> Example validation
+</p>
+<div class="mw-collapsible-content">
+<pre>/proc/main()
+    var/a = ...
+    var/b = ...
+    var/action = ... //!&lt; Valid [0, 3], indicates which operation to perform.
+
+    if (action &lt; 0 || action &gt; 3)
+        world &lt;&lt; "Invalid operation specified."
+        return
+
+    if (action == 2) // 2 =&gt; division
+        if (b &lt;= 0)
+            world &lt;&lt; "Cannot divide by 0"
+            return
+</pre>
+</div></div>
+<h4><span class="mw-headline" id="Section_2:_Calculating">Section 2: Calculating</span></h4>
+<p>Now that we have our numbers and the actions, we should do some calculation! The 4 basic arithmetic calculations are easy enough to do: a + b, a - b, a / b, a * b. So all you need to do is to calculate the output accordingly, and then print it out. If your validation is on point from the previous chapter, then this should be a pretty smooth section.
+</p><p>But this is also where you can start doing more. There are more arithmetic that can be done, for example, <a class="external text" href="http://www.byond.com/docs/ref/#/operator/%7C" rel="noopener noreferrer">discrete/boolean arithmetic</a>.
+</p><p><b>Bonus:</b>
+</p>
+<ul><li>Implement more arithmetic actions.</li>
+<li>Save the sum and allow the user to do the next action with the sum.</li>
+<li>???</li></ul>
+<h2><span id="Lecture_2:_More.3F_What_Do_You_Mean_There.27s_MORE_Than_Just_Variables_and_Functions.3F.21"></span><span class="mw-headline" id="Lecture_2:_More?_What_Do_You_Mean_There's_MORE_Than_Just_Variables_and_Functions?!">Lecture 2: More? What Do You Mean There's MORE Than Just Variables and Functions?!</span></h2>
+<p>Subtitle: how I learned to live with OOP.
+</p><p>Topic list:
+</p>
+<ul><li><b>CONTROL STATEMENTS</b> (cont.)
+<ul><li>Looops.
+<ul><li>Simple for-loops. While-loops.</li></ul></li></ul></li>
+<li><b>LISTS</b>
+<ul><li>What's a list?
+<ul><li>How to create one.</li>
+<li>How to access one (index based).</li>
+<li>What's association?</li>
+<li>What the actual fuck are BYOND lists. (Key based access.)</li></ul></li>
+<li>Iteration over lists.</li>
+<li>Copying-cutting-etc.</li>
+<li><b>Pass-by-reference semantics</b>.
+<ul><li>Lists are passed by ref, they can be modified and this modification shows outside.</li></ul></li></ul></li>
+<li><b>OBJECT ORIENTED CODING</b>
+<ul><li>So uh, what's an object?
+<ul><li>Objects are a way to group code and variables.</li>
+<li>They (should) simplify code!</li>
+<li>A list as a simple object.</li></ul></li>
+<li>Single-responsibility principle somewhere here.</li>
+<li>Object instantiation.</li>
+<li>Object variable access and passing.
+<ul><li>Objects are pass-by-reference, always!</li></ul></li>
+<li>Object deletion.
+<ul><li>Why the GC hates you and your family.</li></ul></li>
+<li>Inheritance!
+<ul><li>Why it's useful?</li>
+<li>What happens to variables?</li>
+<li>What happens to procs?</li></ul></li></ul></li></ul>
+<h2><span class="mw-headline" id="Setup">Setup</span></h2>
+<h3><span class="mw-headline" id="Setting_up_Visual_Studio_Code">Setting up Visual Studio Code</span></h3>
+<p>Use <a class="external text" href="https://forums.aurorastation.org/topic/13474-matts-guide-to-contribution-and-coding/?tab=comments#comment-128708" rel="noopener noreferrer">Matt's Guide to Contribution and Coding</a> to set up Visual Studio Code and related plugins. Specifically, follow the first half of the second post. All the way up until it starts talking about the admin config.
+</p>
+<h3><span class="mw-headline" id="Downloading_the_Base_Project">Downloading the Base Project</span></h3>
+<p>The base code for this project is hosted on Github, accessible via this <a class="external text" href="https://github.com/skull132/DM-Course" rel="noopener noreferrer">repository</a>. A link to directly download the repository as a .zip file is <a class="external text" href="https://github.com/skull132/DM-Course/archive/master.zip" rel="noopener noreferrer">here</a>. To set up the project, <b>unzip the folder</b> onto your desktop or somewhere else. It can now be opened with Visual Studio Code: simply right click one of the internal folders (labelled "setX") and select "Open With Code".
+</p>
+<h3><span id="Project_Structure_.26_Compiling"></span><span class="mw-headline" id="Project_Structure_&amp;_Compiling">Project Structure &amp; Compiling</span></h3>
+<p>In Visual Studio Code, all projects should contain at least 3 files:
+</p>
+<ul><li>world.dm - Do not touch this file for now, it does some background magic to make the setup work.</li>
+<li>course.dm - This is the file you should be modifying to make stuff work! It'll contain a function called /proc/main(), which is what you should modify to make stuff happen.</li>
+<li>course.dme - This is the DM Environment file for the project. It's basically what ties the entire project together and makes it able to compile.</li></ul>
+<p>After you've made any changes to the code, you have to press <b>Ctrl-Shift-B</b> to compile the code. Compilation is required to produce the .dmb file which we will be hosting with DreamDaemon.
+</p>
+<h3><span class="mw-headline" id="Hosting">Hosting</span></h3>
+<p>After compilation, we need to host the project to join and see what our code does!
+</p><p>This is done using a program called <b>DreamDaemon</b>. It's installed in your program files, right besides DreamMaker.exe and BYOND.exe. Find it, open it. And then follow the pictorial guide to success:
+</p><p><a href="https://wiki.aurorastation.org/index.php/File:Booting_1.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/0/05/Booting_1.png"></a>
+</p><p><a href="https://wiki.aurorastation.org/index.php/File:Booting_2.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/6/6f/Booting_2.png"></a>
+</p>
+<h2><span class="mw-headline" id="Helpful_Resources">Helpful Resources</span></h2>
+<p>Here's a list of helpful resources for programming DM specifically:
+</p>
+<ul><li><a class="external text" href="http://www.byond.com/docs/guide/guide.pdf" rel="noopener noreferrer">DM Language Guide</a></li>
+<li><a class="external text" href="http://www.byond.com/docs/ref/" rel="noopener noreferrer">DM Language Reference Manual</a></li></ul></div></article></div></main>
+  <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
+    <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Programming_101">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>
+    <div class="credits"><p>Article by <a href="https://wiki.aurorastation.org/index.php?title=Programming_101&amp;action=history">Aurora wiki contributors</a>. <a href="https://wiki.aurorastation.org/index.php?title=Programming_101&amp;oldid=14617">Source revision 14617</a> · <a href="https://wiki.aurorastation.org/index.php/Programming_101">Current article</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a> where indicated.</p><p>Formatting, navigation and presentation adapted for this mirror. Images load from their original sources. Individual media may carry separate terms.</p><p>Archived by <a href="https://archive.org/details/wiki-wiki.aurorastation.org-20250921">WikiTeam export</a> on 2025-09-21.</p></div></div>
+  </footer>
+</body>
+</html>

@@ -19,7 +19,11 @@ SEEDS = (
     HOME, "Getting_Started", "Background_summary", "Guides", "Jobs",
     "New_Player_Lore_Guide", "The_Orion_Spur", "SCCV_Horizon", "Guide_to_Editing",
 )
-PUBLIC_NAMESPACES = {"Category", "Help"}
+NON_ARTICLE_NAMESPACES = {
+    "special", "media", "file", "image", "user", "template", "module", "mediawiki",
+    "talk", "user_talk", "file_talk", "image_talk", "template_talk", "module_talk",
+    "project_talk", "aurora_information_uplink_talk", "mediawiki_talk", "help_talk", "category_talk",
+}
 AGENT = "AuroraWikiMirror/1.0 (+https://github.com/Geevies/aurora-wiki)"
 RECENT_CHANGES = f"{ORIGIN}/index.php/Special:RecentChanges"
 
@@ -41,7 +45,7 @@ def linked_title(href, base):
         return None
     title = "_".join(title.split())
     namespace, colon, _ = title.partition(":")
-    if not title or (colon and namespace not in PUBLIC_NAMESPACES):
+    if not title or (colon and namespace.casefold() in NON_ARTICLE_NAMESPACES):
         return None
     return title[0].upper() + title[1:]
 
@@ -87,7 +91,7 @@ class Fetcher:
         return None, result
 
     def article_directory(self):
-        for namespace in (0, 12, 14):
+        for namespace in (0, 4, 12, 14):
             query = dict(action="query", list="allpages", aplimit="max", format="json", apnamespace=namespace)
             while True:
                 raw, status = self.get(f"{ORIGIN}/api.php?{urlencode(query)}", mime="application/json")
@@ -135,7 +139,7 @@ def crawl(cache, limit, delay, retry, discover):
         for url in fetcher.article_directory():
             enqueue(url, ORIGIN)
 
-    while queue and completed + unavailable < limit:
+    while queue and (limit is None or completed + unavailable < limit):
         title, preferred = queue.popleft()
         name = hashlib.sha256(title.encode()).hexdigest() + ".html"
         cached = cache / name
@@ -183,7 +187,7 @@ def crawl(cache, limit, delay, retry, discover):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cache", type=Path, default=Path(".cache"))
-    parser.add_argument("--limit", type=int, default=4000)
+    parser.add_argument("--limit", type=int, help="stop after this many titles when testing")
     parser.add_argument("--delay", type=float, default=0.5)
     parser.add_argument("--retry", action="store_true", help="retry pages with earlier errors")
     parser.add_argument("--links-only", action="store_true", help="skip the API and recent changes index")

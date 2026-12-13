@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1219">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/site.js" data-root=".././"></script>
+  <title>Guide to NTSL2 · Aurora Information Uplink</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="top" class="masthead">
+    <div class="frame masthead-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>
+        <span>Aurora<span class="brand-sub">Information Uplink</span></span></a>
+      <nav aria-label="Primary"><a href="../pages/getting-started-7ec824c1a1ff.html">Start here</a><a href="../pages/guides-572cd72feb9a.html">Guides</a><a href="../pages/job-guides-1c4d25e3ea6e.html">Jobs</a><a href="../pages/the-orion-spur-6a99403cc1a4.html">Lore</a></nav>
+      <button class="search-open" type="button" hidden>Search <kbd aria-hidden="true">/</kbd></button>
+    </div>
+  </header>
+  <dialog class="search-dialog" aria-labelledby="search-title">
+    <div class="search-heading"><h2 id="search-title">Search the wiki</h2>
+      <form method="dialog"><button aria-label="Close search">×</button></form></div>
+    <input id="query" type="search" placeholder="Search articles" aria-label="Search articles" autocomplete="off">
+    <p class="search-status" role="status"></p>
+    <ul class="search-results"></ul>
+  </dialog>
+  <main id="main" class="frame article-page" tabindex="-1">
+    <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+      <a href="../articles.html">Articles</a></p>
+    <div class="article-heading"><h1>Guide to NTSL2</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_NTSL2">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Overview">Overview</a></li><li><a href="#Functions_Reference">Functions Reference</a></li><li><a href="#Global_Functions">Global Functions</a></li><li><a href="#Math_Library">Math Library</a></li><li><a href="#String_Library">String Library</a></li><li><a href="#Term_Library">Term Library</a></li><li><a href="#Syntax">Syntax</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div> <center>
+<p><b>This section or article is outdated.</b></p>
+<p><b>Additional information:</b> NTSL2 is currently nonfunctional.
+</p>
+<p>This article or section is outdated and the information contained in it should not be relied upon, but the page is being preserved.</p>
+</center></div>
+
+<h2><span class="mw-headline" id="Overview">Overview</span></h2>
+<p>NTSL2+ is the programming language used aboard the station for modular computers and telecommunications, you can design a lot of interesting things with it, this guide will act as a starting place and reference for enterprising programmers aboard the Aurora.
+</p>
+<h2><span class="mw-headline" id="Functions_Reference">Functions Reference</span></h2>
+<h3><span class="mw-headline" id="Global_Functions">Global Functions</span></h3>
+<div class="table-scroll"><table class="wikitable sortable">
+<tbody><tr>
+<th>Global Functions</th>
+<th>These functions can typically be used globally.
+</th></tr>
+<tr>
+<td>print(x)</td>
+<td>Prints its argument to the output and appends a new line.
+</td></tr>
+<tr>
+<td>write(x)</td>
+<td>Prints its argument to the output.
+</td></tr>
+<tr>
+<td>type(x)</td>
+<td>Returns the type of x.
+</td></tr>
+<tr>
+<td>tostring(x)</td>
+<td>Returns X as string.
+</td></tr>
+<tr>
+<td>tonumber(x)</td>
+<td>Returns X as number.
+</td></tr>
+</tbody></table></div>
+<p><br>
+</p>
+<h3><span class="mw-headline" id="Math_Library">Math Library</span></h3>
+<div class="table-scroll"><table class="wikitable sortable">
+<tbody><tr>
+<th>Math Library</th>
+<th>An assortment of math related functions.
+</th></tr>
+<tr>
+<td>math.sin(x)</td>
+<td>Returns the sine of X. Probably uses radians, maybe.
+</td></tr>
+<tr>
+<td>math.cos(x)</td>
+<td>Returns the cosine of X.
+</td></tr>
+<tr>
+<td>math.tan(x)</td>
+<td>Returns the tangent of X
+</td></tr>
+<tr>
+<td>math.asin(x)</td>
+<td>Returns the inverse sine of X, as in, what angle gives a sine of X. X is between -1 and 1.
+</td></tr>
+<tr>
+<td>math.acos(x)</td>
+<td>Inverse cosine function, x is between -1 and 1
+</td></tr>
+<tr>
+<td>math.atan(x, y) OR math.atan(x)</td>
+<td>Inverse tangent function, either from a pair of coordinates (x and y) or a slope (x)
+</td></tr>
+<tr>
+<td>math.floor(x[, r])</td>
+<td>Rounds X to the greatest integer lower than it. Rounds to r places, or after the decimal point by default.
+</td></tr>
+<tr>
+<td>math.atan(x, y) OR math.atan(x)</td>
+<td>Inverse tangent function, either from a pair of coordinates (x and y) or a slope (x)
+</td></tr>
+<tr>
+<td>math.floor(x[, r])</td>
+<td>Rounds X to the greatest integer lower than it. Rounds to r places, or after the decimal point by default.
+</td></tr>
+<tr>
+<td>math.atan(x, y) OR math.atan(x)</td>
+<td>Inverse tangent function, either from a pair of coordinates (x and y) or a slope (x)
+</td></tr>
+<tr>
+<td>math.floor(x[, r])</td>
+<td>Rounds X to the greatest integer lower than it. Rounds to r places, or after the decimal point by default.
+</td></tr>
+<tr>
+<td>math.atan(x, y) OR math.atan(x)</td>
+<td>Inverse tangent function, either from a pair of coordinates (x and y) or a slope (x)
+</td></tr>
+<tr>
+<td>math.floor(x[, r])</td>
+<td>Rounds X to the greatest integer lower than it. Rounds to r places, or after the decimal point by default.
+</td></tr>
+<tr>
+<td>math.acos(x)</td>
+<td>Inverse cosine function, x is between -1 and 1
+</td></tr>
+<tr>
+<td>math.ceil(x[, r])</td>
+<td>Rounds X to the smallest integer greater than it. Rounds to r places, or after the decimal point by default.
+</td></tr>
+<tr>
+<td>math.round(x[, r])</td>
+<td>Rounds X according to the principle of "round up on 5 or above, round down otherwise" Rounds to r places, or after the decimal point by default.
+</td></tr>
+<tr>
+<td>math.max(x, y)</td>
+<td>Returns the largest of its two arguments.
+</td></tr>
+<tr>
+<td>math.clamp(low, num, high)</td>
+<td>If num is lower than low, returns low. If num is higher than high, returns high. Otherwise, it returns numb. Equivalent to math.max(low, math.min(high, num))
+</td></tr>
+<tr>
+<td>math.random(high o math.random(low, high)</td>
+<td>math.random(high) returns a random decimal between 0 and high. math.random(low, high) returns a random number between low and high.
+</td></tr>
+<tr>
+<td>math.abs(x)</td>
+<td>Returns the absolute value of X.
+</td></tr>
+<tr>
+<td>math.deg(x)</td>
+<td>Converts x from radians to degrees.
+</td></tr>
+<tr>
+<td>math.rad(x)</td>
+<td>Converts x from degrees to radian.
+</td></tr>
+<tr>
+<td>math.pi</td>
+<td>Pi.
+</td></tr>
+</tbody></table></div>
+<h3><span class="mw-headline" id="String_Library">String Library</span></h3>
+<p>String Library
+</p>
+<div class="table-scroll"><table class="wikitable sortable">
+<tbody><tr>
+<th>String Library</th>
+<th>These are strings.
+</th></tr>
+<tr>
+<td>string.sub(string, start[, end])</td>
+<td>Returns the substring of string from position start to position end. If end is not specified, it is the end of the string.
+</td></tr>
+<tr>
+<td>string.match(string, pattern)</td>
+<td>Searches string for instances of pattern and returns the matched value of the matched groups. If there are multiple, then it returns as a list.. Can use regex.
+</td></tr>
+<tr>
+<td>string.gmatch(string, pattern)</td>
+<td>Returns an iterator function that finds all matches (similar to string.match) in a string.
+</td></tr>
+<tr>
+<td>string.gsub(string, pattern, replacement)</td>
+<td>Replaces all instances of pattern with replacement. Can use regex.
+</td></tr>
+<tr>
+<td>string.upper(string)</td>
+<td>Returns string but uppercase.
+</td></tr>
+<tr>
+<td>string.lower(string)</td>
+<td>Returns string but lowercase.
+</td></tr>
+<tr>
+<td>string.reverse(string)</td>
+<td>Reverses the string.
+</td></tr>
+</tbody></table></div>
+<p><br>
+</p><p><br>
+</p>
+<h3><span class="mw-headline" id="Term_Library">Term Library</span></h3>
+<div class="table-scroll"><table class="wikitable sortable">
+<tbody><tr>
+<th>Term Library</th>
+<th>These are terms.
+</th></tr>
+<tr>
+<td>term.set_foreground(r, g, b)</td>
+<td>Sets the text color to (r, g, b). Scaled from 0 - 1.
+</td></tr>
+<tr>
+<td>term.get_foreground()</td>
+<td>Returns the text color.
+</td></tr>
+<tr>
+<td>term.set_background(r, g, b)</td>
+<td>Sets the background color to (r, g, b). Scaled from 0 - 1.
+</td></tr>
+<tr>
+<td>term.get_background()</td>
+<td>Returns the background color.
+</td></tr>
+<tr>
+<td>term.set_cursor(x, y)</td>
+<td>Sets the cursor to the position x, y. The top left is 0, 0.
+</td></tr>
+<tr>
+<td>term.set_cursor_x(x)</td>
+<td>Sets the cursor's x position to x. The left side is 0.
+</td></tr>
+<tr>
+<td>term.set_cursor_y(y)</td>
+<td>Sets the cursor's y position to y. The top line is 0.
+</td></tr>
+<tr>
+<td>term.get_cursor(), term.get_cursor_x(), term.get_cursor_y()</td>
+<td>Returns the cursor's position, the cursor's x position, or the cursor's y position, respectively.
+</td></tr>
+<tr>
+<td>term.clear()</td>
+<td>Clears the screen with the preset background colour.
+</td></tr>
+<tr>
+<td>term.write()</td>
+<td>Same as write().
+</td></tr>
+<tr>
+<td>term.get_size()</td>
+<td>Gets the size of the terminal.
+</td></tr>
+<tr>
+<td>term.get_width()</td>
+<td>Returns the width of the terminal.
+</td></tr>
+<tr>
+<td>term.get_height()</td>
+<td>Returns the height of the terminal.
+</td></tr>
+<tr>
+<td>term.set_topic(x, y, width, height, topic_name)</td>
+<td>Creates a button/link at (x, y) with width width and height height, and a corresponding topic topic_name. If topic_name begins with&nbsp;?, it allows you to input text, and the corresponding topic will be "topic_name?input". If text is written over this with write or similar, this will be cleared.
+</td></tr>
+</tbody></table></div>
+<p><br>
+</p><p><br>
+</p>
+<h3><span class="mw-headline" id="Syntax">Syntax</span></h3>
+<ul><li>Variables must start with a letter, but can otherwise contain any alphanumeric character.</li></ul>
+<p>Variables can be assigned to with <b>name = value</b>.
+</p><p>Local variables can be made with <b>var name = value</b> or <b>local name = value</b>.
+</p>
+<ul><li>Tables are values that can be indexed and can contain multiple values. They are also sometimes referred to as lists. They are constructed in the following format:</li></ul>
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>{key1 = value1, key2 = value2, key3 = value3...}</pre></div>
+<p>The final value can have a comma after it, but it is not mandatory. Tables can be indexed as <b>name[index]</b>.
+</p>
+<ul><li>Functions can be made in the following format (the default value parameters are optional and can be left out):</li></ul>
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr mw-highlight-lines" dir="ltr"><pre>function funcname(arg1=defaultvalue1, arg2=defaultvalue2){
+	...code...
+}</pre></div>
+<ul><li>Arguments can have any name a variable can take, and can be assigned default values.</li></ul>
+<ul><li>Varargs are also usable:</li></ul>
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>	function funcname(... args){...code...}</pre></div>
+<ul><li>The various arguments provided to the function will be combined into a list and stored in the local variable args, or whatever name is provided. Brackets for arguments are optional if you have an anonymous function with one argument:</li></ul>
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>funcname  = function arg{...code...}</pre></div>
+<ul><li>They can even be constructed in lambda calculus style (the default value parameters are optional and can be left out):</li></ul>
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre> (arg1=defaultvalue1, arg2=defaultvalue2) =&gt; {...code...}</pre></div>
+<p>In the function style, function can be abbreviated to func. Varargs can also be used in the lambda calculus style. Single variable lambda calculus functions can be further simplified into
+</p>
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre> arg =&gt; {...code...}</pre></div>
+<ul><li>Member functions of an object can be called in the form object.function(object, other_arguments) or object::function(other_arguments). These function identically.</li></ul>
+<ul><li>Strings can be constructed in three ways: "content", ‘content’, or `content`.</li></ul>
+<ul><li>These are functionally identical except for in the last case, where expressions in square brackets will be evaluated and inserted into the string. This means that `con[expression]tent` is equivalent to instead performing two concatenation operations and one tostring call, "con" .. tostring(expression) .. "tent"</li></ul>
+<h4><span id="Program_Flow.2FStructure"></span><span class="mw-headline" id="Program_Flow/Structure">Program Flow/Structure</span></h4>
+<ul><li>IF/ELSE:</li></ul>
+<p>IF/ELSE conditionals are part of the main program flow:
+</p>
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr mw-highlight-lines" dir="ltr"><pre>	if(condition){
+		...code…
+	} else {
+		...code...
+	}</pre></div>
+<ul><li>WHEN:</li></ul>
+<p>WHEN conditionals are similar to IF conditionals, but are asynchronous and occur outside of the main program’s flow. They also expose their arguments to the scope of its block. A typical case is the topic variable which is set in term.topic events.
+</p>
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr mw-highlight-lines" dir="ltr"><pre>	when(event){
+		...code…
+	}</pre></div>
+<ul><li>WITH:</li></ul>
+<p>WITH block exposes a list/table to the scope of its block, typically used for making library referencing easier:
+</p>
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr mw-highlight-lines" dir="ltr"><pre>	with(event){
+		...code...
+	}</pre></div>
+<p>An example is used in Telecomms scripts to save the constant references to tcomm:
+</p>
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr mw-highlight-lines" dir="ltr"><pre>	with(tcomm){
+		when onmessage{
+			broadcast(...)
+		}
+	}</pre></div>
+<ul><li>FOR:</li></ul>
+<p>FOR loops have two alternate forms.
+	List Iteration FOR Loop:
+</p>
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr mw-highlight-lines" dir="ltr"><pre>	for(var in list){
+		...code...
+	}</pre></div>
+<p>	In this form, it iterates over the contents of <b>list</b>, setting <b>var</b> equal to them one at a time. <b>list</b> can instead be an iterator function as well, such as <b>string.gmatch</b>
+	OR
+	Variable Iteration FOR Loop:
+</p>
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr mw-highlight-lines" dir="ltr"><pre>	for(i=initial; condition; step){
+		...code...
+	}</pre></div>
+<p>	Where <b>i</b> is any variable, <b>initial</b> is the initial value, <b>condition</b> is any condition (presumably involving said variable, but not necessarily), <b>step</b> is some form of increment/decrement such as <b>i++</b>, <b>i--</b>, <b>++i</b>, <b>--i</b>, etc. This runs the for loop until <b>condition</b> is false, executing <b>step</b> after every iteration.
+</p>
+<ul><li>WHILE loop:</li></ul>
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr mw-highlight-lines" dir="ltr"><pre>	while(condition){
+		...code...
+	}</pre></div>
+<ul><li>SWITCH block:</li></ul>
+<p>Evaluates <b>condition</b>, runs whichever code block's label corresponds to that condition or, if none is found, the block labelled <b>default</b>. If a break or return isn’t reached, the program will fall through to the next condition.
+</p>
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr mw-highlight-lines" dir="ltr"><pre>	switch(condition){
+		:label1
+			...code...
+		:label2
+			...code...
+		:default
+			...code...
+		...
+	}</pre></div>
+<ul><li>Ternary:</li></ul>
+<p>Evaluates <i>expression</i>, if <i>expression</i> is true returns <i>on_true</i>, otherwise returns <i>on_false</i>.
+</p>
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>	expression&nbsp;? on_true&nbsp;: on_false</pre></div>
+<ul><li>Eval:</li></ul>
+<p>A very powerful, very dangerous function. Produces a function from NTSL2+ code contained in a string. Format is <b>eval expression</b>.
+</p>
+<ul><li>The Deoperator:</li></ul>
+<p>Takes the form of either <b>@operator</b> or <b>@expression</b>. In the case of an operator, returns a function that behaves like that operator (With priority to binary operators). So <b>@+</b> is equivalent to <b>(a,b)=&gt;a+b</b>, though runs slightly faster. When an expression is used, this functions as a niladic operator, so is equivalent to <b>()=&gt;expression</b>.
+</p><p><b>+</b>, <b>-</b>, <b>*</b>, <b>/</b>, <b>^</b>, <b>%</b>, <b>and</b>/<b>&amp;&amp;</b>, <b>or</b>/<b>||</b>, <b>&lt;</b>, <b>&gt;</b>, <b>&lt;=</b>, <b>&gt;=</b>, <b>==</b>, and <b>!=</b> all operate as expected.
+</p><p>Concatenation is performed by <b>expr1 .. expr2</b>.
+</p><p>The length of the text representation of a string, or the number of elements in a list, can be found with <b>#expression</b>.
+</p><p>Logical negation is performed with <b>!expression</b>, binary negation is performed with <b>~expression</b>, decimal unary negation is performed with <b>-expression</b>.
+</p><p>Integer division can be performed with <b>expression1 // expression2</b>.
+</p><p>Modulo can be performed with <b>expression1&nbsp;% expression2</b>.
+</p><p>Bitwise operators are also available, such as <b>|</b>, <b>&amp;</b>, <b>&lt;&lt;</b>, <b>&gt;&gt;</b>, <b>&amp;</b>, and <b>expression1 ~ expression2</b> (xor, do not confuse with unary base 2 negation)
+</p></div></article></div></main>
+  <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
+    <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Guide_to_NTSL2">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>
+    <div class="credits"><p>Article by <a href="https://wiki.aurorastation.org/index.php?title=Guide_to_NTSL2&amp;action=history">Aurora wiki contributors</a>. <a href="https://wiki.aurorastation.org/index.php?title=Guide_to_NTSL2&amp;oldid=29403">Source revision 29403</a> · <a href="https://wiki.aurorastation.org/index.php/Guide_to_NTSL2">Current article</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a> where indicated.</p><p>Formatting, navigation and presentation adapted for this mirror. Images load from their original sources. Individual media may carry separate terms.</p><p>Archived by <a href="https://archive.org/details/wiki-wiki.aurorastation.org-20250921">WikiTeam export</a> on 2025-09-21.</p></div></div>
+  </footer>
+</body>
+</html>

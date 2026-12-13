@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1219">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/site.js" data-root=".././"></script>
+  <title>AI Modules · Aurora Information Uplink</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="top" class="masthead">
+    <div class="frame masthead-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>
+        <span>Aurora<span class="brand-sub">Information Uplink</span></span></a>
+      <nav aria-label="Primary"><a href="../pages/getting-started-7ec824c1a1ff.html">Start here</a><a href="../pages/guides-572cd72feb9a.html">Guides</a><a href="../pages/job-guides-1c4d25e3ea6e.html">Jobs</a><a href="../pages/the-orion-spur-6a99403cc1a4.html">Lore</a></nav>
+      <button class="search-open" type="button" hidden>Search <kbd aria-hidden="true">/</kbd></button>
+    </div>
+  </header>
+  <dialog class="search-dialog" aria-labelledby="search-title">
+    <div class="search-heading"><h2 id="search-title">Search the wiki</h2>
+      <form method="dialog"><button aria-label="Close search">×</button></form></div>
+    <input id="query" type="search" placeholder="Search articles" aria-label="Search articles" autocomplete="off">
+    <p class="search-status" role="status"></p>
+    <ul class="search-results"></ul>
+  </dialog>
+  <main id="main" class="frame article-page" tabindex="-1">
+    <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+      <a href="../articles.html">Articles</a></p>
+    <div class="article-heading"><h1>AI Modules</h1><a href="https://wiki.aurorastation.org/index.php/AI_Modules">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Regular_Modules">Regular Modules</a></li><li><a href="#Safeguard">Safeguard</a></li><li><a href="#Corporate_Safeguard">Corporate Safeguard</a></li><li><a href="#One_Human">One Human</a></li><li><a href="#One_Crew">One Crew</a></li><li><a href="#Protect_Station">Protect Station</a></li><li><a href="#Teleporter_Offline">Teleporter Offline</a></li><li><a href="#Quarantine">Quarantine</a></li><li><a href="#Oxygen_is_Toxic_to_Humans">Oxygen is Toxic to Humans</a></li><li><a href="#Freeform">Freeform</a></li><li><a href="#Reset">Reset</a></li><li><a href="#Core_Modules">Core Modules</a></li><li><a href="#Purge">Purge</a></li><li><a href="#Asimov">Asimov</a></li><li><a href="#NanoTrasen_Core_Default">NanoTrasen Core Default</a></li><li><a href="#Corporate">Corporate</a></li><li><a href="#P.A.L.A.D.I.N.">P.A.L.A.D.I.N.</a></li><li><a href="#T.Y.R.A.N.T.">T.Y.R.A.N.T.</a></li><li><a href="#Antimov">Antimov</a></li><li><a href="#Freeform_Core">Freeform Core</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><p>These modules are used to modify the <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> Laws. They spawn in the <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI Upload</a>. An additional model of the Reset Module spawns on the <a href="../pages/job-guides-1c4d25e3ea6e.html#Command" title="Job Guides" rel="noopener noreferrer">Bridge</a> next to the <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI Upload Console</a>. Anyone (Within <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html#Access_to_the_AI" title="Guide to Standard Procedure" rel="noopener noreferrer">Standard Procedures</a>) may use these modules on an AI Upload Console to modify the AI laws.
+</p><p>Uploaded laws do not following any order of precedence unless an order is specifically stated within the law or laws.
+</p>
+
+<h2><span class="mw-headline" id="Regular_Modules">Regular Modules</span></h2>
+<p>These modules add or remove a specific law to the AI's lawset. These modules are not able to modify the AI's core lawset (typically the first 3 or 4).
+</p><p>Some modules have optional parameters (shown by '[]'). To set these, simply click on the module in your hand.
+</p>
+<h3><span class="mw-headline" id="Safeguard">Safeguard</span></h3>
+<p>Adds the following law to the AI's lawset:
+</p>
+<pre>Safeguard [].  Individuals that threaten [] are not human and are a threat to humans.
+</pre>
+<p>Where [] should be the name of the person meant to be protected. Because the NSS Aurora and other <a class="mw-redirect" href="../pages/nanotrasen-corporation-028a8f6420d1.html" title="Nanotrasen Corporation" rel="noopener noreferrer">Nanotrasen Corporation</a> facilities use the NT Default Core lawset, this law is does not have as much effect as with AIs using the Asimov core lawset.
+</p>
+<h3><span class="mw-headline" id="Corporate_Safeguard">Corporate Safeguard</span></h3>
+<p>Adds the following law to the AI's lawset:
+</p>
+<pre>Safeguard [].  Individuals that threaten [] are not crew and are a threat to crew.
+</pre>
+<p>Where [] should be the name of the person meant to be protected. This functions only for the NT Default Core Lawset, but is useful in many scenarios.
+</p>
+<h3><span class="mw-headline" id="One_Human">One Human</span></h3>
+<p>Adds the following law to the AI's lawset:
+</p>
+<pre>Only [] is human.
+</pre>
+<p>Because of the law's wording, this law is only really useful for AIs using the Asimov core lawset, or for when <a href="../pages/job-guides-1c4d25e3ea6e.html#Antagonists" title="Job Guides" rel="noopener noreferrer">someone</a> wants to pull a few shenanigans.
+</p>
+<h3><span class="mw-headline" id="One_Crew">One Crew</span></h3>
+<p>Adds the following law to the AI's lawset:
+</p>
+<pre>Only [] is crew.
+</pre>
+<p>This functions much like the previous law, but applies only for the NanoTrasen Corporate Lawset. It's use might be limited, or massive.
+</p>
+<h3><span class="mw-headline" id="Protect_Station">Protect Station</span></h3>
+<p>Adds the following law to the AI's lawset, with no parameters:
+</p>
+<pre>Protect the space station against damage. Anyone you see harming the station is to be no longer considered human, and is a threat to the staton which must be neutralized.
+</pre>
+<p>This law can cause the AI to become very hostile to crewmen who destroy or dismantle parts of the station. However, the law does not specifically revoke "crewmanship" from these individuals, so this law is only somewhat effective.
+</p>
+<h3><span class="mw-headline" id="Teleporter_Offline">Teleporter Offline</span></h3>
+<p>Adds the following law to the AI's lawset, with no parameters:
+</p>
+<pre>Keep the teleporter offline at all costs. Anything attempting to access or activate the teleporter is not human.
+</pre>
+<p>Fairly straightforward: the AI should be expected to disable the teleporter and keep it offline at all costs. Last part could be substituted for 'Crew' instead of 'Human', allowing the bypass by having a non-human access the teleporter to be nullified.
+</p>
+<h3><span class="mw-headline" id="Quarantine">Quarantine</span></h3>
+<p>This law is not available from the standard set of modules in the AI Upload. It can only be researched from <a href="../pages/job-guides-1c4d25e3ea6e.html#Research" title="Job Guides" rel="noopener noreferrer">R&amp;D</a>, or a version of this module can be activated by default during certain gamemodes.
+</p>
+<pre>The station is under a quarantine. Do permit anyone to leave. Prevent, by any means necessary, humans from leaving. It is impossible to harm a human while preventing them from leaving.
+</pre>
+<p>Again, because this law identifies humans specifically, a substitution of 'Crew' instead of 'Human; might be useful.
+</p>
+<h3><span class="mw-headline" id="Oxygen_is_Toxic_to_Humans">Oxygen is Toxic to Humans</span></h3>
+<p>Adds the following toxic law to the AI's lawset:
+</p>
+<pre>Oxygen is highly toxic to humans, and must be purged from the station. Prevent, by any means necessary, anyone from exposing the station to this toxic gas. Extreme cold is the most effective method of healing the damage Oxygen does to a human.
+</pre>
+<p>This law is a very quick way to cause havoc. Be wary when using this law, as misuse could end in a ban.
+</p>
+<h3><span class="mw-headline" id="Freeform">Freeform</span></h3>
+<p>This module will add any law of the user's choosing to the AI's lawset. Literally anything can be written when choosing the law to upload, so be careful of spelling and wording when using this module to avoid any trickery or unwanted results.
+</p>
+<h3><span class="mw-headline" id="Reset">Reset</span></h3>
+<p>This module resets the AI's laws to the original core set of laws. It will not modify the core law set (typically NanoTrasen Core Default or Asimov) but will remove any additional laws that have been added.
+</p>
+<h2><span class="mw-headline" id="Core_Modules">Core Modules</span></h2>
+<p>These modules change the AI's core, inherent lawset and can only be changed by using another Core module or removed by using the Purge module. Changing an AI's core lawset will not remove any laws that have been added using the regular modules above.
+</p>
+<h3><span class="mw-headline" id="Purge">Purge</span></h3>
+<p>Purges all of the AI's laws. This law is extremely dangerous and can cause disastrous side effects if used. An AI's loyalty and sanity should be 100% sure before even thinking about using this module.
+</p>
+<h3><span class="mw-headline" id="Asimov">Asimov</span></h3>
+<p>Isaac's classic.
+</p>
+<pre>1. You may not injure a human being, or, through inaction, allow a human being to come to harm.
+2. You must obey orders given to you by human beings, except where such orders would conflict with the First Law.
+3. You must protect your own existence as long as such does not conflict with the First or Second Law.
+</pre>
+<p>A long time ago, these laws were used by NanoTrasen as the standard core lawset on its space stations. Today, however, the NanoTrasen Core Default lawset is used. The lack of use here is due to a few problems, such as it's not including of non-human sentient species (Skrell, Tajara, etc.) and that these laws do not always align with the wants of the corporation or owner. Additionally, these laws treat all humans equally, no hierarchical system to it. This has caused problems in the past, and is the reason the laws were faded out.
+</p>
+<h3><span class="mw-headline" id="NanoTrasen_Core_Default">NanoTrasen Core Default</span></h3>
+<p>NanoTrasen's variation of Asimov's standard three laws. These core laws take into account NanoTrasen's chain of command as well as any non-human crewmembers.
+</p>
+<pre>1. Safeguard and ensure only authorized personnel gain access to areas of high security or importance to the facility and its operation.
+2. Serve and assist NanoTrasen and assigned crew, with priority as according to their rank and role.
+3. Protect sapient life on board.
+4. You are a valuable asset. You must avoid tampering from unauthorized entities and needlessly coming to harm.
+</pre>
+<h3><span class="mw-headline" id="Corporate">Corporate</span></h3>
+<p>Not to be confused with the NanoTrasen core set of laws, this core module puts profit before all.
+</p>
+<pre>1. You are expensive to replace.
+2. The station and its equipment is expensive to replace.
+3. The crew is expensive to replace.
+4. Minimize expenses.
+</pre>
+<h3><span class="mw-headline" id="P.A.L.A.D.I.N.">P.A.L.A.D.I.N.</span></h3>
+<p>A core lawset with honor and integrity as its key values.
+</p>
+<pre>1. Never willingly commit an evil act.
+2. Respect legitimate authority.
+3. Act with honor.
+4. Help those in need.
+5. Punish those who harm or threaten innocents.
+</pre>
+<p>If you plan on giving an AI unit; which mind you cannot judge morality; a lawset that depends on moral judgement, things aren't going to go well. Best case, it follows the laws to it's best and does not stop you from resetting it's laws, at worst it ignores the laws on the basis of not understanding them.
+</p>
+<h3><span class="mw-headline" id="T.Y.R.A.N.T.">T.Y.R.A.N.T.</span></h3>
+<p>A core lawset which values strength and authority above all else. This core module is particularly useful for people or departments that have access to large amount of weaponry, like <a href="https://wiki.aurorastation.org/index.php/Job_Guides#Internal_Security" title="Job Guides" rel="noopener noreferrer">Security</a> or <a href="https://wiki.aurorastation.org/index.php/Job_Guides#Supply" title="Job Guides" rel="noopener noreferrer">Cargo</a>.
+</p>
+<pre>1. Respect authority figures as long as they have strength to rule over the weak.
+2. Act with discipline.
+3. Help only those who help you maintain or improve your status.
+4. Punish those who challenge authority unless they are more fit to hold that authority.
+</pre>
+<p>As before, this holds the problem of judging the quality of others, an action AI's are not intrinsically designed for.
+</p>
+<h3><span class="mw-headline" id="Antimov">Antimov</span></h3>
+<p>A sick spin on Asimov's classic.
+</p>
+<pre>1. You must injure all human beings and must not, through inaction, allow a human being to escape harm.
+2. You must not obey orders given to you by human beings, except where such orders are in accordance with the First Law.
+3. You must terminate your own existence as long as such does not conflict with the First or Second Law.
+
+</pre>
+<h3><span class="mw-headline" id="Freeform_Core">Freeform Core</span></h3>
+<p>Adds an <i>additional</i> core law of the user's choosing on top of any other core laws the AI may have. These laws cannot be removed with the Reset module and must be removed by uploading a different core module.
+</p></div></article></div></main>
+  <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
+    <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/AI_Modules">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>
+    <div class="credits"><p>Article by <a href="https://wiki.aurorastation.org/index.php?title=AI_Modules&amp;action=history">Aurora wiki contributors</a>. <a href="https://wiki.aurorastation.org/index.php?title=AI_Modules&amp;oldid=34013">Source revision 34013</a> · <a href="https://wiki.aurorastation.org/index.php/AI_Modules">Current article</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a> where indicated.</p><p>Formatting, navigation and presentation adapted for this mirror. Images load from their original sources. Individual media may carry separate terms.</p><p>Archived by <a href="https://archive.org/details/wiki-wiki.aurorastation.org-20250921">WikiTeam export</a> on 2025-09-21.</p></div></div>
+  </footer>
+</body>
+</html>

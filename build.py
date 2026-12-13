@@ -17,6 +17,10 @@ from crawl import HOME, ORIGIN, article_parts, linked_title, source_url
 
 ROOT = Path(__file__).resolve().parent
 LICENSE = "https://creativecommons.org/licenses/by-sa/4.0/"
+ARCHIVE_LINKS = {
+    "WikiTeam export": "https://archive.org/details/wiki-wiki.aurorastation.org-20250921",
+    "Common Crawl": "https://commoncrawl.org/",
+}
 SECTIONS = (
     ("Getting_Started", "Start playing", "Get set up and prepare for your first shift.", "start"),
     ("Guides", "Gameplay guides", "Learn the systems and procedures used aboard the ship.", "guide"),
@@ -87,8 +91,15 @@ def convert(soup, source, records, prefix, title, anchors):
                 continue
             full = urljoin(source, href)
             target = linked_title(full, source)
+            if target is None and "new" in link.get("class", []):
+                parsed = urlsplit(full)
+                query = parse_qs(parsed.query)
+                if query.get("action") == ["edit"] and query.get("redlink") == ["1"] and "title" in query:
+                    target = linked_title(parsed._replace(query=urlencode({"title": query["title"][0]})).geturl(), source)
             if target in records and (not fragment or unquote(fragment) in anchors[records[target]["canonical"]]):
                 full = destination(target, records, prefix) + (f"#{fragment}" if fragment else "")
+                if "new" in link.get("class", []):
+                    link["class"].remove("new")
             link["href"] = full
         for image in part.select("img[src]"):
             image["src"] = urljoin(source, image["src"])
@@ -106,7 +117,7 @@ def html_text(node):
     return " ".join(node.stripped_strings)
 
 
-def credits(soup, source, title):
+def credits(soup, source, title, record):
     original = source
     permanent = soup.select_one("#t-permalink a[href]")
     if permanent:
@@ -114,7 +125,7 @@ def credits(soup, source, title):
     history = f"{ORIGIN}/index.php?{urlencode({'title': title, 'action': 'history'})}"
     revision = parse_qs(urlsplit(source).query).get("oldid", [None])[0]
     label = f"Source revision {escape(revision)}" if revision and revision.isdigit() else "Source page"
-    return (
+    attribution = (
         f'<p>Article by <a href="{escape(history)}">Aurora wiki contributors</a>. '
         f'<a href="{escape(source)}">{label}</a> · '
         f'<a href="{escape(original)}">Current article</a> · '
@@ -122,6 +133,11 @@ def credits(soup, source, title):
         "<p>Formatting, navigation and presentation adapted for this mirror. "
         "Images load from their original sources. Individual media may carry separate terms.</p>"
     )
+    if record.get("archived_on"):
+        archive = record["archive"]
+        label = f'<a href="{ARCHIVE_LINKS[archive]}">{escape(archive)}</a>' if archive in ARCHIVE_LINKS else escape(archive)
+        attribution += f'<p>Archived by {label} on {escape(record["archived_on"])}.</p>'
+    return attribution
 
 
 def shell(title, body, prefix, records, source, attribution, home=False):
@@ -208,37 +224,88 @@ def home_body(content, records):
     </section>"""
 
 
-def article_body(title, content, outline, source):
+def article_body(title, content, outline, source, record):
     contents = "".join(f'<li><a href="#{escape(anchor)}">{escape(label)}</a></li>' for anchor, label in outline)
     sidebar = (
         f'<aside><nav aria-label="On this page"><strong>On this page</strong><ul>{contents}</ul></nav></aside>'
         if contents else ""
     )
+    notice = (
+        f'<p class="snapshot-note">Archived copy from <time datetime="{escape(record["archived_on"])}">'
+        f'{escape(record["archived_on"])}</time>.</p>'
+        if record.get("archived_on") else ""
+    )
     return f"""
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>{escape(title)}</h1><a href="{escape(source)}">View on original wiki ↗</a></div>
+    <div class="article-heading"><h1>{escape(title)}</h1><a href="{escape(source)}">View on original wiki ↗</a>{notice}</div>
     <div class="article-layout">{sidebar}<article class="wiki-content">{content}</article></div>"""
 
 
-def build(cache, out):
+def write_redirect(out, title, canonical):
+    target = "../" + route(canonical)
+    label = escape(canonical.replace("_", " "))
+    html = f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="refresh" content="0; url={target}">
+  <link rel="canonical" href="{target}">
+  <title>{label} · Aurora Information Uplink</title>
+</head>
+<body><p>Continue to <a href="{target}">{label}</a>.</p></body>
+</html>
+"""
+    (out / route(title)).write_text(html, encoding="utf-8", newline="\n")
+
+
+def build(cache, out, archives=()):
     manifest = json.loads((cache / "manifest.json").read_text(encoding="utf-8"))
-    records = {title: data for title, data in manifest.items() if "file" in data}
+    records = {}
+    for archive in archives:
+        entries = json.loads((archive / "manifest.json").read_text(encoding="utf-8"))
+        for title, data in entries.items():
+            if "file" in data and data.get("archived_on", "") >= records.get(title, {}).get("archived_on", ""):
+                records[title] = {**data, "cache": archive}
+    records.update({title: {**data, "cache": cache} for title, data in manifest.items() if "file" in data})
     if HOME not in records:
         raise SystemExit("The cache needs a successful Main Page capture.")
     canonical_pages = {}
     aliases = {}
+    redirects = {}
     for title, record in records.items():
-        raw = (cache / record["file"]).read_text(encoding="utf-8", errors="replace")
+        raw = (record["cache"] / record["file"]).read_text(encoding="utf-8", errors="replace")
+        if 'class="redirectMsg"' in raw:
+            redirect = BeautifulSoup(raw, "html.parser").select_one(
+                ".mw-parser-output > .redirectMsg .redirectText a[href]"
+            )
+            target = linked_title(redirect["href"], record["source"]) if redirect else None
+            if target and target != title:
+                redirects[title] = target
+                continue
         match = re.search(r'"wgPageName":("(?:[^"\\]|\\.)*")', raw)
         canonical = json.loads(match.group(1)) if match and title != HOME else title
         record["canonical"] = canonical
         aliases.setdefault(canonical, []).append(title.replace("_", " "))
-        if canonical not in canonical_pages or title == canonical:
+        previous = canonical_pages.get(canonical)
+        priority = (record.get("archived_on", "live"), title == canonical)
+        if previous is None or priority > previous["priority"]:
+            record["priority"] = priority
             canonical_pages[canonical] = record
+    for title, target in redirects.items():
+        visited = {title}
+        while target in redirects and target not in visited:
+            visited.add(target)
+            target = redirects[target]
+        canonical = records.get(target, {}).get("canonical", target)
+        if canonical not in canonical_pages:
+            canonical = title
+            canonical_pages[title] = records[title]
+        records[title]["canonical"] = canonical
+        aliases.setdefault(canonical, []).append(title.replace("_", " "))
     anchors = {}
     for title, record in canonical_pages.items():
-        soup = BeautifulSoup((cache / record["file"]).read_bytes(), "html.parser")
+        soup = BeautifulSoup((record["cache"] / record["file"]).read_bytes(), "html.parser")
         ids = {node["id"] for part in article_parts(soup) for node in part.select("[id]")}
         anchors[title] = ids | {"top"}
     destinations = canonical_pages | records
@@ -249,14 +316,14 @@ def build(cache, out):
     search = []
     for title, record in canonical_pages.items():
         source = record["source"]
-        soup = BeautifulSoup((cache / record["file"]).read_bytes(), "html.parser")
+        soup = BeautifulSoup((record["cache"] / record["file"]).read_bytes(), "html.parser")
         name = html_text(soup.select_one("#firstHeading"))
         home = title == HOME
         prefix = "" if home else "../"
         content, outline, excerpt = convert(soup, source, destinations, prefix, title, anchors)
         heading = "Aurora Information Uplink" if home else f"{name} · Aurora Information Uplink"
-        body = home_body(content, destinations) if home else article_body(name, content, outline, source)
-        attribution = credits(soup, source, title)
+        body = home_body(content, destinations) if home else article_body(name, content, outline, source, record)
+        attribution = credits(soup, source, title, record)
         if home:
             attribution += f'<p>Homepage art · <a href="{source_url("SCCV_Horizon")}">Horizon undocking</a>.</p>'
         html = shell(heading, body, prefix, destinations, source, attribution, home)
@@ -265,12 +332,16 @@ def build(cache, out):
         (out / relative).write_text(html, encoding="utf-8", newline="\n")
         search.append({"title": name, "url": relative, "text": " ".join(aliases[title]) + " " + excerpt[:2500]})
     search.sort(key=lambda row: row["title"].casefold())
+    pages = {entry["url"] for entry in search}
+    for title, record in records.items():
+        canonical = record["canonical"]
+        if title != canonical and route(title) not in pages:
+            write_redirect(out, title, canonical)
+            pages.add(route(title))
     search_file = out / "search.json"
-    if search_file.is_file():
-        previous = {entry["url"] for entry in json.loads(search_file.read_text(encoding="utf-8"))}
-        for stale in previous - {entry["url"] for entry in search}:
-            if re.fullmatch(r"pages/[a-z0-9-]+\.html", stale):
-                (out / stale).unlink(missing_ok=True)
+    for previous in (out / "pages").glob("*.html"):
+        if re.fullmatch(r"[a-z0-9-]+-[0-9a-f]{12}\.html", previous.name) and f"pages/{previous.name}" not in pages:
+            previous.unlink()
     search_file.write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     rows = "".join(f'<li><a href="{row["url"]}">{escape(row["title"])}</a></li>' for row in search)
     index = f'<h1>All articles</h1><p>{len(search):,} pages in this snapshot.</p><ul class="directory">{rows}</ul>'
@@ -280,12 +351,15 @@ def build(cache, out):
         encoding="utf-8",
         newline="\n",
     )
-    print(f"Built {len(search)} pages. {len(records) - len(search)} aliases and {len(manifest) - len(records)} unavailable URLs.")
+    archived = sum("archived_on" in record for record in canonical_pages.values())
+    unresolved = sum(title not in destinations for title, entry in manifest.items() if "error" in entry)
+    print(f"Built {len(search)} pages ({archived} archived). {len(records) - len(search)} aliases and {unresolved} unresolved live URLs.")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cache", type=Path, default=ROOT / ".cache")
     parser.add_argument("--out", type=Path, default=ROOT / "docs")
+    parser.add_argument("--archive", action="append", type=Path, default=[], help="additional archive cache; repeatable")
     options = parser.parse_args()
-    build(options.cache, options.out)
+    build(options.cache, options.out, options.archive)

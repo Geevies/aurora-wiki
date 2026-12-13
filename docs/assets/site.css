@@ -72,6 +72,7 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -.035em; }
 .article-heading { border-bottom: 1px solid var(--edge); padding-bottom: 1.5rem; margin-bottom: 1.4rem; }
 .article-heading h1, .article-page > h1 { margin: 0 0 .55rem; font-size: clamp(2.2rem, 6vw, 4.1rem); }
 .article-heading > a { font-size: .86rem; color: var(--muted); }
+.snapshot-note { font-size: .86rem; color: var(--muted); margin: .35rem 0 0; }
 .article-layout { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; gap: 2rem; }
 .article-layout:has(aside) { grid-template-columns: 220px minmax(0, 1fr); }
 .article-layout aside { position: sticky; top: 1rem; max-height: 85vh; overflow: auto; font-size: .88rem; padding: .75rem 1rem; border-left: 2px solid var(--edge); }
