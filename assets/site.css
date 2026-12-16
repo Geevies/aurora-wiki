@@ -70,8 +70,20 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -.035em; }
 .article-heading h1, .article-page > h1 { margin: 0 0 .55rem; font-size: clamp(2.2rem, 6vw, 4.1rem); }
 .article-heading > a { font-size: .86rem; color: var(--muted); }
 .snapshot-note { font-size: .86rem; color: var(--muted); margin: .35rem 0 0; }
-.article-layout { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; gap: 2rem; }
-.article-layout:has(aside) { grid-template-columns: 220px minmax(0, 1fr); }
+.article-layout { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; gap: 1rem; }
+@media (min-width: 901px) {
+  .article-page:has(> .article-layout) {
+    --article-sidebar: clamp(9rem, 16vw, 12rem);
+    display: grid;
+    grid-template-columns: var(--article-sidebar) minmax(0, 1fr) var(--article-sidebar);
+    column-gap: clamp(1rem, 2vw, 2rem);
+    align-content: start;
+  }
+  .article-page:has(> .article-layout) > * { grid-column: 2; }
+  .article-page > .article-layout { grid-column: 1 / -1; grid-template-columns: subgrid; column-gap: normal; }
+  .article-layout > aside { grid-column: 1; }
+  .article-layout > .wiki-content { grid-column: 2; }
+}
 .article-layout aside { position: sticky; top: 1rem; max-height: 85vh; overflow: auto; font-size: .88rem; padding: .75rem 1rem; border-left: 2px solid var(--edge); }
 .article-layout aside ul { list-style: none; padding-left: 0; margin: .6rem 0 0; }
 .article-layout aside li { margin-block: .34rem; }
@@ -116,10 +128,12 @@ footer p { margin: .2rem 0 .45rem; }
   .masthead nav { order: 1; width: 100%; padding-top: .2rem; }
   .frame { width: calc(100% - 2rem); }
   .topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .article-layout:has(aside) { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
-  .article-layout aside { position: static; max-height: 12rem; }
   .footer-inner { grid-template-columns: 1fr; gap: .6rem; }
   .hero::after { background: linear-gradient(90deg, #101b28 8%, #101b28ca 60%, #14243465), linear-gradient(0deg, #0c1521, transparent 65%); }
+}
+@media (max-width: 900px) {
+  .article-page:has(> .article-layout) { width: min(46rem, 100% - 2rem); }
+  .article-layout aside { position: static; max-height: 12rem; }
 }
 @media (max-width: 410px) {
   .topic-grid { grid-template-columns: 1fr; }
