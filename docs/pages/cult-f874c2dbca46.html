@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Cult · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,22 +30,57 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Cult</h1><a href="https://wiki.aurorastation.org/index.php?title=Cult">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2026-02-07">2026-02-07</time>.</p></div>
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Cult</h1><a href="https://wiki.aurorastation.org/index.php?title=Cult">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2026-02-07">2026-02-07</time>.</p></div>
+    <section class="guides-editor" data-guides-page="cult-f874c2dbca46" data-guides-state="edits/cult-f874c2dbca46.json" data-guides-revision="58ff293fae5f3f9ce295c17c192ab543c3ffd3360962e002eb6532e0c6d5c555" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
     <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Starting_Out">Starting Out</a></li><li><a href="#Quick_Start_Guides">Quick Start Guides</a></li><li><a href="#I_have_seen_the_terrible_truth!_How_do_I_Cultist?">I have seen the terrible truth!  How do I Cultist?</a></li><li><a href="#My_soul&#x27;s_been_trapped_in_a_Construct,_what_do?">My soul&#x27;s been trapped in a Construct, what do?</a></li><li><a href="#I_was_a_ghost,_but_then_I_stood_on_a_rune,_and_now_I&#x27;m_an_Apparition!">I was a ghost, but then I stood on a rune, and now I&#x27;m an Apparition!</a></li><li><a href="#My_soul_was_stolen,_and_now_I&#x27;m_a_Shade.">My soul was stolen, and now I&#x27;m a Shade.</a></li><li><a href="#The_Runes">The Runes</a></li><li><a href="#Important_Notes">Important Notes</a></li><li><a href="#Sentience_Runes">Sentience Runes</a></li><li><a href="#Summoning_Runes">Summoning Runes</a></li><li><a href="#Offense_Runes">Offense Runes</a></li><li><a href="#Utility_Runes">Utility Runes</a></li><li><a href="#Metarunes">Metarunes</a></li><li><a href="#Dark_Tools,_Dark_Strategy">Dark Tools, Dark Strategy</a></li><li><a href="#Remaining_Unseen">Remaining Unseen</a></li><li><a href="#Spilling_Blood_in_Their_Name">Spilling Blood in Their Name</a></li><li><a href="#Playing_by_Man&#x27;s_Rules">Playing by Man&#x27;s Rules</a></li><li><a href="#Surviving_the_Cult">Surviving the Cult</a></li><li><a href="#Identifying_the_Occult">Identifying the Occult</a></li><li><a href="#Striking_Back">Striking Back</a></li><li><a href="#The_Chaplain">The Chaplain</a></li><li><a href="#Tips_&amp;_Tricks">Tips &amp; Tricks</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div class="table-scroll"><table>
 <tbody><tr>
 <td colspan="2"><b>ENEMY STAFF</b>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Generic_cultist.gif" title="Cultist" rel="noopener noreferrer"><img alt="Cultist" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/0/04/Generic_cultist.gif" width="64"></a></span> <br> <b>Cultist</b>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Generic_cultist.gif" rel="noopener noreferrer" title="Cultist"><img alt="Cultist" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/0/04/Generic_cultist.gif" width="64"/></a></span> <br/> <b>Cultist</b>
 </td>
-<td><b>Access:</b> Anywhere you had before your conversion or can sneak into.<br><b>Qualifications:</b> Not defined<br><b>Employers:</b> Not defined<br><b>Supervisors:</b> <b>NAR'SIE, GEOMETER OF BLOOD</b><br><b>Duties:</b> Pray to your Dark Lord and supply Them with converts, servants, artifacts, and sacrifices. If They will it, summon the Geometer of Blood to this mortal coil!<br><b>Guides:</b> This is the guide
-</td></tr></tbody></table></div>
+<td><b>Access:</b> Anywhere you had before your conversion or can sneak into.<br/><b>Qualifications:</b> Not defined<br/><b>Employers:</b> Not defined<br/><b>Supervisors:</b> <b>NAR'SIE, GEOMETER OF BLOOD</b><br/><b>Duties:</b> Pray to your Dark Lord and supply Them with converts, servants, artifacts, and sacrifices. If They will it, summon the Geometer of Blood to this mortal coil!<br/><b>Guides:</b> This is the guide
+</td></tr></tbody></table></div><div data-guides-section="intro" data-section-label="Introduction">
 <p>You knew you were special, ever since the day you were shown the light. You kept it a secret in your heart; now, you can contain it no longer. Armed with Their gift, a precious book written in Their sacred tongue, you begin your dark work.
 </p><p>The cultists are a group of fanatical worshippers of Nar'sie, the Geometer of Blood. For whatever reason, they have chosen this shift as the moment when they will reveal their dark purpose.
 </p><p><b>Extended skillset - Your god imbues you with the ability to fight with the tools he provides.</b>
 </p>
-
-<div class="mw-heading mw-heading2"><h2 id="Starting_Out">Starting Out</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Starting_Out">Starting Out</h2></div><div data-guides-section="Starting_Out" data-section-label="Starting Out">
 <p>You spawn as usual in your workplace area; your chatbox will indicate you have spawned as a Cultist. To coordinate with your fellow cultists OOCly, you should talk in <code>AOOC</code> to decide on a gimmick, or ask questions about mechanics. And Cult has a <i>lot</i> of mechanics.
 </p><p>You can distinguish your allies by the tiny green skull over their head, and regular crewmembers have no inherent way of knowing you are a cultist. To speak over long distances with your fellow cultists, you can use a communication talisman. It's best to keep a few of the talismans on you whenever you can. You can also talk in Cult Common (the prefix is <code>,f</code>) locally, but it's obvious to anyone watching that this is a very strange language.
 </p><p>If you feel the need to beseech Nar'sie, using the <code>Pray</code> verb for direction is never a bad option, though a reply is not always guaranteed.
@@ -51,7 +88,7 @@
 </p><p>Your mechanical goal is to summon Nar'sie, a ship-destroying force of cosmic evil. When Nar'sie is summoned, the round is more or less ended, as They destroy any tile they touch. Therefore, your roleplay goal can be whatever you want; converting a high-value target, stealing a valuable artifact, setting up a base on a nearby asteroid, the like.
 </p><p><b>A final note:</b> If you want to check on whether a potential convert is antagonist-banned from Cult, has their preferences for Cult on, or are already another antagonist, use the <code>Appraise Offering</code> verb in the IC tab. It's also polite to ask in <code>LOOC</code> before converting someone!
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Quick_Start_Guides">Quick Start Guides</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Quick_Start_Guides">Quick Start Guides</h2></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading3"><h3 id="I_have_seen_the_terrible_truth!_How_do_I_Cultist?"><span id="I_have_seen_the_terrible_truth.21_How_do_I_Cultist.3F"></span>I have seen the terrible truth!  How do I Cultist?</h3></div>
 <div class="mw-collapsible-content">
@@ -128,7 +165,7 @@
 </div>
 </div>
 <div class="mw-heading mw-heading2"><h2 id="The_Runes">The Runes</h2></div>
-<div class="mw-heading mw-heading3"><h3 id="Important_Notes">Important Notes</h3></div>
+<div class="mw-heading mw-heading3"><h3 id="Important_Notes">Important Notes</h3></div><div data-guides-section="Important_Notes" data-section-label="Important Notes">
 <p>Before you dive in, here are some important notes regarding runes:
 </p>
 <ul><li>There can only be twenty-five floor runes in existence at any one time.  If you do not need a rune to stay somewhere, such as a wall or teleportation rune, it is highly advised to make a talisman of it instead or erase any other floor runes once you are done with them.  Talismans have no limit.</li></ul>
@@ -136,7 +173,7 @@
 <ul><li>Null rods are capable of protecting their holder from the effects of most runes, and allows the bearer to destroy cult artifacts with ease.</li></ul>
 <ul><li>The act of creating a rune is very obvious, with a large message, loud sound, and drip of blood made whenever you start making one.  Make sure to do so only in privacy.</li></ul>
 <ul><li>To erase or configure a rune, use a tome on it.  Use alt+click to view the turf if you're having trouble targeting the rune.</li></ul>
-<div class="toccolours mw-collapsible mw-collapsed">
+</div><div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading3"><h3 id="Sentience_Runes">Sentience Runes</h3></div>
 <p><small>These runes relate to the creation of workers and soldiers for your infernal army.  You can brainwash the Unenlightened to submit to the Dark Lord's will and aid your cause, use captured souls to spawn solid ghosts and power eldritch constructs, beckon restless spirits into terrifyingly durable bodies, and even bring back the dead... though not always with the soul they started with.</small>
 </p>
@@ -160,7 +197,7 @@
 </th>
 <td>Convert crew to your cause by putting them on the rune and hoping they submit before they die.
 </td>
-<td>Via force or guile, get a convertee onto the rune.  Target will visibly writhe in and experience pain unless they can't feel pain; this usually means being berserk, having a mutation, or on oxycodone.  They also take 5-20 burn damage, start hallucinating, and get a dialog to submit or resist. <br> <br>If they resist or hesitate for more than 10 seconds, the target takes increasing burn damage.  Burn gets worse the longer they resist or hesitate, accompanied by messages describing their blood boiling as corruption forces its way into their body and mind.  After anywhere from 40 seconds to 2 and a half minutes, they start to seriously hallucinate and take brain damage along with the burn, with descriptions of their mind turning to ash as they begin to see a dark and incomprehensible figure.  Damage and hallucination is taken every 10 seconds. <br> <br>Can't be converted if they are dead.  If they submit, they will be healed of their hallucination and brain damage, but not burn.  If the target can't be culted due to account age, already being a different kind of antag, or due to jobban, they will be gibbed.  Can be used on most humanoid species, dionae, IPCs, golems, and monkeys.
+<td>Via force or guile, get a convertee onto the rune.  Target will visibly writhe in and experience pain unless they can't feel pain; this usually means being berserk, having a mutation, or on oxycodone.  They also take 5-20 burn damage, start hallucinating, and get a dialog to submit or resist. <br/> <br/>If they resist or hesitate for more than 10 seconds, the target takes increasing burn damage.  Burn gets worse the longer they resist or hesitate, accompanied by messages describing their blood boiling as corruption forces its way into their body and mind.  After anywhere from 40 seconds to 2 and a half minutes, they start to seriously hallucinate and take brain damage along with the burn, with descriptions of their mind turning to ash as they begin to see a dark and incomprehensible figure.  Damage and hallucination is taken every 10 seconds. <br/> <br/>Can't be converted if they are dead.  If they submit, they will be healed of their hallucination and brain damage, but not burn.  If the target can't be culted due to account age, already being a different kind of antag, or due to jobban, they will be gibbed.  Can be used on most humanoid species, dionae, IPCs, golems, and monkeys.
 </td>
 <td>No
 </td>
@@ -178,14 +215,14 @@
 <ul><li>Juggernaut:  400 health.  30 damage per punch.  Slow.  Damage to it is reduced by 10 (maybe?  maybe not).  Smashes a reinforced plasteel wall in 4 hits, regular wall in 1, girder in 1.  Energy projectiles have a high chance of being deflected, reducing damage to the Juggernaut by 70% and redirecting the projectile somewhere within 3 tiles, possibly back at the one who fired it.  Can create an impenenetrable wall for 25 seconds via the Shield spell.</li>
 <li>Wraith:  100 health.  25 damage per punch.  Smashes a reinforced plasteel wall in 9 hits, regular wall in 2, girder in 1.  Fast.  Radiates less darkness than a juggernaut.  Can walk through walls for 5 seconds via the Phase Shift spell.</li>
 <li>Artificer:  50 health.  10 damage per punch.  Smashes a reinforced plasteel wall in 9 hits, regular wall in 2, girder in 1.  Fast.  Radiates less darkness than a wraith.  Can repair other constructs by clicking on them.  Has several spells, useful for base-building and support.<div class="toccolours mw-collapsible mw-collapsed">Expand to view Artificer spells.<div class="mw-collapsible-content">
-<ul><li>Cultify area.  Turns walls, floors, tables, grilles and doors into cult versions.  Notably, doors become daemon stone doors- no ID needed.  Once per 40 seconds.<br></li>
-<li>Create empty shell.  Same as the Construct rune.  Once per three minutes.<br></li>
-<li>Lesser construction.  Makes a wall.  Same as a steel wall, except cult flavored wall and girders.  Once per ten seconds.<br></li>
-<li>Create floor.  Turns any floor into a cult floor, including space.  Once every two seconds.<br></li>
-<li>Summon soulstone.  Same as the soul stone creation rune.  Once every five minutes.<br></li>
-<li>Red Pylon.  Makes Pylons, which cast dim, red light.  They can be upgraded with monkeys, slimes, rats, dogs, giant spider, small alien wildlife, walking tomatoes, walking mushrooms, lizards, foxes, chickens, goats, penguins, crabs, corgis, cats, carp, shades, parrots, bees, diona nymph, borers, and wizard familiars, by dragging and dropping the creature on the pylon, then killing it, to shoot lasor beams.  Pew pew!  Once turreted, it can't be moved.  They do 3.5 damage twice a second with some armor piercing, and do 10 damage twice a second with more armor piercing and repair themselves if you shoot them with an energy weapon.  They are immune to non-brute or explosion damage.  Can be repaired by artificers.  Once every twenty seconds.<br></li>
-<li>Create daemon forge.  Spawn a forge that lets you reforge some things into other nifty things, such as cult robes and hoods into voidsuits, small oxy tanks into large ones, books into tomes, metal swords into cult swords, desk lamps into red pylons, and regular backpacks into cult backpacks.  Once every ten minutes.	<br></li>
-<li>Create altar.  Spawn an altar that lets cultists heal themselves of 20 damage, fixing broken tendons, bones, and arteries, every 2 minutes, per cultist, per altar.  Once every ten minutes.<br></li></ul></div></div></li></ul>
+<ul><li>Cultify area.  Turns walls, floors, tables, grilles and doors into cult versions.  Notably, doors become daemon stone doors- no ID needed.  Once per 40 seconds.<br/></li>
+<li>Create empty shell.  Same as the Construct rune.  Once per three minutes.<br/></li>
+<li>Lesser construction.  Makes a wall.  Same as a steel wall, except cult flavored wall and girders.  Once per ten seconds.<br/></li>
+<li>Create floor.  Turns any floor into a cult floor, including space.  Once every two seconds.<br/></li>
+<li>Summon soulstone.  Same as the soul stone creation rune.  Once every five minutes.<br/></li>
+<li>Red Pylon.  Makes Pylons, which cast dim, red light.  They can be upgraded with monkeys, slimes, rats, dogs, giant spider, small alien wildlife, walking tomatoes, walking mushrooms, lizards, foxes, chickens, goats, penguins, crabs, corgis, cats, carp, shades, parrots, bees, diona nymph, borers, and wizard familiars, by dragging and dropping the creature on the pylon, then killing it, to shoot lasor beams.  Pew pew!  Once turreted, it can't be moved.  They do 3.5 damage twice a second with some armor piercing, and do 10 damage twice a second with more armor piercing and repair themselves if you shoot them with an energy weapon.  They are immune to non-brute or explosion damage.  Can be repaired by artificers.  Once every twenty seconds.<br/></li>
+<li>Create daemon forge.  Spawn a forge that lets you reforge some things into other nifty things, such as cult robes and hoods into voidsuits, small oxy tanks into large ones, books into tomes, metal swords into cult swords, desk lamps into red pylons, and regular backpacks into cult backpacks.  Once every ten minutes.	<br/></li>
+<li>Create altar.  Spawn an altar that lets cultists heal themselves of 20 damage, fixing broken tendons, bones, and arteries, every 2 minutes, per cultist, per altar.  Once every ten minutes.<br/></li></ul></div></div></li></ul>
 </div></div></td>
 <td>Yes
 </td>
@@ -196,7 +233,7 @@
 </th>
 <td>Makes a soul stone, for capturing souls.
 </td>
-<td>Soul Stone:  Used to trap souls to make Shades or constructs.  Use it on a dying or dead mob to capture their soul.  Can be used on most humanoid species, dionae, IPCs, golems, and monkeys.  Cannot be used on silicons, non-humanoids, animals, anyone infested by cortical borers, SSD people, or apparitions.  Can only hold one soul.  Use to release the trapped soul as a Shade; click the Shade to put it back in.  Use a soul stone on a construct shell to put the soul into it.  Disappears after use.<br><br>Shade:  50 health.  Deals 5-15 damage.  Understands all languages.  Can't fall.  Can travel up and down if the way isn't blocked, no ladders required.  Has collision like a solid mob.  Doesn't get hungry.  Decent speed.  Other than that?  It's Ian.
+<td>Soul Stone:  Used to trap souls to make Shades or constructs.  Use it on a dying or dead mob to capture their soul.  Can be used on most humanoid species, dionae, IPCs, golems, and monkeys.  Cannot be used on silicons, non-humanoids, animals, anyone infested by cortical borers, SSD people, or apparitions.  Can only hold one soul.  Use to release the trapped soul as a Shade; click the Shade to put it back in.  Use a soul stone on a construct shell to put the soul into it.  Disappears after use.<br/><br/>Shade:  50 health.  Deals 5-15 damage.  Understands all languages.  Can't fall.  Can travel up and down if the way isn't blocked, no ladders required.  Has collision like a solid mob.  Doesn't get hungry.  Decent speed.  Other than that?  It's Ian.
 </td>
 <td>Yes
 </td>
@@ -225,7 +262,7 @@
 </td>
 <td>Yes
 </td></tr></tbody></table></div>
-<p><br>
+<p><br/>
 </p>
 </div>
 </div>
@@ -530,21 +567,21 @@
 </tbody></table></div>
 </div>
 </div>
-<div class="mw-heading mw-heading2"><h2 id="Dark_Tools,_Dark_Strategy"><span id="Dark_Tools.2C_Dark_Strategy"></span>Dark Tools, Dark Strategy</h2></div>
+<div class="mw-heading mw-heading2"><h2 id="Dark_Tools,_Dark_Strategy"><span id="Dark_Tools.2C_Dark_Strategy"></span>Dark Tools, Dark Strategy</h2></div><div data-guides-section="Dark_Tools,_Dark_Strategy" data-section-label="Dark Tools, Dark Strategy">
 <p>You begin the round with an arcane tome book. You are, otherwise, indistinguishable from any other member of the crew.
 </p><p>It is highly recommended that your first actions with are as follows:
 </p>
 <ol><li>Use a communication rune in a secluded, camera-less area to introduce yourself to the cult ICly.  You can state as much or as little about yourself as you want.  Be warned that the Unenlightened, if they can see you, will hear you chant in your dark language when doing this.</li>
 <li>Use AOOC (like OOC, but with an A for Antag in front) to figure out what general plan you want to pursue with your allies, and ask questions about how the cult works.  Remember, no IC information!</li></ol>
-<div class="mw-heading mw-heading3"><h3 id="Remaining_Unseen">Remaining Unseen</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Remaining_Unseen">Remaining Unseen</h3></div><div data-guides-section="Remaining_Unseen" data-section-label="Remaining Unseen">
 <p>Your cult is unknown to outsiders, but before the night is over, all will feel the power of Nar’sie.  Still, a little prudence goes a long way.  Cult implements are often visually sinister, consisting of black books and bloody motifs.  Should you wish to remain unseen, take care to conduct your magicks and conversions in secluded, camera-less areas.  Bathroom stalls, dorms, firefighting closets, maintenance, the adult section in the library, and the construction site are all publicly accessible, relatively secluded, and have no cameras.
 </p><p>Good, responsible roleplayers may find your runes and Tomes strange, suspicious, or even indicative of insanity, but will not jump immediately into action, opting instead to investigate.  But remember, the moment you emerge with battle-robes and dark energy swords, all bets are off!
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Spilling_Blood_in_Their_Name">Spilling Blood in Their Name</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Spilling_Blood_in_Their_Name">Spilling Blood in Their Name</h3></div><div data-guides-section="Spilling_Blood_in_Their_Name" data-section-label="Spilling Blood in Their Name">
 <p>Cultists are notoriously robust, with lots of powerful offensive options at their disposal. Your first instinct may be to use the Armor rune and start contributing prized specimens to Nar-sie's severed head collection.
 </p><p>Your Cult Blade might be obscenely powerful, but remember that it's a melee weapon! With teamwork and skill, Security can put you down before you can get a swing in (unless you're a manifested ghost, then you can likely take a nuclear warhead to the face and live).  Not only that, but stabbing people left and right is the exact opposite of a fun and interesting round.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Playing_by_Man's_Rules"><span id="Playing_by_Man.27s_Rules"></span>Playing by Man's Rules</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Playing_by_Man's_Rules"><span id="Playing_by_Man.27s_Rules"></span>Playing by Man's Rules</h3></div><div data-guides-section="Playing_by_Man&#x27;s_Rules" data-section-label="Playing by Man&#x27;s Rules">
 <p>Playing nicely, otherwise known as <i>Peacecult</i>, is an extremely challenging strategy, and requires top-notch roleplaying. Or very gullible characters. In Peacecult, you do not harm anyone at all - instead, you and your fellow Cultists preach the word of Nar-sie openly, inviting people to join your religion in a friendly and harmless fashion.
 </p><p>However, take note of the following risks:
 </p>
@@ -553,10 +590,10 @@
 <li>Some Cult players go into the round expecting mayhem and murder; they may simply reject your idea.</li></ol>
 <p>If you manage to make Peacecult work, this can be quite a hilarious experience. Good luck! Bonus points if you talk the ERT into joining!
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Surviving_the_Cult">Surviving the Cult</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Surviving_the_Cult">Surviving the Cult</h2></div><div data-guides-section="Surviving_the_Cult" data-section-label="Surviving the Cult">
 <p>So, your date with Lucas Greyer was interrupted by a gibbering band of madmen in robes with glowing swords. Well darn. There are a few things you need to know if you want to get out of this situation alive.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Identifying_the_Occult">Identifying the Occult</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Identifying_the_Occult">Identifying the Occult</h3></div><div data-guides-section="Identifying_the_Occult" data-section-label="Identifying the Occult">
 <p>Identifying the Cult is difficult. They have been very secretive about their religion, and it is impossible for your character to recognize it. You have never heard of Nar-sie in your life. Those Tomes sure look sinister! But then again, so does your average Dungeons &amp; Dragons sourcebook.
 </p><p><i>Remember that just as the Cult is obligated to make the round fun and challenging for you, you are also obligated to do the same.</i>
 </p>
@@ -566,22 +603,22 @@
 <li>Cult Blades are as or more suspicious than fuel-tank bombs. They're vicious, incredibly sharp swords that glow and thrum like energy blades. Just touching them makes you feel horrendously ill, twisting your heart and filling your head with poisonous thoughts. If you're the Detective, consider these the holy grail of evidence.</li></ul>
 <p>Obviously, the onus is on the Cult to be discreet about their misdeeds.  It will be immediately obvious if one draws a rune, but this in and of itself is nothing more than unsanitary graffiti; the cultist barely pricks their finger.  Watching a Cultist disappear is obvious grounds for investigation.  When in doubt, play it safe, try to think rationally and realistically, and don't be afraid to adminhelp if you need a second opinion.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Striking_Back">Striking Back</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Striking_Back">Striking Back</h3></div><div data-guides-section="Striking_Back" data-section-label="Striking Back">
 <p>The Cult wears extremely high-quality armor, and their swords can send someone into crit with four hits. For Security (or in the event of a militarized civilian crew), it is vital that you wear riot armor, or any other gear which excels at absorbing melee brute damage.  Tasers and stun batons are nearly worthless against the armored Cult!
 </p><p>If the Cult is smart, their robes will have been upgraded to allow them to go into space, and will have built turrets in their strongholds.  The turrets do burn damage; ablative armor will still work against their beams.  Do not shoot the turrets with lasers- this will only make them more powerful!
 </p><p>They also may have created eldritch constructs - recognizeable as floating, spiky metal contraptions.  They can all destroy walls and doors; some can phase through walls, while others are so durable that bullets bounce off them.
 </p><p>Depending on the extremity of their assault, the Cult may or may not present a severe threat. Calling the ERT is a reasonable response once people begin losing their spinal cords.
 </p>
-<div class="mw-heading mw-heading4"><h4 id="Wall_Runes">Wall Runes</h4></div>
+</div><div class="mw-heading mw-heading4"><h4 id="Wall_Runes">Wall Runes</h4></div><div data-guides-section="Wall_Runes" data-section-label="Wall Runes">
 <p>You may come across a strange blurry patch of red air that seems impenetrable - there might be a rune there, or not, if the Cult was clever enough to hide it. Trying to shoot the Cultists through this invisible barrier is a quick way to be laughed at! You can cut through the real, solid walls in an attempt to get around, but be warned that the Cult can erect their Wall runes much faster than you can slice through the station.
 </p><p>The only way to truly remove a Wall rune is to have the Chaplain neutralize it, or hope you're lucky enough to catch the Cult with the wall down.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="The_Chaplain">The Chaplain</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="The_Chaplain">The Chaplain</h3></div><div data-guides-section="The_Chaplain" data-section-label="The Chaplain">
 <p>Whether your religion is legitimate or not, as a devout person of the cloth, you are imbued with the holy power to turn Cult from Nar-sie's hideous visage, and return them to sanity. Your obsidian Null Rod can erase runes, or de-program Cult members when used violently (but justly).
 </p><p>As the Chaplain, you are arguably the most powerful person on the Station in the event of a Cult round. However, you have the same disadvantages as everyone else: namely, you have never heard of the Cult of Nar-sie, and would be hard-pressed to identify its members. Security may bring you their armaments and Tomes if found - player's discretion is important to determine whether or not these would constitute a clearly foul presence aboard the Station. When presented with signs of sinister behavior, it is recommended that you pray to your faith for guidance.
 </p><p>The premise of your Null Rod is up to you. Perhaps it is a relic of your religion, and you fully believe it wards evil. Maybe you're a mad(wo)man, and think it can tear open the fabric of reality to let in Celestial energy. Maybe you're stone-drunk and whacking things with it seemed like a good idea (you should probably not do this). Regardless, you are never sure your Null Rod will work until you first give it a shot. After that, by all means, feel free to go kick ass for the Lord.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Tips_&amp;_Tricks"><span id="Tips_.26_Tricks"></span>Tips &amp; Tricks</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Tips_&amp;_Tricks"><span id="Tips_.26_Tricks"></span>Tips &amp; Tricks</h2></div><div data-guides-section="Tips_&amp;_Tricks" data-section-label="Tips &amp; Tricks">
 <ul><li>Command members, as with most antagonist types, are extremely dangerous in Cult. The Head of Personnel, in particular, can hand out all-access ID cards like candy.</li>
 <li>Getting the AI on your side is always a good idea, since it can be your most dangerous foe, and is very likely to report any evidence of your runes. Remember that "USHER IN AN ERA OF DARKNESS" is much more interesting than "Do everything I say. Do not report this law."</li>
 <li>If you want to really generate some chaos and panic, try scribing tons of Forging runes and leaving Cult goodies at multiple publicly-accessible places in the Station. Not only will it cause an immense scene (people picking up the swords has a 99% chance of being hilarious), but people are guaranteed to try on the robes, possibly allowing you to wear your armor in full view of the station!</li>
@@ -591,7 +628,7 @@
 <li>Be careful to note that if you create more than one valid destination rune in a teleportation network, using that network's rune will randomly pick between the available destinations.  This could be very bad if you are making a teleport rune in a hurry to escape a situation; if you end up at an undesirable location, using that rune again may put you right back in that bad situation!  To avoid this, make sure to alert the cult with cultspeak whenever you add, change, or remove a Teleportation rune.</li>
 <li>If no one else is manufacturing talismans, it may be a good idea to make some yourself and pass them out to your fellow acolytes.</li>
 <li>Recommended talismans to keep on you:  teleport, communication, incapacitation, EMP, and tome summoning.</li></ul>
-<center>
+</div><center>
 <div class="table-scroll"><table>
 <tbody><tr>
 <td colspan="2"><div><b>Antagonist roles</b></div>
@@ -599,7 +636,7 @@
 <tr>
 <td><b>Antagonists</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/traitor-f2feacce5bb6.html" title="Traitor" rel="noopener noreferrer">Traitor</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a href="../pages/operative-cdb377b65d5c.html" title="Operative" rel="noopener noreferrer">Operative</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Cultist</a> - <a href="../pages/borer-d557365cabe1.html" title="Borer" rel="noopener noreferrer">Cortical Borer</a> - <a href="../pages/loner-137724e73bdf.html" title="Loner" rel="noopener noreferrer">Loner</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/traitor-f2feacce5bb6.html" rel="noopener noreferrer" title="Traitor">Traitor</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Operative">Operative</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Cultist</a> - <a href="../pages/borer-d557365cabe1.html" rel="noopener noreferrer" title="Borer">Cortical Borer</a> - <a href="../pages/loner-137724e73bdf.html" rel="noopener noreferrer" title="Loner">Loner</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a>
 </td></tr></tbody></table></div>
 </center>
 <center>
@@ -610,57 +647,54 @@
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/captain-2e786c488b83.html" title="Captain" rel="noopener noreferrer">Captain</a> - <a href="../pages/executive-officer-7fcb105b1fb6.html" title="Executive Officer" rel="noopener noreferrer">Executive Officer</a> - <a href="../pages/head-of-security-9e02d887355f.html" title="Head of Security" rel="noopener noreferrer">Head of Security</a> - <a href="../pages/chief-engineer-9fc064ed0285.html" title="Chief Engineer" rel="noopener noreferrer">Chief Engineer</a> - <a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer">Research Director</a> - <a href="../pages/chief-medical-officer-46d61938acec.html" title="Chief Medical Officer" rel="noopener noreferrer">Chief Medical Officer</a> - <a href="../pages/operations-manager-0466b3895491.html" title="Operations Manager" rel="noopener noreferrer">Operations Manager</a>
+<td><a href="../pages/captain-2e786c488b83.html" rel="noopener noreferrer" title="Captain">Captain</a> - <a href="../pages/executive-officer-7fcb105b1fb6.html" rel="noopener noreferrer" title="Executive Officer">Executive Officer</a> - <a href="../pages/head-of-security-9e02d887355f.html" rel="noopener noreferrer" title="Head of Security">Head of Security</a> - <a href="../pages/chief-engineer-9fc064ed0285.html" rel="noopener noreferrer" title="Chief Engineer">Chief Engineer</a> - <a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director">Research Director</a> - <a href="../pages/chief-medical-officer-46d61938acec.html" rel="noopener noreferrer" title="Chief Medical Officer">Chief Medical Officer</a> - <a href="../pages/operations-manager-0466b3895491.html" rel="noopener noreferrer" title="Operations Manager">Operations Manager</a>
 </td></tr>
 <tr>
 <td><b>Command  Support</b>
 </td>
-<td><a href="../pages/corporate-liaison-8bfc345fd318.html" title="Corporate Liaison" rel="noopener noreferrer">Corporate Liaison</a> - <a href="../pages/consular-officer-391cf3bfd42c.html" title="Consular Officer" rel="noopener noreferrer">Consular Officer</a> - <a href="../pages/bridge-crewman-a8a16d2c960f.html" title="Bridge Crewman" rel="noopener noreferrer">Bridge Crewman</a>
+<td><a href="../pages/corporate-liaison-8bfc345fd318.html" rel="noopener noreferrer" title="Corporate Liaison">Corporate Liaison</a> - <a href="../pages/consular-officer-391cf3bfd42c.html" rel="noopener noreferrer" title="Consular Officer">Consular Officer</a> - <a href="../pages/bridge-crewman-a8a16d2c960f.html" rel="noopener noreferrer" title="Bridge Crewman">Bridge Crewman</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Security Officer</a> - <a href="../pages/warden-81258b7c45d5.html" title="Warden" rel="noopener noreferrer">Warden</a> - <a href="../pages/investigator-d8c079186055.html" title="Investigator" rel="noopener noreferrer">Investigator</a> - <a href="../pages/security-officer-0f25834dcaf7.html#Security_Cadet" title="Security Officer" rel="noopener noreferrer">Security Cadet</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Security Officer</a> - <a href="../pages/warden-81258b7c45d5.html" rel="noopener noreferrer" title="Warden">Warden</a> - <a href="../pages/investigator-d8c079186055.html" rel="noopener noreferrer" title="Investigator">Investigator</a> - <a href="../pages/security-officer-0f25834dcaf7.html#Security_Cadet" rel="noopener noreferrer" title="Security Officer">Security Cadet</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/engineer-d93352a70395.html" title="Engineer" rel="noopener noreferrer">Engineer</a> - <a href="../pages/atmospheric-technician-b52fd0da3891.html" title="Atmospheric Technician" rel="noopener noreferrer">Atmospheric Technician</a> - <a class="mw-redirect" href="../pages/engineer-d93352a70395.html#Engineering_Apprentice" title="Station Engineer" rel="noopener noreferrer">Engineering Apprentice</a>
+<td><a href="../pages/engineer-d93352a70395.html" rel="noopener noreferrer" title="Engineer">Engineer</a> - <a href="../pages/atmospheric-technician-b52fd0da3891.html" rel="noopener noreferrer" title="Atmospheric Technician">Atmospheric Technician</a> - <a class="mw-redirect" href="../pages/engineer-d93352a70395.html#Engineering_Apprentice" rel="noopener noreferrer" title="Station Engineer">Engineering Apprentice</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/surgeon-6593566902f3.html" title="Surgeon" rel="noopener noreferrer">Surgeon</a> - <a href="../pages/physician-a8540cd63ed0.html" title="Physician" rel="noopener noreferrer">Physician</a> - <a href="../pages/paramedic-2c7261dd24da.html" title="Paramedic" rel="noopener noreferrer">Paramedic</a> - <a href="../pages/psychologist-f62c3b20cdde.html" title="Psychologist" rel="noopener noreferrer">Psychologist</a> - <a href="../pages/pharmacist-8bef5e3f6a15.html" title="Pharmacist" rel="noopener noreferrer">Pharmacist</a> - <a href="../pages/medical-intern-405044b785a4.html" title="Medical Intern" rel="noopener noreferrer">Medical Intern</a>
+<td><a href="../pages/surgeon-6593566902f3.html" rel="noopener noreferrer" title="Surgeon">Surgeon</a> - <a href="../pages/physician-a8540cd63ed0.html" rel="noopener noreferrer" title="Physician">Physician</a> - <a href="../pages/paramedic-2c7261dd24da.html" rel="noopener noreferrer" title="Paramedic">Paramedic</a> - <a href="../pages/psychologist-f62c3b20cdde.html" rel="noopener noreferrer" title="Psychologist">Psychologist</a> - <a href="../pages/pharmacist-8bef5e3f6a15.html" rel="noopener noreferrer" title="Pharmacist">Pharmacist</a> - <a href="../pages/medical-intern-405044b785a4.html" rel="noopener noreferrer" title="Medical Intern">Medical Intern</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/scientist-1532e258d9c4.html" title="Scientist" rel="noopener noreferrer">Scientist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" title="Xenoarcheologist" rel="noopener noreferrer">Xenoarcheologist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" title="Xenobiologist" rel="noopener noreferrer">Xenobiologist</a> - <a href="../pages/xenobotanist-5a22bf3f4b89.html" title="Xenobotanist" rel="noopener noreferrer">Xenobotanist</a> - <a href="../pages/scientist-1532e258d9c4.html#Research_Intern" title="Scientist" rel="noopener noreferrer">Research Intern</a>
+<td><a href="../pages/scientist-1532e258d9c4.html" rel="noopener noreferrer" title="Scientist">Scientist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Xenoarcheologist">Xenoarcheologist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Xenobiologist">Xenobiologist</a> - <a href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Xenobotanist">Xenobotanist</a> - <a href="../pages/scientist-1532e258d9c4.html#Research_Intern" rel="noopener noreferrer" title="Scientist">Research Intern</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/hangar-technician-248d26500b7a.html" title="Hangar Technician" rel="noopener noreferrer">Hangar Technician</a> - <a href="../pages/shaft-miner-7d47998b1e71.html" title="Shaft Miner" rel="noopener noreferrer">Shaft Miner</a> - <a href="../pages/machinist-57c1cdb9d5e8.html" title="Machinist" rel="noopener noreferrer">Machinist</a>
+<td><a href="../pages/hangar-technician-248d26500b7a.html" rel="noopener noreferrer" title="Hangar Technician">Hangar Technician</a> - <a href="../pages/shaft-miner-7d47998b1e71.html" rel="noopener noreferrer" title="Shaft Miner">Shaft Miner</a> - <a href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Machinist">Machinist</a>
 </td></tr>
 <tr>
 <td><b>Service</b>
 </td>
-<td><a href="../pages/assistant-391e40515277.html" title="Assistant" rel="noopener noreferrer">Assistant</a> - <a href="../pages/off-duty-crewman-033c9028508a.html" title="Off-Duty Crewman" rel="noopener noreferrer">Off-Duty Crewman</a> - <a href="../pages/passenger-e16c206f617c.html" title="Passenger" rel="noopener noreferrer">Passenger</a> - <a href="../pages/bartender-3e627e8349af.html" title="Bartender" rel="noopener noreferrer">Bartender</a> - <a href="../pages/chef-a9464b40959d.html" title="Chef" rel="noopener noreferrer">Chef</a> - <a href="../pages/chaplain-6792613fe668.html" title="Chaplain" rel="noopener noreferrer">Chaplain</a> - <a href="../pages/librarian-24f57581408a.html" title="Librarian" rel="noopener noreferrer">Librarian</a> - <a href="../pages/janitor-944cbfb2604e.html" title="Janitor" rel="noopener noreferrer">Janitor</a> - <a href="../pages/botanist-8919a27248eb.html" title="Botanist" rel="noopener noreferrer">Botanist</a> - <a href="../pages/corporate-reporter-666965cfb72a.html" title="Corporate Reporter" rel="noopener noreferrer">Corporate Reporter</a>
+<td><a href="../pages/assistant-391e40515277.html" rel="noopener noreferrer" title="Assistant">Assistant</a> - <a href="../pages/off-duty-crewman-033c9028508a.html" rel="noopener noreferrer" title="Off-Duty Crewman">Off-Duty Crewman</a> - <a href="../pages/passenger-e16c206f617c.html" rel="noopener noreferrer" title="Passenger">Passenger</a> - <a href="../pages/bartender-3e627e8349af.html" rel="noopener noreferrer" title="Bartender">Bartender</a> - <a href="../pages/chef-a9464b40959d.html" rel="noopener noreferrer" title="Chef">Chef</a> - <a href="../pages/chaplain-6792613fe668.html" rel="noopener noreferrer" title="Chaplain">Chaplain</a> - <a href="../pages/librarian-24f57581408a.html" rel="noopener noreferrer" title="Librarian">Librarian</a> - <a href="../pages/janitor-944cbfb2604e.html" rel="noopener noreferrer" title="Janitor">Janitor</a> - <a href="../pages/botanist-8919a27248eb.html" rel="noopener noreferrer" title="Botanist">Botanist</a> - <a href="../pages/corporate-reporter-666965cfb72a.html" rel="noopener noreferrer" title="Corporate Reporter">Corporate Reporter</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">Cyborg</a> - <a href="../pages/personal-ai-f7001737203e.html" title="Personal AI" rel="noopener noreferrer">Personal AI</a>
+<td><a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">Cyborg</a> - <a href="../pages/personal-ai-f7001737203e.html" rel="noopener noreferrer" title="Personal AI">Personal AI</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/merchant-1da9a0427225.html" title="Merchant" rel="noopener noreferrer">Merchant</a> - <a href="../pages/guide-to-ghost-roles-7ab6b6e7c44f.html" title="Guide to Ghost Roles" rel="noopener noreferrer">Ghost Roles</a>
+<td><a href="../pages/merchant-1da9a0427225.html" rel="noopener noreferrer" title="Merchant">Merchant</a> - <a href="../pages/guide-to-ghost-roles-7ab6b6e7c44f.html" rel="noopener noreferrer" title="Guide to Ghost Roles">Ghost Roles</a>
 </td></tr></tbody></table></div>
 </center>
-
-
-
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php?title=Cult">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

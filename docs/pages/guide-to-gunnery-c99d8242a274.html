@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Gunnery · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,25 +30,61 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Guide to Gunnery</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Gunnery">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
-    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#The_Guns">The Guns</a></li><li><a href="#The_Francisca">The Francisca</a></li><li><a href="#The_Longbow">The Longbow</a></li><li><a href="#The_Grauwolf">The Grauwolf</a></li><li><a href="#The_Crew_Required">The Crew Required</a></li><li><a href="#Bridge_Crew/Captain/XO">Bridge Crew/Captain/XO</a></li><li><a href="#Operations">Operations</a></li><li><a href="#Engineering">Engineering</a></li><li><a href="#Targeting">Targeting</a></li><li><a href="#Scoring_Hits">Scoring Hits</a></li><li><a href="#Defensive_Maneuvers">Defensive Maneuvers</a></li><li><a href="#How_to_Defend_Against_Attack">How to Defend Against Attack</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><p>Welcome, Horizon crewmember! If you are reading this guide, it is probably because your job has duties or responsibilities regarding the Horizon's Weaponry, which consists of a 406mm Longbow howitzer and a Grauwolf Flak Battery. The Canary has also been outfitted with a 40mm rotary autocannon named The Francisca. Operation of these weapons requires crew cooperation, between <a href="../pages/hangar-technician-248d26500b7a.html" title="Hangar Technician" rel="noopener noreferrer">Operations personnel</a> and the <a href="../pages/bridge-crewman-a8a16d2c960f.html" title="Bridge Crewman" rel="noopener noreferrer">bridge crew</a>.
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Guide to Gunnery</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Gunnery">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
+    <section class="guides-editor" data-guides-page="guide-to-gunnery-c99d8242a274" data-guides-state="edits/guide-to-gunnery-c99d8242a274.json" data-guides-revision="4dad531362c2f3e8e3048b738a2df28eef1b7e1af113f8042514056dd92cc5b1" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#The_Guns">The Guns</a></li><li><a href="#The_Francisca">The Francisca</a></li><li><a href="#The_Longbow">The Longbow</a></li><li><a href="#The_Grauwolf">The Grauwolf</a></li><li><a href="#The_Crew_Required">The Crew Required</a></li><li><a href="#Bridge_Crew/Captain/XO">Bridge Crew/Captain/XO</a></li><li><a href="#Operations">Operations</a></li><li><a href="#Engineering">Engineering</a></li><li><a href="#Targeting">Targeting</a></li><li><a href="#Scoring_Hits">Scoring Hits</a></li><li><a href="#Defensive_Maneuvers">Defensive Maneuvers</a></li><li><a href="#How_to_Defend_Against_Attack">How to Defend Against Attack</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div data-guides-section="intro" data-section-label="Introduction"><p>Welcome, Horizon crewmember! If you are reading this guide, it is probably because your job has duties or responsibilities regarding the Horizon's Weaponry, which consists of a 406mm Longbow howitzer and a Grauwolf Flak Battery. The Canary has also been outfitted with a 40mm rotary autocannon named The Francisca. Operation of these weapons requires crew cooperation, between <a href="../pages/hangar-technician-248d26500b7a.html" rel="noopener noreferrer" title="Hangar Technician">Operations personnel</a> and the <a href="../pages/bridge-crewman-a8a16d2c960f.html" rel="noopener noreferrer" title="Bridge Crewman">bridge crew</a>.
 </p>
-<div class="table-scroll"><table class="mw-collapsible mw-collapsed">
+</div><div class="table-scroll"><table class="mw-collapsible mw-collapsed">
 <tbody><tr>
 <th>Contents
 </th></tr>
 <tr>
 <td><span id="togglelink"></span>
 </td></tr></tbody></table></div>
-<h2><span class="mw-headline" id="The_Guns">The Guns</span></h2>
-<p>The Horizon has two weapon systems installed into its hull, with another installed aboard the Canary. Each requires different ammunition and maintenance for it to properly function. While these weapons require coordination between departments, the actual firing of all weapons is limited to those occupations who undergo mandatory gunnery training, such as <a href="../pages/bridge-crewman-a8a16d2c960f.html" title="Bridge Crewman" rel="noopener noreferrer">Bridge Crewman</a>, <a href="../pages/executive-officer-7fcb105b1fb6.html" title="Executive Officer" rel="noopener noreferrer"> Executive Officers</a>, and <a href="../pages/captain-2e786c488b83.html" title="Captain" rel="noopener noreferrer"> Captains</a>. No other members of the Horizon Crew are trained to fire any weapon systems. All warheads and ammunition for the guns can be found in a locked room next to the Operation Managers Office, where it should always be safely stored unless in use.
+<h2><span class="mw-headline" id="The_Guns">The Guns</span></h2><div data-guides-section="The_Guns" data-section-label="The Guns">
+<p>The Horizon has two weapon systems installed into its hull, with another installed aboard the Canary. Each requires different ammunition and maintenance for it to properly function. While these weapons require coordination between departments, the actual firing of all weapons is limited to those occupations who undergo mandatory gunnery training, such as <a href="../pages/bridge-crewman-a8a16d2c960f.html" rel="noopener noreferrer" title="Bridge Crewman">Bridge Crewman</a>, <a href="../pages/executive-officer-7fcb105b1fb6.html" rel="noopener noreferrer" title="Executive Officer"> Executive Officers</a>, and <a href="../pages/captain-2e786c488b83.html" rel="noopener noreferrer" title="Captain"> Captains</a>. No other members of the Horizon Crew are trained to fire any weapon systems. All warheads and ammunition for the guns can be found in a locked room next to the Operation Managers Office, where it should always be safely stored unless in use.
 </p>
-<figure class="tright"><a href="https://wiki.aurorastation.org/index.php/File:Wiki_rotary_sbs.gif" rel="noopener noreferrer"><img alt="The Francisca" loading="lazy" src="https://wiki.aurorastation.org/images/c/c4/Wiki_rotary_sbs.gif" width="200"></a><figcaption>The Francisca</figcaption></figure>
-<h3><span class="mw-headline" id="The_Francisca">The Francisca</span></h3>
+</div><figure class="tright"><a href="https://wiki.aurorastation.org/index.php/File:Wiki_rotary_sbs.gif" rel="noopener noreferrer"><img alt="The Francisca" loading="lazy" src="https://wiki.aurorastation.org/images/c/c4/Wiki_rotary_sbs.gif" width="200"/></a><figcaption>The Francisca</figcaption></figure>
+<h3><span class="mw-headline" id="The_Francisca">The Francisca</span></h3><div data-guides-section="The_Francisca" data-section-label="The Francisca">
 <p>The Francisca a 40mm rotary autocannon mounted to the front of the Canary, designed primarily as a self-defense weapon, rather then a proper offensive armament such as the Longbow. It has two primary ammunition types, which do not require assembly, 40mm FMJ which will shred through lightly armored ships, and 40mm AP designed to punch through medium armor plating. This ammunition can be loaded by simply clicking on the ammunition loader with the relevant box in hand, and should be done by Hangar Technicians. It is at it's most effective engaging small, lightly armored vessels, where it's high rate of fire can shred bulkheads apart. When facing bigger ships with heavier armor it tends to become more of an annoyance to it's target rather then a true threat, but with the Canary's small size and quick speed, can still be used to some effect in harassing hit and run attacks. Additional ammunition can be ordered via Operations.
 </p>
-<figure class="tright"><a href="https://wiki.aurorastation.org/index.php/File:Wiki_longarm_sbs.gif" rel="noopener noreferrer"><img alt="The Longbow" loading="lazy" src="https://wiki.aurorastation.org/images/3/33/Wiki_longarm_sbs.gif" width="200"></a><figcaption>The Longbow</figcaption></figure>
-<h3><span class="mw-headline" id="The_Longbow">The Longbow</span></h3>
+</div><figure class="tright"><a href="https://wiki.aurorastation.org/index.php/File:Wiki_longarm_sbs.gif" rel="noopener noreferrer"><img alt="The Longbow" loading="lazy" src="https://wiki.aurorastation.org/images/3/33/Wiki_longarm_sbs.gif" width="200"/></a><figcaption>The Longbow</figcaption></figure>
+<h3><span class="mw-headline" id="The_Longbow">The Longbow</span></h3><div data-guides-section="The_Longbow" data-section-label="The Longbow">
 <p>The Longbow is the primary offensive armament installed aboard the Horizon, firing 406mm customizable shells that can deal significant damage, even to larger ships. <b>The Longbow can be found on Deck Three, east of the bridge control room, past the Journalist's Office.</b> It is best used as a medium to long range offensive armament against large/armored vessels, and takes a significant time to load.
 </p><p><b>Ammunition types and loading:</b>
 </p><p>The Longbow's shells start disassembled at the beginning of every shift for safety purposes, as the explosive compounds used in both the warheads and primer are unstable. Each shell is comprised of three parts, a warhead, casing, and primer. The casings and primers are stored in the same room as the weapon itself, with two specialty primers, low power and high power. The specialty primers change the speed of the warhead as it travels through space, with high power making it faster, and low power making it slower.
@@ -61,69 +99,69 @@
 </p><p><b>6.</b> Take the Warhead in-hand, and left click on the casing to apply it. This will take a moment.
 </p><p><b>7.</b> Enter the Exosuit, and pick up the assembled Casing with the clamp. You may now load the Longbow as you would any other gun. Only one Casing may be loaded in the Longbow at a time.
 </p>
-<h3><span class="mw-headline" id="The_Grauwolf">The Grauwolf</span></h3>
-<figure class="tright"><a href="https://wiki.aurorastation.org/index.php/File:Wiki_boombox_sbs.gif" rel="noopener noreferrer"><img alt="The Grauwolf" loading="lazy" src="https://wiki.aurorastation.org/images/0/05/Wiki_boombox_sbs.gif" width="200"></a><figcaption>The Grauwolf</figcaption></figure>
+</div><h3><span class="mw-headline" id="The_Grauwolf">The Grauwolf</span></h3>
+<figure class="tright"><a href="https://wiki.aurorastation.org/index.php/File:Wiki_boombox_sbs.gif" rel="noopener noreferrer"><img alt="The Grauwolf" loading="lazy" src="https://wiki.aurorastation.org/images/0/05/Wiki_boombox_sbs.gif" width="200"/></a><figcaption>The Grauwolf</figcaption></figure><div data-guides-section="The_Grauwolf" data-section-label="The Grauwolf">
 <p>The Grauwolf is a multi-barrel flakbox installed on the Horizon for area denial and close combat. It has a extreme rate of fire, and can fill grid squares in front of the Horizon with flak. <b>The Grauwolf can be found just south of Tech Storage on deck two, past the Operations front desk in the starboard side of the ship.</b> It has two types of ammunition, regular flak and armor piercing flak. It is best used to keep vessels away from the Horizon, or if they are already too close, rip them to shreds. As it's ammunition is small, it has a tough time getting through armor, but makes up for it in pure volume of fire. It can be loaded by clicking the loader with a flak bundle in hand, and should be loaded by Hangar Technicians.
 </p><p>The Grauwolf is also very effective at clearing any environmental blockers in the way of the Horizon.
 </p>
-<h2><span class="mw-headline" id="The_Crew_Required">The Crew Required</span></h2>
+</div><h2><span class="mw-headline" id="The_Crew_Required">The Crew Required</span></h2><div data-guides-section="The_Crew_Required" data-section-label="The Crew Required">
 <p>Here we will go into more detail about the exact roles of each part of the weapon firing system.
 </p>
-<h3><span id="Bridge_Crew.2FCaptain.2FXO"></span><span class="mw-headline" id="Bridge_Crew/Captain/XO">Bridge Crew/Captain/XO</span></h3>
+</div><h3><span id="Bridge_Crew.2FCaptain.2FXO"></span><span class="mw-headline" id="Bridge_Crew/Captain/XO">Bridge Crew/Captain/XO</span></h3><div data-guides-section="Bridge_Crew.2FCaptain.2FXO" data-section-label="Bridge Crew/Captain/XO">
 <p>Bridge crew, the Captain, and XO are the only three occupations aboard the Horizon trained in targeting and firing the ships weapons, as well as having the responsibility to fly the Horizon. Because of this, they are the ones in control whenever combat occurs and should be ensuring the safety of the Horizon through the damage or destruction of it's opponent(s). Not being actively engaged in this goal or doing literally anything else during a combat situation that isn't flying and shooting would be a waste of your unique training, and better off being shoved to someone else. For this reason, Bridge Crew should not load the Horizon's weaponry, and instead leave it in the hands of operations, who have both the skill and access to do it.
 </p>
-<h3><span class="mw-headline" id="Operations">Operations</span></h3>
+</div><h3><span class="mw-headline" id="Operations">Operations</span></h3><div data-guides-section="Operations" data-section-label="Operations">
 <p>Operations is responsible for securing ammunition and ensuring that ammunition is properly distributed. During combat, Hangar Techs should constantly be aware of what the Bridge Crew need, and move to fulfill their requests. When not in a combat situation or preparing to use a weapons system, Operations should ensure that all warheads and ammunition are properly stored within their department, in Secure Ammunition Storage. In combat situations or when preparing to use a weapons system, operations staff are responsible for loading the weapons by using the power lifters located in each weapon room. Once the combat situation is over, they are also responsible for ensuring that ammunition stores are topped off to pre-combat levels.
 </p>
-<h3><span class="mw-headline" id="Engineering">Engineering</span></h3>
+</div><h3><span class="mw-headline" id="Engineering">Engineering</span></h3><div data-guides-section="Engineering" data-section-label="Engineering">
 <p>Engineering has one primary role when it comes to the weapons systems. This role is to maintain the weapons systems in case of battle damage or misuse. This can be done with a welding tool and more then 20u of welding fuel, like you would repair a wall. In a pinch, should they have a mech certification they can also be used to load the weapons systems.
 </p>
-<h1><span class="mw-headline" id="How_to_Actually_Fight">How to Actually Fight</span></h1>
+</div><h1><span class="mw-headline" id="How_to_Actually_Fight">How to Actually Fight</span></h1><div data-guides-section="Engineering--2" data-section-label="Engineering (2)">
 <p>There are two very important parts to actually fighting against a hostile ship and they are doing damage to it and protecting yourself from damage. This section will go into both aspects, titled Targeting and Defensive Maneuvers.
 </p>
-<h2><span class="mw-headline" id="Targeting">Targeting</span></h2>
+</div><h2><span class="mw-headline" id="Targeting">Targeting</span></h2><div data-guides-section="Targeting" data-section-label="Targeting">
 <p>Targeting is done on Targeting Consoles, which can be found aboard the Bridge. Here you can select the weapon you want to slave to the target from a drop down menu, before clicking the <b>VIEW TARGETING GRID</b> button located at the top of the pop up. Once on that grid, you can click the ship or grid square you wish to target, and after a few seconds, a red diamond will appear around it with the broadcasted transponder above it. Seeing this diamond means you are now targeting that vessel. Close out of the targeting grid, and you will have some more information including distance to target, and another empty drop down menu. The second drop down menu will have entry points for the targeted vessel, and essentially, you pick the one you want to hit. <b>It is important to keep in mind that you need to pick a entry point that corresponds to the direction you are firing.</b> As an example, if you were in front of the Horizon and picked the Aft Entry point as your target, all your shots would miss because you are not behind the Horizon. Once that is done, and you have ensured your gun is loaded and ready, you can click the fire button, and let loose at your target. If you are successful, the console will give you a hit report informing you of the damage done, as long as you are within 2 tiles of it.
 </p>
-<h3><span class="mw-headline" id="Scoring_Hits">Scoring Hits</span></h3>
+</div><h3><span class="mw-headline" id="Scoring_Hits">Scoring Hits</span></h3><div data-guides-section="Scoring_Hits" data-section-label="Scoring Hits">
 <p>The Horizons Weapon Systems are not infallible, and scoring hits can sometimes be difficult. While obviously it is easy to hit a stationary ship in the middle of empty space, most ships that you will be fighting will not do this, and instead maneuver just as you do. There are many tips to scoring hits, but in this we are going to go over five. Two are fairly simple in theory if not practice, and the other three require more thought and effort from the Horizon, or other vessels. These do not stand alone, and can obviously be combined as you see fit.
 </p>
-<h4><span class="mw-headline" id="Get_Closer:">Get Closer:</span></h4>
+</div><h4><span class="mw-headline" id="Get_Closer:">Get Closer:</span></h4><div data-guides-section="Get_Closer:" data-section-label="Get Closer:">
 <p>This is probably the simplest solution to making it so that your enemies cannot dodge your shots, just get close enough that they don't have a lot of time to react. By dodging incoming fire while steadily moving towards your quarry before firing, the time to target for your shots will be lessened, meaning their reactions will have to be quicker, leaving much more room for error on their part. While simple in theory, obviously, this can be hard to pull off in practice, especially against heavily armed opponents.
 </p>
-<h4><span class="mw-headline" id="Use_Faster_Ordnance:">Use Faster Ordnance:</span></h4>
+</div><h4><span class="mw-headline" id="Use_Faster_Ordnance:">Use Faster Ordnance:</span></h4><div data-guides-section="Use_Faster_Ordnance:" data-section-label="Use Faster Ordnance:">
 <p>This only really applies to the Longbow, but by ensuring your ordnance can travel quickly through the vastness of space, a similar raise in the required reaction times to dodge that getting closer accomplishes is achieved . The Longbow has a high power primer which significantly boosts the speed of the warhead, allowing for it to cover distance quicker. In a pinch, this can also be done with the Canary, which can easily outpace the Horizon.
 </p>
-<h4><span class="mw-headline" id="Keep_Hazards_in_Mind:">Keep Hazards in Mind:</span></h4>
+</div><h4><span class="mw-headline" id="Keep_Hazards_in_Mind:">Keep Hazards in Mind:</span></h4><div data-guides-section="Keep_Hazards_in_Mind:" data-section-label="Keep Hazards in Mind:">
 <p>The Overmap which the Horizon travels through is home to many hazards, from asteroid fields to electrical storms and dust clouds. These hazards can be used as cover, concealment, and much more by your enemies. As an example, shooting at a ship hiding behind a asteroid field will make scoring a hit hard, as your ordnance may be unable to make it through the Hazard zone, detonating there instead where you want it to. This can also work in the favor of the Horizon though, if a ship can only evade into a hazard field, they will still sustain damage, perhaps as much as if you scored a hit.
 </p>
-<h4><span class="mw-headline" id="Split_up:">Split up:</span></h4>
+</div><h4><span class="mw-headline" id="Split_up:">Split up:</span></h4><div data-guides-section="Split_up:" data-section-label="Split up:">
 <p>The Canary, while only a shuttle, is still armed with a 40mm autocanon, and is capable of dealing some damage. By detaching the Canary and having it attack alongside the Horizon, your opponent now has two targets which they need to try and hit, and two separate ships targeting them. The Canary with it's nimble quickness can also out-flank your enemies, taking them from behind and shoot out their thrusters, or forcing them to turn to bring weapons to bear, making the Horizons shooting all the easier. Of course, there is a risk of sending out a poorly armored shuttle, but if you are confident, this strategy can tip an engagement in your favor.
 </p>
-<h4><span class="mw-headline" id="Lead_your_shots:">Lead your shots:</span></h4>
+</div><h4><span class="mw-headline" id="Lead_your_shots:">Lead your shots:</span></h4><div data-guides-section="Lead_your_shots:" data-section-label="Lead your shots:">
 <p>Probably the hardest one to get right, especially against a dodging enemy, is leading your shots. If you know the general speed and heading of your quarry, and know where they will be at a certain time, you can time your shots to intercept them and score a hit. Of course, you may also end up missing completely, leading too much or too little. This however works best when your quarry is dead in space, drifting or otherwise incapable of changing speed or course. And remember, you only have to hit in the same grid square as the vessel.
 </p>
-<h2><span class="mw-headline" id="Defensive_Maneuvers">Defensive Maneuvers</span></h2>
+</div><h2><span class="mw-headline" id="Defensive_Maneuvers">Defensive Maneuvers</span></h2><div data-guides-section="Defensive_Maneuvers" data-section-label="Defensive Maneuvers">
 <p>Defensive Maneuvers are any maneuvers which will help you and your vessel avoid getting hit by enemy fire. For this purpose, there are 4 buttons below the normal manual flight controls, under the obvious heading of, maneuvers. <b>Maneuvers can be done by anyone who is a trained pilot, and are not limited to BC/Captain/XO like targeting.</b> The top two buttons will turn the Horizon 45 degrees either west or east of the current heading respectively, as the arrows indicate. These maneuvers are the "safe" ones, and will only knock standing people to the ground. There is a 20 second cooldown in-between these maneuvers, for both the Canary and Horizon. The bottom two are emergency dodges, and will move the ship 1 tile east or west of the current heading respectively. These dodges are dangerous, as if people are not buckled in, they will get thrown around into walls, windows, or off of railings. So as the name implies, save these for emergencies. Emergency dodges have a 100 second cool down on the Horizon, and a 50 second Cool down on the Canary.
 </p>
-<h3><span class="mw-headline" id="How_to_Defend_Against_Attack">How to Defend Against Attack</span></h3>
+</div><h3><span class="mw-headline" id="How_to_Defend_Against_Attack">How to Defend Against Attack</span></h3><div data-guides-section="How_to_Defend_Against_Attack" data-section-label="How to Defend Against Attack">
 <p>Being on the defense is never great, but it's bound to happen at some point in any fight, as you have to evade ordnance fired by your opponent. For whenever you find yourself in this situation, here are a few tips on how to lessen your chances of being hit.
 </p>
-<h4><span id="Move_Fast.2C_Move_Random"></span><span class="mw-headline" id="Move_Fast,_Move_Random">Move Fast, Move Random</span></h4>
+</div><h4><span id="Move_Fast.2C_Move_Random"></span><span class="mw-headline" id="Move_Fast,_Move_Random">Move Fast, Move Random</span></h4><div data-guides-section="Move_Fast.2C_Move_Random" data-section-label="Move Fast, Move Random">
 <p>The best possible way to avoid being hit is to make yourself a difficult target. By moving at fast speeds and changing course consistently, your enemies shots may just fly grids behind you. It is hard to properly lead shots, and even harder to hit a target who is constantly showing different sides and parts of their vessel to you, due to how targeting works. <b>THE MOST IMPORTANT THING TO KEEP IN MIND HOWEVER</b> is that in order to properly dodge, without turning your entire ship around, you need to be in a different grid square. Just moving across a grid won't cut it, you'll need to properly change squares in order to avoid getting hit.
 </p>
-<h4><span class="mw-headline" id="Turn_Around">Turn Around</span></h4>
+</div><h4><span class="mw-headline" id="Turn_Around">Turn Around</span></h4><div data-guides-section="Turn_Around" data-section-label="Turn Around">
 <p>This one is really simple. If you are stationary and someone fires at you, just thrust to put that side of ship on the opposite side of their direction of fire. As an example, if someone is off your bow and takes a shot at you as you are orbiting a planet, go the opposite the direction you were facing showing them your stern and they will miss due to targeting mechanics.(maybe?) However, there is a draw back, which ties into the next tip.
 </p>
-<h4><span class="mw-headline" id="Remember_Relative_Positions_and_Course">Remember Relative Positions and Course</span></h4>
+</div><h4><span class="mw-headline" id="Remember_Relative_Positions_and_Course">Remember Relative Positions and Course</span></h4><div data-guides-section="Remember_Relative_Positions_and_Course" data-section-label="Remember Relative Positions and Course">
 <p>The worst thing that can happen in any engagement is getting hit in the thrusters. Your ability to dodge is negated, and you are dead in space. By being aware of your position relative to your opponent, you can ensure that key systems such as engines, atmospherics, thrusters, and more are unable to be hit by them. The most important section of nearly all ships is the stern, doubly so for the Horizon as that is where Atmospherics, the SM, Thrust Engines, Tesla, and all of engineering is located. If your enemy is facing a direction where they can't hit you, let them fire all they want, and stay out of their arc. This also ties into firing, as you will need to bring your own weapons to bear pointed towards your enemy in order to properly score a hit.
 </p>
-<h4><span class="mw-headline" id="Use_the_Environment_to_your_Advantage">Use the Environment to your Advantage</span></h4>
+</div><h4><span class="mw-headline" id="Use_the_Environment_to_your_Advantage">Use the Environment to your Advantage</span></h4><div data-guides-section="Use_the_Environment_to_your_Advantage" data-section-label="Use the Environment to your Advantage">
 <p>As mentioned in the tips on how to score hits, over map hazards can be used for many things, from cover to concealment. Ducking behind asteroid fields for cover, using dust to mask an escape, or even diving headlong into shoals of carp forcing your enemy to disengage or follow after you are all viable strategies, if implemented intelligently.
 </p>
-<h4><span class="mw-headline" id="Run_Away">Run Away</span></h4>
+</div><h4><span class="mw-headline" id="Run_Away">Run Away</span></h4><div data-guides-section="Run_Away" data-section-label="Run Away">
 <p>The simplest, yet sometimes hardest decision, to just retreat and disengage. If you are outmatched and know it, there is no shame in preserving the lives of yourself and everyone else aboard by fleeing from your adversary, if you have the speed to outrun them. Not every battle can be won, even by the SCC, and sometimes the best course of action is to acknowledge that fact and not put your vessel at risk. However, sometimes this isn't possible, your adversary could be significantly faster then you, at which point, perhaps surrender is the better option.
 </p>
-<center>
+</div><center>
 <div class="table-scroll"><table class="mw-collapsible mw-collapsed wikitable">
 <tbody><tr>
 <td colspan="2"><div><b>Guides of the Horizon</b></div>
@@ -131,52 +169,52 @@
 <tr>
 <td><b>General</b>
 </td>
-<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" rel="noopener noreferrer" title="Getting Started">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" rel="noopener noreferrer" title="Combat">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Guide to Communication</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>
 </td></tr>
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Guide to Standard Procedure" rel="noopener noreferrer">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" rel="noopener noreferrer" title="Guide to Command">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" rel="noopener noreferrer" title="Guide to Paperwork">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Guide to Standard Procedure">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" rel="noopener noreferrer" title="Guide to Faxes">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Construction">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Advanced Construction">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" rel="noopener noreferrer" title="Hacking">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" rel="noopener noreferrer" title="Solars">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" rel="noopener noreferrer" title="Guide to Shields">Shields</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" title="Guide to Chemistry" rel="noopener noreferrer">Guide to Chemistry</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" rel="noopener noreferrer" title="Guide to Chemistry">Guide to Chemistry</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/guide-to-mining-738263bb8077.html" title="Guide to Mining" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a>
+<td><a href="../pages/guide-to-mining-738263bb8077.html" rel="noopener noreferrer" title="Guide to Mining">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a>
 </td></tr>
 <tr>
 <td><b>Civilian</b>
 </td>
-<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" rel="noopener noreferrer" title="Guide to Food">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" rel="noopener noreferrer" title="Guide to Drinks">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" rel="noopener noreferrer" title="Psionics">Guide to Psionics</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Ninja">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" rel="noopener noreferrer" title="Improvised Weapons">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>
 </td></tr></tbody></table></div>
 </center> </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>

@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Hydroponics · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,13 +30,49 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Guide to Hydroponics</h1><a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Hydroponics">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2026-02-08">2026-02-08</time>.</p></div>
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Guide to Hydroponics</h1><a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Hydroponics">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2026-02-08">2026-02-08</time>.</p></div>
+    <section class="guides-editor" data-guides-page="guide-to-hydroponics-c500c139cb6f" data-guides-state="edits/guide-to-hydroponics-c500c139cb6f.json" data-guides-revision="69cf67db701aac06b4ff70ee09546851e7ddc89d223836e9668b265ffbc3b6c8" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
     <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Hydroponics_workplace">Hydroponics workplace</a></li><li><a href="#Growing_plants">Growing plants</a></li><li><a href="#Water_&amp;_Fertilizer">Water &amp; Fertilizer</a></li><li><a href="#Light_Level">Light Level</a></li><li><a href="#Temperature">Temperature</a></li><li><a href="#Hydroponics_Trays">Hydroponics Trays</a></li><li><a href="#Plant_Varieties">Plant Varieties</a></li><li><a href="#Plant_Care_and_Maintenance">Plant Care and Maintenance</a></li><li><a href="#Advanced_Hydroponics">Advanced Hydroponics</a></li><li><a href="#Hydroponics_Machines">Hydroponics Machines</a></li><li><a href="#Biogeneration">Biogeneration</a></li><li><a href="#Apiculture">Apiculture</a></li><li><a href="#Chemicals:_Good_and_Bad">Chemicals: Good and Bad</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div>
-</div>
-<p>Welcome to Botany, sometimes also referred to as Hydroponics, and not to be confused with the Garden on the surface level. This is where a <a href="../pages/botanist-8919a27248eb.html" title="Botanist" rel="noopener noreferrer">Botanist</a> or two would reside to <s>watch grass grow</s> grow produce and synthesize useful tidbits with their <a href="#Biogeneration" rel="noopener noreferrer">biogenerator</a> for the ship to use. This guide will cover how to do all of that and more!
+</div><div data-guides-section="intro" data-section-label="Introduction">
+<p>Welcome to Botany, sometimes also referred to as Hydroponics, and not to be confused with the Garden on the surface level. This is where a <a href="../pages/botanist-8919a27248eb.html" rel="noopener noreferrer" title="Botanist">Botanist</a> or two would reside to <s>watch grass grow</s> grow produce and synthesize useful tidbits with their <a href="#Biogeneration" rel="noopener noreferrer">biogenerator</a> for the ship to use. This guide will cover how to do all of that and more!
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Hydroponics_workplace">Hydroponics workplace</h2></div>
-<figure class="mw-halign-right"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Hydroponics2.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="466" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/b/ba/Hydroponics2.png/500px-Hydroponics2.png" width="500"></a><figcaption></figcaption></figure>
+</div><div class="mw-heading mw-heading2"><h2 id="Hydroponics_workplace">Hydroponics workplace</h2></div>
+<figure class="mw-halign-right"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Hydroponics2.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="466" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/b/ba/Hydroponics2.png/500px-Hydroponics2.png" width="500"/></a><figcaption></figcaption></figure><div data-guides-section="Hydroponics_workplace" data-section-label="Hydroponics workplace">
 <p>The hydroponics bay is located on the main floor south of medical and north of the kitchen and bar. Your main work area contains:
 </p>
 <ul><li><b>Hydroponics Trays</b> - Plant your plants here. LED sensors light up to show plant status.</li>
@@ -56,16 +94,16 @@
 <li><b>Backpack Water Tank</b> - Wear it as a backpack; right-click with an empty hand to activate the mister. Fill with water and use to water plants.</li>
 <li><b>Plant Bag</b> - Click on a tile or a piece of produce to automatically load all produce into the bag. Click on a SmartFridge, Drying Rack, or All-In-One Grinder to empty your produce into it.</li>
 <li><b>Plant-B-Gone</b> - Weed killer. Also kills wallrot mold.</li></ul></li></ul>
-<div class="mw-heading mw-heading2"><h2 id="Growing_plants">Growing plants</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Growing_plants">Growing plants</h2></div><div data-guides-section="Growing_plants" data-section-label="Growing plants">
 <p>Plants need water and nutrients, and they need to be grown at the right temperature and lumens (light level). You can find each plant's preferences by scanning the plant, fruit, or seed packet with your scanner, or get a rough estimate by examining the seed packet.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Water_&amp;_Fertilizer"><span id="Water_.26_Fertilizer"></span>Water &amp; Fertilizer</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Water_&amp;_Fertilizer"><span id="Water_.26_Fertilizer"></span>Water &amp; Fertilizer</h3></div><div data-guides-section="Water_&amp;_Fertilizer" data-section-label="Water &amp; Fertilizer">
 <p>Some plants need only water or only nutrients. Some need more water or nutrients than others. If you refill the water or the nutrients when the trays indicate it should be done, the plant should be happy.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Light_Level">Light Level</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Light_Level">Light Level</h3></div><div data-guides-section="Light_Level" data-section-label="Light Level">
 <p>To set light level, close the tray lid (alt+click) and set the light level (right-click) to the plant's preferred level--usually either 3, 5, or 7 lumens for the established varieties you'll be working with.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Temperature">Temperature</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Temperature">Temperature</h3></div><div data-guides-section="Temperature" data-section-label="Temperature">
 <p>The ship's atmosphere is generally maintained at 297 K, and many of your plants will be quite happy to grow at that temperature; but some plants are hot-weather plants, or fungi that like lower temperatures. Tajaran or Unathi plants need very cold and very hot temperatures, respectively.
 </p><p>Plants will grow slightly outside their light or temperature preferences, but more slowly and with smaller harvests. Too far outside their preferences, and they'll stop growing and die.
 </p><p>There are atmospheric heating and cooling units in the top-right corner of your hydroponics room, near the stairs. The pressure and temperature can be set. None of your plants need different pressure settings, so the temperature setting is what's relevant here.
@@ -78,12 +116,12 @@
 <li>Close a cutoff valve (closed = red light) to isolate the portion of the system you want to stay at that temperature.</li>
 <li>Plant the first group of plants in the section you have just isolated. Remember to set the lights and close the tray lids; if the lids are open, the plants will be growing in room air and lighting.</li>
 <li>Change the temperature on the heater/cooler to the temperature your second group of plants, and repeat starting from step 3 until you are out of groups of plants.</li></ol>
-<div class="mw-heading mw-heading3"><h3 id="Hydroponics_Trays">Hydroponics Trays</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Hydroponics_Trays">Hydroponics Trays</h3></div><div data-guides-section="Hydroponics_Trays" data-section-label="Hydroponics Trays">
 <p>You can always check these variables, and even the plant's status, by examining the tray, which will probably look something like this:
 </p><p>That's a tray (#68).
-</p><p>Apples are growing here.<br>
-Water: 100/100<br>
-Nutrient: 10/10<br>
+</p><p>Apples are growing here.<br/>
+Water: 100/100<br/>
+Nutrient: 10/10<br/>
 The tray thermometer displays a temperature of 303.725K, placing it outside its heat preferences, slowing growth and reducing yield.
 The tray light meter displays a light level of 5 lumens, placing it within its light preferences, accelerating growth.
 Stasis is disabled.
@@ -96,15 +134,15 @@ Stasis is disabled.
 <li><b>Flashing Red Light</b>: Weeds - Click with your mini-hoe to get rid of weeds. If this isn't done, the weeds will take over the tray.</li></ul>
 <p>If you have to leave your plants alone, or if you don't need any more produce from a plant but don't want to chop it down, close the trays and click on the closed tray. This will turn on the stasis function, which slows the plant's metabolism drastically and keeps it in the same state for when you return.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Plant_Varieties">Plant Varieties</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Plant_Varieties">Plant Varieties</h3></div>
 <div class="toccolours mw-collapsible">
-<p><b>Plant Chart</b><br>
+<p><b>Plant Chart</b><br/>
 </p>
 <div class="mw-collapsible-content">
-<p><b>Mouse over any white-box text to view that trait's corresponding gene for Xenobotany.</b><br>
-<b>Yi = Yield.</b> Determines how many products per harvest.<br>
-<b>Ma = Maturation time.</b> A lower number means faster maturation time.<br>
-<b>Pr = Produce time.</b> A lower number means faster product growth.<br>
+<p><b>Mouse over any white-box text to view that trait's corresponding gene for Xenobotany.</b><br/>
+<b>Yi = Yield.</b> Determines how many products per harvest.<br/>
+<b>Ma = Maturation time.</b> A lower number means faster maturation time.<br/>
+<b>Pr = Produce time.</b> A lower number means faster product growth.<br/>
 <b>Po = Potency.</b> Determines the amount of reagents, and strength of special effects.<b>(Needs confirmation)</b>
 </p>
 <div class="table-scroll"><table class="wikitable sortable">
@@ -2211,7 +2249,7 @@ Stasis is disabled.
 </tbody></table></div>
 </div>
 </div>
-<div class="mw-heading mw-heading3"><h3 id="Plant_Care_and_Maintenance">Plant Care and Maintenance</h3></div>
+<div class="mw-heading mw-heading3"><h3 id="Plant_Care_and_Maintenance">Plant Care and Maintenance</h3></div><div data-guides-section="Plant_Care_and_Maintenance" data-section-label="Plant Care and Maintenance">
 <p>As mentioned above, plants can have a variety of issues affecting their growth if you're not tentative to their needs. What exactly does a plant need? Well, that depends on the plant! As a general rule fungus-type plants (reishi, chanterelle, plump helmet, fly amanita) only need nutrients, weed-type plants (nettles) only require water and true plants will require a mixture of both depending on their species. Nutrients (also called fertilizer) can be retrieved from the NutriMax - there are multiple types that each have their own effects, these will be covered later - and will vend in the form of a bottle, just pour some of this into the tray and examine your plant, once it's at a level the plant will be happy with, you're good! To water your plants, just take a bucket and fill it by clicking on a water tank or sink until you get a message that the bucket is full, then pour it into the tray until it's at a comfortable water level. Do note that the water level variable does not change the moment you fill it with water.
 </p><p>Along with nutrient and water, plants also have a requirement for light and temperature preferences too. All of the plants you'll be growing in hydroponics will thrive at a temperature of 293 kelvin, which is room temperature - don't worry about this! Light is still relevant to you however, and is measured in 'lumens', which demonstrate how much visible light is being emitted. While being at the wrong lumen level won't kill plants, correctly lighting their trays will make them grow faster and stay healthier overall. Use a plant analyzer on a seed or plant growing in a tray/mound to to determine how much light they need.
 </p><p>The plant analyzer is an important tool because it allows you to know what temperature, lumens, nutrient and water your plants need, as well as gives you general information on the plant's reagents (if any), and stats. The only stats that are relevant to you are a plants requirements and maturation time - these tell you what your plant needs to be healthy and how long it'll take to grow! As an example, an apple tree should be kept at room temperature, given four lumens, have roughly the same level of water for the duration of it's growth, and 10/10 nutrients at all times to be the healthiest it can be.
@@ -2220,23 +2258,23 @@ Stasis is disabled.
 </p><p>If your plants die they'll go an off-grey or brown color and have to be removed from the tray with a single click. Before re-planting, make sure you top up the tray's nutrients and water (lack of these probably killed the plant) and to click your hoe on the tray a few times to ensure there's no leftover weeds that took advantage of the dead plant. If you want or need to kill your plants - you can use your hatchet to hack it down after a few swings or you can spray Plant-B-Gone into the tray. Plant-B-Gone can be found in the botany lockers, but kills more slowly unless you spray a lot onto the plant.
 </p><p>If you didn't kill off your plants by now, you probably have a lot of produce on your hands! Go ahead and use your plant satchel on any trays with green lights, and load the bag into the kitchen smartfridge.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Advanced_Hydroponics">Advanced Hydroponics</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Advanced_Hydroponics">Advanced Hydroponics</h2></div><div data-guides-section="Advanced_Hydroponics" data-section-label="Advanced Hydroponics">
 <p>Bedsides simply planting seeds and growing them, there are several other things you can do within hydroponics that will supplement your farming work. This includes becoming an apiarist, generating various items from plant-matter, and further propagating your plants.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Hydroponics_Machines">Hydroponics Machines</h3></div>
-<p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Seed_extract.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/f/fe/Seed_extract.gif" width="32"></a></span><b>Seed Extractor</b>
+</div><div class="mw-heading mw-heading3"><h3 id="Hydroponics_Machines">Hydroponics Machines</h3></div><div data-guides-section="Hydroponics_Machines" data-section-label="Hydroponics Machines">
+<p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Seed_extract.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/f/fe/Seed_extract.gif" width="32"/></a></span><b>Seed Extractor</b>
 The seed storage only has a finite amount of seeds, so use the seed extractor to get more seeds. To use the seed extractor you must take a fully grown plant and click the extractor with it. Once placed in the seed extractor, the plant will be replaced with multiple packets of seeds of the same plant type. Using the seed extractor means you can have a virtually infinite supply of seeds, as long as you always have at least one of said fully grown plant. Make sure you don't let the chef use your last potato!
-</p><p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Biogenerator.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/b/bd/Biogenerator.gif" width="32"></a></span><b>Biogenerator</b>
+</p><p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Biogenerator.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/b/bd/Biogenerator.gif" width="32"/></a></span><b>Biogenerator</b>
 The biogenerator is a machine which takes fully grown plants and turns them into biomass. Biomass can then be converted into food, condiments, plant nutrients, and various leather products. Each unit of nutriment in an item of produce creates 10 units of biomass; produce without nutriment in it creates 1 unit of biomass. To use the biogenerator just place a stock of grown plants into the machine and then open up the interface. Much like the smartfridge, you can use a plant satchel on the generator to dump plants into it instead of feeding it all in by hand. The interface will tell you how many biomass points are currently in the generator, and how much biomass various items will require to produce. An in-depth look into what you can produce will be covered in <a href="#Biogeneration" rel="noopener noreferrer">the Biogeneration section</a> below.
-</p><p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Chemmaster.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/95/Chemmaster.gif" width="32"></a></span><b>ChemMaster 3000</b>
+</p><p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Chemmaster.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/95/Chemmaster.gif" width="32"/></a></span><b>ChemMaster 3000</b>
 A ChemMaster <s>stolen</s> from Chemistry that allows you to separate various individual reagents into other sections of the machine, which lets you make bottles or pills out of them. Of particular use would be the ability to grind up potatoes in your reagent grinder and making bottles of ketchup - or, perhaps, a condiment paste/sauce of some other fruit/vegetable.
-</p><p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Blender.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/3/39/Blender.png" width="32"></a></span><b>Reagent Grinder</b>
+</p><p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Blender.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/3/39/Blender.png" width="32"/></a></span><b>Reagent Grinder</b>
 An all-in-one grinder that you can throw stuff into to grind down into reagents. In particular, you'll want to toss plants and produce into it to grind down into nutrients and juice for medical or even the bar.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Biogeneration">Biogeneration</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Biogeneration">Biogeneration</h2></div><div data-guides-section="Biogeneration" data-section-label="Biogeneration">
 <p>The biogenerator is perhaps one of the greatest tools you'll be using to do more than just watching grass grow. Besides one useful feature of it being able to turn plants into meat (or at least a weird and smelly synthetic version of it), it can also make a number of other things with biomass. Below you'll find a list of what it can make.
 </p>
-<div class="table-scroll"><table class="wikitable">
+</div><div class="table-scroll"><table class="wikitable">
 <tbody><tr>
 <td><b>Name</b>
 </td>
@@ -2419,7 +2457,7 @@ An all-in-one grinder that you can throw stuff into to grind down into reagents.
 </td>
 <td>500
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading3"><h3 id="Apiculture">Apiculture</h3></div>
+<div class="mw-heading mw-heading3"><h3 id="Apiculture">Apiculture</h3></div><div data-guides-section="Apiculture" data-section-label="Apiculture">
 <p>Apiculture, or 'beekeeping', is a fun additional activity you can carry out while working in hydroponics. Bees provide a double benefit; they generate wax and honey in their combs and they increase the health of all nearby plants. But how do you start a colony?
 </p><p>At the entrance to the hydroponics bay on the right is a crate of beekeeping supplies. In here, you'll find a hive assembly, a single queen bee packet, two beehive frames, a net, and a smoking device. You'll also need the crowbar from your tool box and the honey extractor machine nearby.
 </p>
@@ -2436,11 +2474,11 @@ An all-in-one grinder that you can throw stuff into to grind down into reagents.
 <li>Collect honey by clicking on the extractor with a container.</li></ol>
 <p>If your bees escape the hive, use the net to collect them and put them back.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Chemicals:_Good_and_Bad">Chemicals: Good and Bad</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Chemicals:_Good_and_Bad">Chemicals: Good and Bad</h3></div><div data-guides-section="Chemicals:_Good_and_Bad" data-section-label="Chemicals: Good and Bad">
 <p>A variety of chemicals will have different effects on your plants if you inject them or pour them into a tray. Some of them will have beneficial effects such as healing them, increasing their nutrient count or making them more potent, but others will mutate, damage or kill your plants! The two primary chemicals a botanist should be concerned with however are ammonia and diethylamine.
 </p><p>Ammonia and diethylamine are both effective fertilizers, better than the three standard nutrients you have available to you in the Hydroponics Vending Machine. To get these chemicals however, you'll need to ask chemistry, as none is available to you at round start. If you're going to be growing a lot, these chemicals can be helpful. But if there's no chemists, a few other chemicals can also keep your plants healthy on top of using nutrients. Below is a chart of both beneficial, and harmful chemicals that interact with plants in various ways - some of them are blatantly obvious, while others may not be.
 </p>
-<div class="table-scroll"><table class="sortable">
+</div><div class="table-scroll"><table class="sortable">
 <tbody><tr>
 <th>Chemical
 </th>
@@ -2933,57 +2971,54 @@ An all-in-one grinder that you can throw stuff into to grind down into reagents.
 <tr>
 <td><b>General</b>
 </td>
-<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" rel="noopener noreferrer" title="Getting Started">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" rel="noopener noreferrer" title="Combat">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Guide to Communication</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>
 </td></tr>
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Guide to Standard Procedure" rel="noopener noreferrer">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" rel="noopener noreferrer" title="Guide to Command">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" rel="noopener noreferrer" title="Guide to Paperwork">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Guide to Standard Procedure">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" rel="noopener noreferrer" title="Guide to Faxes">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Construction">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Advanced Construction">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" rel="noopener noreferrer" title="Hacking">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" rel="noopener noreferrer" title="Solars">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" rel="noopener noreferrer" title="Guide to Shields">Shields</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" title="Guide to Chemistry" rel="noopener noreferrer">Guide to Chemistry</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" rel="noopener noreferrer" title="Guide to Chemistry">Guide to Chemistry</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/guide-to-mining-738263bb8077.html" title="Guide to Mining" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a>
+<td><a href="../pages/guide-to-mining-738263bb8077.html" rel="noopener noreferrer" title="Guide to Mining">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a>
 </td></tr>
 <tr>
 <td><b>Civilian</b>
 </td>
-<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" rel="noopener noreferrer" title="Guide to Food">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" rel="noopener noreferrer" title="Guide to Drinks">Guide to Drinks</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" rel="noopener noreferrer" title="Psionics">Guide to Psionics</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Ninja">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" rel="noopener noreferrer" title="Improvised Weapons">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>
 </td></tr></tbody></table></div>
 </center>
-
-
-
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Hydroponics">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

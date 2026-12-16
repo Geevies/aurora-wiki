@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Cryptographic Sequencer · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,66 +30,102 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Cryptographic Sequencer</h1><a href="https://wiki.aurorastation.org/index.php/Cryptographic_Sequencer">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Cryptographic Sequencer</h1><a href="https://wiki.aurorastation.org/index.php/Cryptographic_Sequencer">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
+    <section class="guides-editor" data-guides-page="cryptographic-sequencer-f54f6119f313" data-guides-state="edits/cryptographic-sequencer-f54f6119f313.json" data-guides-revision="4dc458a1e1d02c820a02f95631dd4f9cecceca6caec3d11dfaa5d91fbcf7764d" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
     <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Airlock">Airlock</a></li><li><a href="#Console">Console</a></li><li><a href="#Tape_Recorder">Tape Recorder</a></li><li><a href="#Orion_Trail_Arcade">Orion Trail Arcade</a></li><li><a href="#Fighting_Arcade">Fighting Arcade</a></li><li><a href="#Cyborgs">Cyborgs</a></li><li><a href="#Biogenerator">Biogenerator</a></li><li><a href="#Jukebox">Jukebox</a></li><li><a href="#Robotic_Fabricator">Robotic Fabricator</a></li><li><a href="#Turret">Turret</a></li><li><a href="#Suit_Cycler">Suit Cycler</a></li><li><a href="#Vending_Machine">Vending Machine</a></li><li><a href="#Robotics_Control_Console">Robotics Control Console</a></li><li><a href="#Hardsuits">Hardsuits</a></li><li><a href="#Defibrillator">Defibrillator</a></li><li><a href="#Nralakk_Federation_Loyalty_Ear-Tag">Nralakk Federation Loyalty Ear-Tag</a></li><li><a href="#Light_Replacer">Light Replacer</a></li><li><a href="#Megaphone/Hailer">Megaphone/Hailer</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div>
-</div>
-<p>The <b>Cryptographic sequencer</b>, also called an <b>emag</b>, is a tool available to antagonists with <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a> access which can be used to hack almost every electrical device onboard the Horizon. However, it has a finite amount of uses and is best used strategically or within a plan. Using it as a quick door opener, while a perfectly valid strategy, only taps into a fraction of its power.
+</div><div data-guides-section="intro" data-section-label="Introduction">
+<p>The <b>Cryptographic sequencer</b>, also called an <b>emag</b>, is a tool available to antagonists with <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a> access which can be used to hack almost every electrical device onboard the Horizon. However, it has a finite amount of uses and is best used strategically or within a plan. Using it as a quick door opener, while a perfectly valid strategy, only taps into a fraction of its power.
 </p><p>The following objects can be hacked with emag:
 </p>
-<h2><span class="mw-headline" id="Airlock"><a href="https://wiki.aurorastation.org/index.php/File:Airlock.gif" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/d/d5/Airlock.gif"></a> Airlock</span></h2>
-<p>The airlock electronics are overloaded and fried causing the airlock to open. It will remain open until an <a href="../pages/engineer-d93352a70395.html" title="Engineer" rel="noopener noreferrer">Engineer</a> comes to repair it.
+</div><h2><span class="mw-headline" id="Airlock"><a href="https://wiki.aurorastation.org/index.php/File:Airlock.gif" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/d/d5/Airlock.gif"/></a> Airlock</span></h2><div data-guides-section="Airlock" data-section-label="Airlock">
+<p>The airlock electronics are overloaded and fried causing the airlock to open. It will remain open until an <a href="../pages/engineer-d93352a70395.html" rel="noopener noreferrer" title="Engineer">Engineer</a> comes to repair it.
 </p>
-<h2><span class="mw-headline" id="Console"><a href="https://wiki.aurorastation.org/index.php/File:Modular_Computer.gif" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/e/e4/Modular_Computer.gif"></a> Console</span></h2>
-<p>The camera decryption tool will be available for download. You can use this program to look through security cameras without needing proper access, or the correct <a href="../pages/guide-to-alert-levels-da63316c8836.html" title="Guide to Alert Levels" rel="noopener noreferrer">Alert Level</a>.
+</div><h2><span class="mw-headline" id="Console"><a href="https://wiki.aurorastation.org/index.php/File:Modular_Computer.gif" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/e/e4/Modular_Computer.gif"/></a> Console</span></h2><div data-guides-section="Console" data-section-label="Console">
+<p>The camera decryption tool will be available for download. You can use this program to look through security cameras without needing proper access, or the correct <a href="../pages/guide-to-alert-levels-da63316c8836.html" rel="noopener noreferrer" title="Guide to Alert Levels">Alert Level</a>.
 </p>
-<h2><span class="mw-headline" id="Tape_Recorder"><a href="https://wiki.aurorastation.org/index.php/File:Tape_Recorder.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/7/7f/Tape_Recorder.png"></a> Tape Recorder</span></h2>
+</div><h2><span class="mw-headline" id="Tape_Recorder"><a href="https://wiki.aurorastation.org/index.php/File:Tape_Recorder.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/7/7f/Tape_Recorder.png"/></a> Tape Recorder</span></h2><div data-guides-section="Tape_Recorder" data-section-label="Tape Recorder">
 <p>The tape recorder will screech upon interacting with it, and will self-destruct after attempting to use the playback feature.
 </p>
-<h2><span class="mw-headline" id="Orion_Trail_Arcade">Orion Trail Arcade</span></h2>
+</div><h2><span class="mw-headline" id="Orion_Trail_Arcade">Orion Trail Arcade</span></h2><div data-guides-section="Orion_Trail_Arcade" data-section-label="Orion Trail Arcade">
 <p>The game will switch to "Realism edition". The player will be added as a crew member upon starting new game, and in-game events will affect the player in the real world. Losing the game gibs the player. Winning the game awards a spaceship toy that explodes a few seconds after being activated.
 </p>
-<h2><span class="mw-headline" id="Fighting_Arcade">Fighting Arcade</span></h2>
+</div><h2><span class="mw-headline" id="Fighting_Arcade">Fighting Arcade</span></h2><div data-guides-section="Fighting_Arcade" data-section-label="Fighting Arcade">
 <p>The boss becomes Cuban Pete. He has unique attacks that are harder to fight against. Losing the game gibs the player. Winning awards a bomb and a Cuban Pete collectible hat.
 </p>
-<h2><span class="mw-headline" id="Cyborgs"><a href="https://wiki.aurorastation.org/index.php/File:Generic_borg.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/f/f1/Generic_borg.png" width="40"></a> Cyborgs</span></h2>
+</div><h2><span class="mw-headline" id="Cyborgs"><a href="https://wiki.aurorastation.org/index.php/File:Generic_borg.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/f/f1/Generic_borg.png" width="40"/></a> Cyborgs</span></h2><div data-guides-section="Cyborgs" data-section-label="Cyborgs">
 <p>In order to emag a cyborg, you must first use an emag or an ID to unlock its cover. Then open its maintenance panel with a crowbar and emag it again. The cyborg receives new set of laws when this happens that requires it to obey you and you alone. The Cyborg also receives additional modules to use.
 </p>
-<h2><span class="mw-headline" id="Biogenerator"><a href="https://wiki.aurorastation.org/index.php/File:Biogenerator.gif" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/b/bd/Biogenerator.gif"></a> Biogenerator</span></h2>
+</div><h2><span class="mw-headline" id="Biogenerator"><a href="https://wiki.aurorastation.org/index.php/File:Biogenerator.gif" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/b/bd/Biogenerator.gif"/></a> Biogenerator</span></h2><div data-guides-section="Biogenerator" data-section-label="Biogenerator">
 <p>New items become available for printing. These include: Advanced trauma kit, human hide, red soap, buckler, hostile tree.
 </p>
-<h2><span class="mw-headline" id="Jukebox">Jukebox</span></h2>
+</div><h2><span class="mw-headline" id="Jukebox">Jukebox</span></h2><div data-guides-section="Jukebox" data-section-label="Jukebox">
 <p>Instead of playing a selected song, the jukebox instead produces a loud horn that stuns everyone around it, then explodes.
 </p>
-<h2><span class="mw-headline" id="Robotic_Fabricator"><a href="https://wiki.aurorastation.org/index.php/File:Exofab.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/c/cd/Exofab.png"></a> Robotic Fabricator</span></h2>
+</div><h2><span class="mw-headline" id="Robotic_Fabricator"><a href="https://wiki.aurorastation.org/index.php/File:Exofab.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/c/cd/Exofab.png"/></a> Robotic Fabricator</span></h2><div data-guides-section="Robotic_Fabricator" data-section-label="Robotic Fabricator">
 <p>The fabricator breaks and becomes non-functionable. Fabricators are not repairable by Engineering.
 </p>
-<h2><span class="mw-headline" id="Turret"><a href="https://wiki.aurorastation.org/index.php/File:Turretcover.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/a/ad/Turretcover.png"></a> Turret</span></h2>
+</div><h2><span class="mw-headline" id="Turret"><a href="https://wiki.aurorastation.org/index.php/File:Turretcover.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/a/ad/Turretcover.png"/></a> Turret</span></h2><div data-guides-section="Turret" data-section-label="Turret">
 <p>After a grace period of 6 seconds, the turret will start attacking anyone who is within range at an increased rate of fire.
 </p>
-<h2><span class="mw-headline" id="Suit_Cycler"><a href="https://wiki.aurorastation.org/index.php/File:Suit_cycler.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/d/d5/Suit_cycler.png"></a> Suit Cycler</span></h2>
+</div><h2><span class="mw-headline" id="Suit_Cycler"><a href="https://wiki.aurorastation.org/index.php/File:Suit_cycler.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/d/d5/Suit_cycler.png"/></a> Suit Cycler</span></h2><div data-guides-section="Suit_Cycler" data-section-label="Suit Cycler">
 <p>An option bathe any suit inside the cycle becomes available.
 </p>
-<h2><span class="mw-headline" id="Vending_Machine">Vending Machine</span></h2>
+</div><h2><span class="mw-headline" id="Vending_Machine">Vending Machine</span></h2><div data-guides-section="Vending_Machine" data-section-label="Vending Machine">
 <p>The vending machine loses all access requirements.
 </p>
-<h2><span class="mw-headline" id="Robotics_Control_Console">Robotics Control Console</span></h2>
-<p>The automatic security lock activates which prevents anyone, including <a href="../pages/captain-2e786c488b83.html" title="Captain" rel="noopener noreferrer">Captains</a> and <a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer">Research Directors</a> from access the console.
+</div><h2><span class="mw-headline" id="Robotics_Control_Console">Robotics Control Console</span></h2><div data-guides-section="Robotics_Control_Console" data-section-label="Robotics Control Console">
+<p>The automatic security lock activates which prevents anyone, including <a href="../pages/captain-2e786c488b83.html" rel="noopener noreferrer" title="Captain">Captains</a> and <a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director">Research Directors</a> from access the console.
 </p>
-<h2><span class="mw-headline" id="Hardsuits"><a href="https://wiki.aurorastation.org/index.php/File:Evasuit.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/4/49/Evasuit.png"></a> Hardsuits</span></h2>
+</div><h2><span class="mw-headline" id="Hardsuits"><a href="https://wiki.aurorastation.org/index.php/File:Evasuit.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/4/49/Evasuit.png"/></a> Hardsuits</span></h2><div data-guides-section="Hardsuits" data-section-label="Hardsuits">
 <p>The suit loses all access restrictions.
 </p>
-<h2><span class="mw-headline" id="Defibrillator"><a href="https://wiki.aurorastation.org/index.php/File:Defibunit.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/7/72/Defibunit.png"></a> Defibrillator</span></h2>
+</div><h2><span class="mw-headline" id="Defibrillator"><a href="https://wiki.aurorastation.org/index.php/File:Defibunit.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/7/72/Defibunit.png"/></a> Defibrillator</span></h2><div data-guides-section="Defibrillator" data-section-label="Defibrillator">
 <p>The defibrillator loses its safety locks and can be used as a weapon.
 </p>
-<h2><span class="mw-headline" id="Nralakk_Federation_Loyalty_Ear-Tag">Nralakk Federation Loyalty Ear-Tag</span></h2>
+</div><h2><span class="mw-headline" id="Nralakk_Federation_Loyalty_Ear-Tag">Nralakk Federation Loyalty Ear-Tag</span></h2><div data-guides-section="Nralakk_Federation_Loyalty_Ear-Tag" data-section-label="Nralakk Federation Loyalty Ear-Tag">
 <p>The ear-tag becomes removable.
 </p>
-<h2><span class="mw-headline" id="Light_Replacer">Light Replacer</span></h2>
+</div><h2><span class="mw-headline" id="Light_Replacer">Light Replacer</span></h2><div data-guides-section="Light_Replacer" data-section-label="Light Replacer">
 <p>The light replacer becomes overcharged causing any light replaced by it to explode when turned on. However, it is highly noticeable, and the resulting explosion is not strong enough to kill anyone.
 </p>
-<h2><span id="Megaphone.2FHailer"></span><span class="mw-headline" id="Megaphone/Hailer">Megaphone/Hailer</span></h2>
+</div><h2><span id="Megaphone.2FHailer"></span><span class="mw-headline" id="Megaphone/Hailer">Megaphone/Hailer</span></h2><div data-guides-section="Megaphone.2FHailer" data-section-label="Megaphone/Hailer">
 <p>The megaphone or hailer replaces announces insults at high-volumes.
-</p></div></article></div></main>
+</p></div></div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Cryptographic_Sequencer">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>
     <div class="credits"><p>Article by <a href="https://wiki.aurorastation.org/index.php?title=Cryptographic_Sequencer&amp;action=history">Aurora wiki contributors</a>. <a href="https://wiki.aurorastation.org/index.php?title=Cryptographic_Sequencer&amp;oldid=34071">Source revision 34071</a> · <a href="https://wiki.aurorastation.org/index.php/Cryptographic_Sequencer">Current article</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a> where indicated.</p><p>Formatting, navigation and presentation adapted for this mirror. Images load from their original sources. Individual media may carry separate terms.</p><p>Archived by <a href="https://archive.org/details/wiki-wiki.aurorastation.org-20250921">WikiTeam export</a> on 2025-09-21.</p></div></div>

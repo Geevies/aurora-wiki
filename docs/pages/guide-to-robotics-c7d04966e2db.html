@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Robotics · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,23 +30,59 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Guide to Robotics</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Robotics">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2026-04-22">2026-04-22</time>.</p></div>
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Guide to Robotics</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Robotics">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2026-04-22">2026-04-22</time>.</p></div>
+    <section class="guides-editor" data-guides-page="guide-to-robotics-c7d04966e2db" data-guides-state="edits/guide-to-robotics-c7d04966e2db.json" data-guides-revision="300ffd88b4246dcfe8bc58a5bfba95837346e2ee70cc6ceed20dad53c7b2fad0" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
     <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Machines">Machines</a></li><li><a href="#Exosuit_Fabricator">Exosuit Fabricator</a></li><li><a href="#Making_a_Cyborg">Making a Cyborg</a></li><li><a href="#Extract_a_brain_for_the_Cyborg">Extract a brain for the Cyborg</a></li><li><a href="#Cyborg_Maintenance">Cyborg Maintenance</a></li><li><a href="#Repair">Repair</a></li><li><a href="#Cyborg_Component_Repair">Cyborg Component Repair</a></li><li><a href="#Human_Prosthetic_Repair">Human Prosthetic Repair</a></li><li><a href="#Upgrading_the_Power_Cell">Upgrading the Power Cell</a></li><li><a href="#Modules">Modules</a></li><li><a href="#Modifications">Modifications</a></li><li><a href="#Creating_a_Spiderbot">Creating a Spiderbot</a></li><li><a href="#Opening_and_Closing_Surgical_Sites">Opening and Closing Surgical Sites</a></li><li><a href="#General_repair">General repair</a></li><li><a href="#Advanced_interior_repair">Advanced interior repair</a></li><li><a href="#Medibot">Medibot</a></li><li><a href="#Cleanbot">Cleanbot</a></li><li><a href="#Farmbot">Farmbot</a></li><li><a href="#Exosuit_Construction">Exosuit Construction</a></li><li><a href="#The_Frame">The Frame</a></li><li><a href="#The_Parts">The Parts</a></li><li><a href="#The_Details">The Details</a></li><li><a href="#The_Equipment">The Equipment</a></li><li><a href="#Mech_Piloting">Mech Piloting</a></li><li><a href="#Remote_Piloting">Remote Piloting</a></li><li><a href="#Voice_Commands">Voice Commands</a></li><li><a href="#Civilian_Hardsuits">Civilian Hardsuits</a></li><li><a href="#Combat_Hardsuits">Combat Hardsuits</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div>
-<p><b>This section or article is a Work in Progress.</b><br>
-<b>Assigned to:</b> <a class="new" href="https://wiki.aurorastation.org/index.php?title=User:Farofafeijao&amp;action=edit&amp;redlink=1" title="User:Farofafeijao (page does not exist)" rel="noopener noreferrer">Farofafeijao‎</a></p>
+<p><b>This section or article is a Work in Progress.</b><br/>
+<b>Assigned to:</b> <a class="new" href="https://wiki.aurorastation.org/index.php?title=User:Farofafeijao&amp;action=edit&amp;redlink=1" rel="noopener noreferrer" title="User:Farofafeijao (page does not exist)">Farofafeijao‎</a></p>
 <p>Please discuss changes with assigned users. If no one is assigned, or if the user is inactive, feel free to complain on the <a class="external text" href="https://forums.aurorastation.org" rel="noopener noreferrer">forums</a> or try summoning another staff member.</p>
 </div>
 <div>
-</div>
-<p>For the aspiring <a href="../pages/machinist-57c1cdb9d5e8.html" title="Machinist" rel="noopener noreferrer">Machinist</a>, this guide will explain the creation and maintenance of <a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">Cyborg</a>, <a href="#Bots" rel="noopener noreferrer">Bots</a>, and <a href="#Exosuits" rel="noopener noreferrer">Exosuits</a>, as well as the repair of <a href="#IPCs" rel="noopener noreferrer">IPCs</a>.
-</p><p>If you need to carry out surgery on a living person, and not a machine,  <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">check out this guide to Surgery instead</a>.
+</div><div data-guides-section="intro" data-section-label="Introduction">
+<p>For the aspiring <a href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Machinist">Machinist</a>, this guide will explain the creation and maintenance of <a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">Cyborg</a>, <a href="#Bots" rel="noopener noreferrer">Bots</a>, and <a href="#Exosuits" rel="noopener noreferrer">Exosuits</a>, as well as the repair of <a href="#IPCs" rel="noopener noreferrer">IPCs</a>.
+</p><p>If you need to carry out surgery on a living person, and not a machine,  <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">check out this guide to Surgery instead</a>.
 </p>
-<div class="mw-heading mw-heading1"><h1 id="Robotics_Equipment">Robotics Equipment</h1></div>
+</div><div class="mw-heading mw-heading1"><h1 id="Robotics_Equipment">Robotics Equipment</h1></div>
 <div class="mw-heading mw-heading2"><h2 id="Machines">Machines</h2></div>
 <div class="mw-heading mw-heading3"><h3 id="Exosuit_Fabricator">Exosuit Fabricator</h3></div>
-<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Exofab.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="100" loading="lazy" src="https://wiki.aurorastation.org/images/c/cd/Exofab.png" width="100"></a><figcaption></figcaption></figure>
+<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Exofab.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="100" loading="lazy" src="https://wiki.aurorastation.org/images/c/cd/Exofab.png" width="100"/></a><figcaption></figcaption></figure><div data-guides-section="Exosuit_Fabricator" data-section-label="Exosuit Fabricator">
 <p>The Exosuit Fabricator is your main construction machine, you feed materials into it, and it builds all the things you could possibly need. It can make prosthetic limbs, cyborg parts and internal components, exosuit parts, exosuit equipment modules, and a variety of useful miscellaneous items like power cells. It has a vast variety of blueprints available to start, but certain advanced things must be unlocked by raising your research levels. These will be explained later.
-</p><p><br>
+</p><p><br/>
 In addition, the machine itself will also be upgraded by simply researching two specific techs. These benefits have no cap, and will continue to have a benefit at any increased research level (The levels themselves are capped by the availability of high tech items to research)
 </p>
 <ul><li>Materials research will increase material efficiency, reducing the quantity of materials you require to build things.</li>
@@ -54,88 +92,88 @@ In addition, the machine itself will also be upgraded by simply researching two 
 <ul><li>Upgrading the Laser will increase material efficiency, reducing the quantity of materials you require to build things.</li>
 <li>Upgrading the Manipulators will increase speed efficiency, reducing the time required to build various parts</li>
 <li>Upgrading the Matter Bins will allow it to store more materials</li></ul>
-<div class="mw-heading mw-heading1"><h1 id="Cyborgs">Cyborgs</h1></div>
-<p><b>See also <a href="https://wiki.aurorastation.org/index.php/Guide_to_Paperwork#Robotics:_Cyborgification" title="Guide to Paperwork" rel="noopener noreferrer">Cyborgification Contracts</a>.</b>
+</div><div class="mw-heading mw-heading1"><h1 id="Cyborgs">Cyborgs</h1></div><div data-guides-section="Exosuit_Fabricator--2" data-section-label="Exosuit Fabricator (2)">
+<p><b>See also <a href="https://wiki.aurorastation.org/index.php/Guide_to_Paperwork#Robotics:_Cyborgification" rel="noopener noreferrer" title="Guide to Paperwork">Cyborgification Contracts</a>.</b>
 These contracts are important - without a signed, stamped contract, making a man into a machine is technically murder - no matter how much he wants it!
-</p><p>The <a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">Cyborg</a> is the Machinist's primary creation and upkeep. They are tasked with helping the station's inhabitants in their daily life and trying to kill everyone when the <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> is insane. Each cyborg is required to follow the AI's laws, and may choose one of the AIs in the event that more than one exists.
+</p><p>The <a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">Cyborg</a> is the Machinist's primary creation and upkeep. They are tasked with helping the station's inhabitants in their daily life and trying to kill everyone when the <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> is insane. Each cyborg is required to follow the AI's laws, and may choose one of the AIs in the event that more than one exists.
 </p>
-<div class="toccolours mw-collapsible mw-collapsed">
+</div><div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading3"><h3 id="Making_a_Cyborg">Making a Cyborg</h3></div>
 <div class="mw-collapsible-content">
-<ol><li>Fill the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Exofab.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/cd/Exofab.png" width="32"></a></span> Exosuit Fabricator with as much <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Metal.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/e/e1/Metal.png" width="32"></a></span> metal as it will hold.</li>
+<ol><li>Fill the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Exofab.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/cd/Exofab.png" width="32"/></a></span> Exosuit Fabricator with as much <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Metal.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/e/e1/Metal.png" width="32"/></a></span> metal as it will hold.</li>
 <li>Click on the Exosuit Fabricator to open its menu. Select <b>Add To Queue</b> for Robot Endoskeleton, Left Arm, Right Arm, Left Leg, Right Leg, Torso, and Head then click on <b>Process Queue</b> in the right side.</li>
 <li>Wait for a few minutes for the pieces to be built. You will likely need to add additional metal to the Fabricator in order for it to finish.</li>
-<li>When putting the parts together, use the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Robot_endoskeleton.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/3/30/Robot_endoskeleton.png" width="32"></a></span> Robot Endoskeleton as a base. Attach components by picking them up and then clicking on the endoskeleton.
-<ul><li>Add 2x <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sflash.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/ce/Sflash.png" width="32"></a></span> Synthetic Flash to the Head before attaching it. You do this by picking up the flashes and then clicking on the head. .</li>
-<li>The Cyborg Torso will need 1x <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:CableCoils.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c6/CableCoils.png" width="32"></a></span> wires and 1x <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Powercell.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/73/Powercell.png" width="32"></a></span> power cell.</li>
+<li>When putting the parts together, use the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Robot_endoskeleton.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/3/30/Robot_endoskeleton.png" width="32"/></a></span> Robot Endoskeleton as a base. Attach components by picking them up and then clicking on the endoskeleton.
+<ul><li>Add 2x <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sflash.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/ce/Sflash.png" width="32"/></a></span> Synthetic Flash to the Head before attaching it. You do this by picking up the flashes and then clicking on the head. .</li>
+<li>The Cyborg Torso will need 1x <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:CableCoils.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c6/CableCoils.png" width="32"/></a></span> wires and 1x <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Powercell.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/73/Powercell.png" width="32"/></a></span> power cell.</li>
 <li>The arms and legs can be done easily by simply picking them up and placing them on the Cyborg Endoskeleton.</li></ul></li>
-<li>The last step is installing either an <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:MMI.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c3/MMI.png" width="32"></a></span>MMI or a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Posibrain.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d5/Posibrain.png" width="32"></a></span>posibrain.</li></ol>
+<li>The last step is installing either an <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:MMI.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c3/MMI.png" width="32"/></a></span>MMI or a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Posibrain.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d5/Posibrain.png" width="32"/></a></span>posibrain.</li></ol>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading3"><h3 id="Extract_a_brain_for_the_Cyborg">Extract a brain for the Cyborg</h3></div>
 <p><b>Note:</b> Check with the Chief Medical Officer before agreeing to perform a brain extraction on a living human. Medbay has anesthetics, which are optimal when someone is cutting into your skull with a circular saw.  Additionally, it will clear up bookkeeping problems regarding the addition of a new cadaver in the morgue.
 </p>
 <div class="mw-collapsible-content">
-<ol><li>(Optional) Complete <a href="../pages/surgery-022eaabcc673.html#Prepping_for_Surgery" title="Surgery" rel="noopener noreferrer">Prepping for Surgery</a>.</li>
-<li>Aim for the organ's location in the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Damage_zone.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/b/b5/Damage_zone.png" width="32"></a></span> Damage Zone. (Head for brain/eyes, chest for heart/liver/lungs, groin for appendix/kidney)</li>
-<li>Use a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Scalpel.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/2c/Scalpel.png" width="32"></a></span> <b>scalpel</b> to cut back the flesh.</li>
-<li>Use the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Hemostat.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/48/Hemostat.png" width="32"></a></span> <b>hemostat</b> to stop any potential bleeding.</li>
-<li>Use your <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Retractor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c8/Retractor.png" width="32"></a></span> <b>retractors</b> to lift up the skin.</li>
-<li>Use the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Saw.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/0/0a/Saw.png" width="32"></a></span> <b>saw</b> to cut through the bones.</li>
-<li>Use the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Retractor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c8/Retractor.png" width="32"></a></span> <b>retractor</b> to separate the bones.</li>
-<li>Use the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Scalpel.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/2c/Scalpel.png" width="32"></a></span> <b>scalpel</b>. This will open up a window asking you which organ you'd like to cut loose. Select the Brain.</li>
-<li>Use the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Hemostat.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/48/Hemostat.png" width="32"></a></span> <b>hemostat</b>. This will open up a window asking you which loose organ you'd like to remove. Select the Brain again.</li>
-<li>Place the brain in an <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:MMI_empty.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d5/MMI_empty.png" width="32"></a></span> MMI.</li>
-<li>(Optional) Before you give the Cyborg a new brain, you can name it anything you or your client wants. Grab a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pen.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/4f/Pen.png" width="32"></a></span> pen and use the pen on the Cyborg to rename it. Once you place the brain in the Cyborg, this step will not be completable.</li>
-<li>Carry the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:MMI.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c3/MMI.png" width="32"></a></span> MMI over to your finished Cyborg construct that you made before, and click on it to add the brain into the Cyborg.</li></ol>
+<ol><li>(Optional) Complete <a href="../pages/surgery-022eaabcc673.html#Prepping_for_Surgery" rel="noopener noreferrer" title="Surgery">Prepping for Surgery</a>.</li>
+<li>Aim for the organ's location in the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Damage_zone.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/b/b5/Damage_zone.png" width="32"/></a></span> Damage Zone. (Head for brain/eyes, chest for heart/liver/lungs, groin for appendix/kidney)</li>
+<li>Use a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Scalpel.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/2c/Scalpel.png" width="32"/></a></span> <b>scalpel</b> to cut back the flesh.</li>
+<li>Use the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Hemostat.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/48/Hemostat.png" width="32"/></a></span> <b>hemostat</b> to stop any potential bleeding.</li>
+<li>Use your <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Retractor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c8/Retractor.png" width="32"/></a></span> <b>retractors</b> to lift up the skin.</li>
+<li>Use the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Saw.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/0/0a/Saw.png" width="32"/></a></span> <b>saw</b> to cut through the bones.</li>
+<li>Use the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Retractor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c8/Retractor.png" width="32"/></a></span> <b>retractor</b> to separate the bones.</li>
+<li>Use the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Scalpel.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/2c/Scalpel.png" width="32"/></a></span> <b>scalpel</b>. This will open up a window asking you which organ you'd like to cut loose. Select the Brain.</li>
+<li>Use the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Hemostat.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/48/Hemostat.png" width="32"/></a></span> <b>hemostat</b>. This will open up a window asking you which loose organ you'd like to remove. Select the Brain again.</li>
+<li>Place the brain in an <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:MMI_empty.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d5/MMI_empty.png" width="32"/></a></span> MMI.</li>
+<li>(Optional) Before you give the Cyborg a new brain, you can name it anything you or your client wants. Grab a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pen.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/4f/Pen.png" width="32"/></a></span> pen and use the pen on the Cyborg to rename it. Once you place the brain in the Cyborg, this step will not be completable.</li>
+<li>Carry the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:MMI.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c3/MMI.png" width="32"/></a></span> MMI over to your finished Cyborg construct that you made before, and click on it to add the brain into the Cyborg.</li></ol>
 <p>You can also use a normal table instead of an operating table, but this has a chance of missing one third of the time.
 </p>
 </div></div>
-<div class="mw-heading mw-heading4"><h4 id="So_You_Decapitated_Your_Patient">So You Decapitated Your Patient</h4></div>
-<p>Don't panic just yet!  You can still complete the brain extraction. It's actually easier then extracting the brain from an attached head. Use a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Scalpel.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/2c/Scalpel.png" width="32"></a></span> <b>scalpel</b>, then a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Retractor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c8/Retractor.png" width="32"></a></span> <b>retractor</b>, then a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Hemostat.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/48/Hemostat.png" width="32"></a></span> <b>hemostat</b>.
+<div class="mw-heading mw-heading4"><h4 id="So_You_Decapitated_Your_Patient">So You Decapitated Your Patient</h4></div><div data-guides-section="So_You_Decapitated_Your_Patient" data-section-label="So You Decapitated Your Patient">
+<p>Don't panic just yet!  You can still complete the brain extraction. It's actually easier then extracting the brain from an attached head. Use a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Scalpel.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/2c/Scalpel.png" width="32"/></a></span> <b>scalpel</b>, then a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Retractor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c8/Retractor.png" width="32"/></a></span> <b>retractor</b>, then a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Hemostat.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/48/Hemostat.png" width="32"/></a></span> <b>hemostat</b>.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Cyborg_Maintenance">Cyborg Maintenance</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Cyborg_Maintenance">Cyborg Maintenance</h2></div><div data-guides-section="Cyborg_Maintenance" data-section-label="Cyborg Maintenance">
 <p>You'll often have Cyborgs run up to you with any number of problems. Here's how to deal with them most of the time.
-</p><p><br>
+</p><p><br/>
 </p>
-<div class="toccolours mw-collapsible mw-collapsed">
+</div><div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading3"><h3 id="Repair">Repair</h3></div>
 <p>When Cyborgs get dented, they'll come to you for repairs. Luckily, most repairs are simple
 </p>
 <div class="mw-collapsible-content">
-<ol><li>Equip a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:WeldingHelmet.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/7b/WeldingHelmet.png" width="32"></a></span> welding helmet on your head.
+<ol><li>Equip a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:WeldingHelmet.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/7b/WeldingHelmet.png" width="32"/></a></span> welding helmet on your head.
 <ul><li><i>Note: Be sure to remember this step or you could go blind!</i></li></ul></li>
-<li>Place a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Welderon.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/0/01/Welderon.gif" width="32"></a></span> welder in your hand, click on it while it's in your hand to light it, then click on the Cyborg repeatedly to repair it. Engineer cyborgs can also repair themselves and other cyborgs like this.</li></ol>
+<li>Place a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Welderon.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/0/01/Welderon.gif" width="32"/></a></span> welder in your hand, click on it while it's in your hand to light it, then click on the Cyborg repeatedly to repair it. Engineer cyborgs can also repair themselves and other cyborgs like this.</li></ol>
 <p>Occasionally Cyborgs are inflicted by more advanced damage that hurts their internal wiring. If this is the case:
 </p>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"></a></span> Swipe an ID with Robotics access to unlock the panel.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Crowbar open the panel.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Powercell.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/73/Powercell.png" width="32"></a></span> Remove the cyborg's power cell by clicking on it with an empty hand.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"></a></span> Use a screwdriver to expose the wires.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:CableCoils.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c6/CableCoils.png" width="32"></a></span> Use a cable coil to replace damaged wires.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"></a></span> Screwdriver the cyborg to unexpose the wires.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Powercell.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/73/Powercell.png" width="32"></a></span> Replace the cyborg's power cell by inserting a new one.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Crowbar the panel shut.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"></a></span> Swipe an ID with Robotics access to relock the cover.</li></ol>
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"/></a></span> Swipe an ID with Robotics access to unlock the panel.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Crowbar open the panel.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Powercell.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/73/Powercell.png" width="32"/></a></span> Remove the cyborg's power cell by clicking on it with an empty hand.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"/></a></span> Use a screwdriver to expose the wires.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:CableCoils.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c6/CableCoils.png" width="32"/></a></span> Use a cable coil to replace damaged wires.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"/></a></span> Screwdriver the cyborg to unexpose the wires.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Powercell.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/73/Powercell.png" width="32"/></a></span> Replace the cyborg's power cell by inserting a new one.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Crowbar the panel shut.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"/></a></span> Swipe an ID with Robotics access to relock the cover.</li></ol>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading3"><h3 id="Cyborg_Component_Repair">Cyborg Component Repair</h3></div>
 <p>Sometimes robots will have damaged components that need to be removed and replaced. Removing them is pretty straightforward.
 </p>
 <div class="mw-collapsible-content">
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"></a></span> Swipe an ID with Robotics access to unlock the panel.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Crowbar open the panel.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Powercell.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/73/Powercell.png" width="32"></a></span> Remove the cyborg's power cell by clicking on it with an empty hand.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"></a></span> Use a screwdriver to expose the wires.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Crowbar out the desired component.</li></ol>
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"/></a></span> Swipe an ID with Robotics access to unlock the panel.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Crowbar open the panel.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Powercell.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/73/Powercell.png" width="32"/></a></span> Remove the cyborg's power cell by clicking on it with an empty hand.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"/></a></span> Use a screwdriver to expose the wires.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Crowbar out the desired component.</li></ol>
 <p>Occasionally a robot will be so damaged that only the brain is salvageable, or perhaps it's volunteering for an AI core. You can remove the brain by following these steps.
 </p>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"></a></span> Swipe an ID with Robotics access to unlock the panel.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Crowbar open the panel.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Powercell.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/73/Powercell.png" width="32"></a></span> Remove the cyborg's power cell by clicking on it with an empty hand.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"></a></span> Use a screwdriver to expose the wires.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Wirecutters.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/8/8c/Wirecutters.png" width="32"></a></span> Cut all five wires with wirecutters.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Use a crowbar to remove the MMI.</li></ol>
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"/></a></span> Swipe an ID with Robotics access to unlock the panel.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Crowbar open the panel.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Powercell.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/73/Powercell.png" width="32"/></a></span> Remove the cyborg's power cell by clicking on it with an empty hand.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"/></a></span> Use a screwdriver to expose the wires.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Wirecutters.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/8/8c/Wirecutters.png" width="32"/></a></span> Cut all five wires with wirecutters.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Use a crowbar to remove the MMI.</li></ol>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading3"><h3 id="Human_Prosthetic_Repair">Human Prosthetic Repair</h3></div>
@@ -147,7 +185,7 @@ These contracts are important - without a signed, stamped contract, making a man
 <ol><li>Follow the same procedure as outlined above for fixing dents in cyborgs, making sure to target the specific area that requires fixing.</li></ol>
 <p>To fix burn damage:
 </p>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:CableCoils.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c6/CableCoils.png" width="32"></a></span> Use a cable coil on the damaged area.</li></ol>
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:CableCoils.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c6/CableCoils.png" width="32"/></a></span> Use a cable coil on the damaged area.</li></ol>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading3"><h3 id="Upgrading_the_Power_Cell">Upgrading the Power Cell</h3></div>
@@ -156,12 +194,12 @@ These contracts are important - without a signed, stamped contract, making a man
 <div class="mw-collapsible-content">
 <p>Help them out by upgrading their power cell, which will lessen the amount of time they need to visit the recharging station. Click on the Cyborg with the following items (in order):
 </p>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"></a></span> Swipe an ID with Robotics access to unlock the panel.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Crowbar open the panel.</li>
-<li>Click on the Cyborg with an <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Empty_hand.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/40/Empty_hand.png" width="32"></a></span> empty hand to take out the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Powercell.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/73/Powercell.png" width="32"></a></span> power cell and replace it with the higher-capacity power cell.
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"/></a></span> Swipe an ID with Robotics access to unlock the panel.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Crowbar open the panel.</li>
+<li>Click on the Cyborg with an <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Empty_hand.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/40/Empty_hand.png" width="32"/></a></span> empty hand to take out the <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Powercell.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/73/Powercell.png" width="32"/></a></span> power cell and replace it with the higher-capacity power cell.
 <ul><li><i>Note: The default power cell capacity in Cyborgs is 7,500. All of the power cells you find in your office should be at least 15,000, and the Science Department can research power cells that exceed 30,000.</i></li></ul></li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Crowbar the panel shut.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"></a></span> Swipe an ID with Robotics access to relock the cover.</li></ol>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Crowbar the panel shut.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"/></a></span> Swipe an ID with Robotics access to relock the cover.</li></ol>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading3"><h3 id="Modules">Modules</h3></div>
@@ -170,11 +208,11 @@ These contracts are important - without a signed, stamped contract, making a man
 <div class="mw-collapsible-content">
 <p>You can manually reset its module to allow it the option of choosing a new one by following this order:
 </p>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"></a></span> Swipe an ID with Robotics access to unlock the panel.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Crowbar open the panel.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Robotics_reset_module_circuit.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="19" loading="lazy" src="https://wiki.aurorastation.org/images/6/6a/Robotics_reset_module_circuit.png" width="23"></a></span> Print out a reset upgrade in the fabricator, and insert it into the cyborg.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Crowbar the panel shut.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"></a></span> Swipe an ID with Robotics access to relock the cover.</li></ol>
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"/></a></span> Swipe an ID with Robotics access to unlock the panel.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Crowbar open the panel.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Robotics_reset_module_circuit.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="19" loading="lazy" src="https://wiki.aurorastation.org/images/6/6a/Robotics_reset_module_circuit.png" width="23"/></a></span> Print out a reset upgrade in the fabricator, and insert it into the cyborg.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Crowbar the panel shut.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Id_regular.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Id_regular.png" width="32"/></a></span> Swipe an ID with Robotics access to relock the cover.</li></ol>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <p>This also works with any other module - just replace the "reset module" with the module of your choosing.
@@ -183,7 +221,7 @@ These contracts are important - without a signed, stamped contract, making a man
 <p>Cyborgs that have had their programming tampered with can be repaired by resetting their AI connection and LawSync status, by manually pulsing the wiring.
 </p>
 <div class="mw-collapsible-content">
-<p>In the unlikely event that an AI goes crazy, a trained <a href="../pages/machinist-57c1cdb9d5e8.html" title="Machinist" rel="noopener noreferrer">Machinist</a> or other technician should be able to sever the connection to the AI entirely by cutting the correct wire.
+<p>In the unlikely event that an AI goes crazy, a trained <a href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Machinist">Machinist</a> or other technician should be able to sever the connection to the AI entirely by cutting the correct wire.
 </p><p>There are three lights in the cyborg with three corresponding wires:
 </p>
 <ul><li><b>LawSync</b>: If this light is on, it means that any laws uploaded to the AI are also uploaded to the cyborg. The cyborg cannot be given different laws to the AI as long as this is on. This light will turn off if the AI Link light is off, regardless of wire status.
@@ -214,20 +252,20 @@ These contracts are important - without a signed, stamped contract, making a man
 <li>Manipulator.</li>
 <li>Occupied MMI or positronic brain.</li></ul>
 </div></div>
-<div class="mw-heading mw-heading1"><h1 id="IPCs">IPCs</h1></div>
+<div class="mw-heading mw-heading1"><h1 id="IPCs">IPCs</h1></div><div data-guides-section="Cyborg_Maintenance--2" data-section-label="Cyborg Maintenance (2)">
 <p>Sometimes, you will need to repair synthetics other than Cyborgs, such as IPCs. The procedures for repairing an IPC are quite different from that of cyborgs, and are as follows:
 </p>
-<div class="toccolours mw-collapsible mw-collapsed">
+</div><div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading2"><h2 id="Opening_and_Closing_Surgical_Sites">Opening and Closing Surgical Sites</h2></div>
 <p><small><i>The first and last steps of most repairs.</i></small>
 </p>
 <div class="mw-collapsible-content">
 <ul><li>To open a surgical site;</li></ul>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"></a></span> Open the limb's hatch using a screwdriver.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Pry open the hatch using a crowbar.</li></ol>
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"/></a></span> Open the limb's hatch using a screwdriver.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Pry open the hatch using a crowbar.</li></ol>
 <ul><li>To close a surgical site;</li></ul>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Close the hatch using a crowbar.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"></a></span> Close the limb's hatch using a screwdriver.</li></ol>
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Close the hatch using a crowbar.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"/></a></span> Close the limb's hatch using a screwdriver.</li></ol>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading2"><h2 id="General_repair">General repair</h2></div>
@@ -236,62 +274,62 @@ These contracts are important - without a signed, stamped contract, making a man
 <div class="mw-collapsible-content">
 <p>For dents:
 </p>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:WeldingHelmet.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/7b/WeldingHelmet.png" width="32"></a></span> Equip a welding helmet on your head.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Welderon.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/0/01/Welderon.gif" width="32"></a></span> Place a  welder in your hand, click on it while it's in your hand to light it, target the affected organ and then click on the IPC.</li></ol>
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:WeldingHelmet.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/7b/WeldingHelmet.png" width="32"/></a></span> Equip a welding helmet on your head.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Welderon.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/0/01/Welderon.gif" width="32"/></a></span> Place a  welder in your hand, click on it while it's in your hand to light it, target the affected organ and then click on the IPC.</li></ol>
 <p>For burns:
 </p>
 <ul><li>Burns, no matter how high or low the damage is, will require that you open the robotic part up. Read <a href="#Opening_and_Closing_Surgical_Sites" rel="noopener noreferrer">up here</a> to find out how to do that.</li></ul>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:CableCoils.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c6/CableCoils.png" width="32"></a></span> Once the part is open, click on the IPC with a cable coil.</li></ol>
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:CableCoils.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c6/CableCoils.png" width="32"/></a></span> Once the part is open, click on the IPC with a cable coil.</li></ol>
 </div></div>
-<div class="mw-heading mw-heading3"><h3 id="Advanced_interior_repair">Advanced interior repair</h3></div>
+<div class="mw-heading mw-heading3"><h3 id="Advanced_interior_repair">Advanced interior repair</h3></div><div data-guides-section="Advanced_interior_repair" data-section-label="Advanced interior repair">
 <p>IPCs possess their own set of internal organs, the locations and identities of which are as follows (Organs with their name in bold are vital - removing it will kill the IPC!):
 </p>
 <ol><li><b>Microbattery</b> - chest</li>
 <li><b>Optical sensor</b> - head</li>
 <li><b>IPC identification tag</b> - head</li>
 <li><b>Positronic brain</b> - head (NOTE: Removing this will only kill the IPC chassis, not the posibrain itself. The brain will function like a normal posibrain however <b>you will be unable to re-activate the frame which the positronic was removed from!</b>.)</li></ol>
-<div class="mw-collapsible-content">
+</div><div class="mw-collapsible-content">
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading4"><h4 id="Organ_repair">Organ repair</h4></div>
 <div class="mw-collapsible-content">
 <p>While targeting the organ's parent limb:
 </p>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"></a></span> Open the limb's hatch using a screwdriver.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Pry open the hatch using a crowbar.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Nanopaste.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d6/Nanopaste.png" width="32"></a></span> <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"></a></span> Mend the damage to the organ using nanopaste or a screwdriver.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Close and secure the hatch using a crowbar.</li></ol>
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"/></a></span> Open the limb's hatch using a screwdriver.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Pry open the hatch using a crowbar.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Nanopaste.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d6/Nanopaste.png" width="32"/></a></span> <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"/></a></span> Mend the damage to the organ using nanopaste or a screwdriver.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Close and secure the hatch using a crowbar.</li></ol>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading4"><h4 id="Organ_removal">Organ removal</h4></div>
 <div class="mw-collapsible-content">
 <p>While targeting the organ's parent limb:
 </p>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"></a></span> Open the limb's hatch using a screwdriver.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Pry open the hatch using a crowbar.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Multitool.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/a/a8/Multitool.gif" width="32"></a></span> Decouple the target organ (you can choose if there are multiple) using a multitool. <i>NOTE: It may take multiple clicks before it works.</i></li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Hemostat.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/48/Hemostat.png" width="32"></a></span> Remove the target organ with the hemostat</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Close and secure the hatch using a crowbar.</li></ol>
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"/></a></span> Open the limb's hatch using a screwdriver.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Pry open the hatch using a crowbar.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Multitool.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/a/a8/Multitool.gif" width="32"/></a></span> Decouple the target organ (you can choose if there are multiple) using a multitool. <i>NOTE: It may take multiple clicks before it works.</i></li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Hemostat.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/48/Hemostat.png" width="32"/></a></span> Remove the target organ with the hemostat</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Close and secure the hatch using a crowbar.</li></ol>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading4"><h4 id="Organ_attachment">Organ attachment</h4></div>
 <div class="mw-collapsible-content">
 <p>While targeting the organ's parent limb:
 </p>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"></a></span> Open the limb's hatch using a screwdriver.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Pry open the hatch using a crowbar.</li>
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"/></a></span> Open the limb's hatch using a screwdriver.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Pry open the hatch using a crowbar.</li>
 <li>Insert the organ by clicking on the IPC with it in your hand.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"></a></span> Reattach the target organ using a screwdriver.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Close and secure the hatch using a crowbar.</li></ol>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"/></a></span> Reattach the target organ using a screwdriver.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Close and secure the hatch using a crowbar.</li></ol>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading4"><h4 id="Positronic_brain_installation">Positronic brain installation</h4></div>
 <div class="mw-collapsible-content">
 <p>While targeting the head:
 </p>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"></a></span> Open the head's hatch using a screwdriver.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Pry open the hatch using a crowbar.</li>
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"/></a></span> Open the head's hatch using a screwdriver.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Pry open the hatch using a crowbar.</li>
 <li>Install the Positronic Brain by clicking on the IPC with it in your hand.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Close and secure the hatch using a crowbar.</li></ol>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Close and secure the hatch using a crowbar.</li></ol>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading4"><h4 id="Voice_mending_surgery">Voice mending surgery</h4></div>
@@ -299,9 +337,9 @@ These contracts are important - without a signed, stamped contract, making a man
 <p>Helping a poor Shell sing again!
 While targeting the Shells' mouth.
 </p>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Scalpel.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/2c/Scalpel.png" width="32"></a></span> To open the Shells' Synthskin face and reveal the neck.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Multitool.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/a/a8/Multitool.gif" width="32"></a></span> or <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:CableCoils.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c6/CableCoils.png" width="32"></a></span> To mend the voice modulator.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Retractor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c8/Retractor.png" width="32"></a></span> To bend the Shells' Synthskin face and neck back into place.</li></ol>
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Scalpel.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/2c/Scalpel.png" width="32"/></a></span> To open the Shells' Synthskin face and reveal the neck.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Multitool.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/a/a8/Multitool.gif" width="32"/></a></span> or <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:CableCoils.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c6/CableCoils.png" width="32"/></a></span> To mend the voice modulator.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Retractor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c8/Retractor.png" width="32"/></a></span> To bend the Shells' Synthskin face and neck back into place.</li></ol>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading4"><h4 id="IPC_revival">IPC revival</h4></div>
@@ -309,23 +347,23 @@ While targeting the Shells' mouth.
 <p>Time to bring a dead robot back to life:
 While targeting the head:
 </p>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"></a></span> Open the head's hatch using a screwdriver.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"></a></span> Pry open the hatch using a crowbar.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Multitool.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/a/a8/Multitool.gif" width="32"></a></span> Decouple the Positronic brain.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Hemostat.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/48/Hemostat.png" width="32"></a></span> Remove the brain with the hemostat.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Exofab.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/cd/Exofab.png" width="32"></a></span> Create a full cyborg chassis.
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Screwdriver_tool.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Screwdriver_tool.png" width="32"/></a></span> Open the head's hatch using a screwdriver.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Crowbar.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Crowbar.png" width="32"/></a></span> Pry open the hatch using a crowbar.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Multitool.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/a/a8/Multitool.gif" width="32"/></a></span> Decouple the Positronic brain.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Hemostat.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/48/Hemostat.png" width="32"/></a></span> Remove the brain with the hemostat.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Exofab.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/cd/Exofab.png" width="32"/></a></span> Create a full cyborg chassis.
 <ul><li>The IPC's species depends on the brand of the torso. Different brands can be ordered through cargo.</li></ul></li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Multitool.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/a/a8/Multitool.gif" width="32"></a></span> Use the multitool on the head to disable the law manager.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Multitool.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/a/a8/Multitool.gif" width="32"/></a></span> Use the multitool on the head to disable the law manager.</li>
 <li><a href="#Making_a_Cyborg" rel="noopener noreferrer">Build a cyborg and follow the steps above.</a></li></ol>
 </div></div></div>
-<div class="mw-heading mw-heading1"><h1 id="Augments">Augments</h1></div>
-<p>Machinists will be asked to perform maintenance or repair augments from time to time. Please keep in mind that nanopaste and surgical knowledge is required to do such and characters finding themselves lacking should consult a <a href="../pages/surgeon-6593566902f3.html" title="Surgeon" rel="noopener noreferrer">doctor.</a> More information on augments can be found in the respective guide <a href="../pages/guide-to-augments-0935c8692f1d.html" title="Guide to Augments" rel="noopener noreferrer">here.</a>
+<div class="mw-heading mw-heading1"><h1 id="Augments">Augments</h1></div><div data-guides-section="Advanced_interior_repair--2" data-section-label="Advanced interior repair (2)">
+<p>Machinists will be asked to perform maintenance or repair augments from time to time. Please keep in mind that nanopaste and surgical knowledge is required to do such and characters finding themselves lacking should consult a <a href="../pages/surgeon-6593566902f3.html" rel="noopener noreferrer" title="Surgeon">doctor.</a> More information on augments can be found in the respective guide <a href="../pages/guide-to-augments-0935c8692f1d.html" rel="noopener noreferrer" title="Guide to Augments">here.</a>
 </p>
-<div class="mw-heading mw-heading1"><h1 id="Bots">Bots</h1></div>
+</div><div class="mw-heading mw-heading1"><h1 id="Bots">Bots</h1></div><div data-guides-section="Advanced_interior_repair--3" data-section-label="Advanced interior repair (3)">
 <p>As a Machinist, you serve another important purpose, making NPC robots. Robots can benefit the station in many ways, and are really easy to create. The current list of robots, and how to make them, is as follows:
 </p>
-<div class="toccolours mw-collapsible mw-collapsed">
-<div class="mw-heading mw-heading3"><h3 id="Medibot"><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Medibot.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/42/Medibot.gif" width="50"></a></span> Medibot</h3></div>
+</div><div class="toccolours mw-collapsible mw-collapsed">
+<div class="mw-heading mw-heading3"><h3 id="Medibot"><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Medibot.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/42/Medibot.gif" width="50"/></a></span> Medibot</h3></div>
 <p>These will only inject chemicals if the chemical helps with the target's damage by default.
 </p>
 <div class="mw-collapsible-content">
@@ -333,48 +371,48 @@ While targeting the head:
 </p><p>Combine the following ingredients in order:
 </p>
 <ol><li>Cyborg Right or Left Arm.</li>
-<li>Empty <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:SMed.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/0/0b/SMed.png" width="32"></a></span> Medkit.
+<li>Empty <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:SMed.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/0/0b/SMed.png" width="32"/></a></span> Medkit.
 <ul><li><i>Note: Differently colored medkits will also change the resulting color of your Medibot.</i></li></ul></li>
-<li>(Optional) Name the bot with a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pen.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/4f/Pen.png" width="32"></a></span> pen.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Healthanalyzer.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/4a/Healthanalyzer.gif" width="32"></a></span> health analyzer.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Proximitysensor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c3/Proximitysensor.png" width="32"></a></span> proximity sensor.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Beaker.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/8/8c/Beaker.png" width="32"></a></span> beaker filled with the medicine of your choice.</li></ol>
+<li>(Optional) Name the bot with a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pen.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/4f/Pen.png" width="32"/></a></span> pen.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Healthanalyzer.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/4a/Healthanalyzer.gif" width="32"/></a></span> health analyzer.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Proximitysensor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c3/Proximitysensor.png" width="32"/></a></span> proximity sensor.</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Beaker.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/8/8c/Beaker.png" width="32"/></a></span> beaker filled with the medicine of your choice.</li></ol>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
-<div class="mw-heading mw-heading3"><h3 id="Cleanbot"><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cleanbot.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/2/2d/Cleanbot.gif" width="50"></a></span> Cleanbot</h3></div>
+<div class="mw-heading mw-heading3"><h3 id="Cleanbot"><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cleanbot.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/2/2d/Cleanbot.gif" width="50"/></a></span> Cleanbot</h3></div>
 <p>Cleanbots are great, as they serve the exact same purpose as the Janitor.
 </p>
 <div class="mw-collapsible-content">
 <p>Even better is that it uses Space Cleaner to mop, so no slipping on everything!
 </p>
-<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Bucket.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/5/52/Bucket.png" width="32"></a></span> bucket (Grab it from the <a href="../pages/janitor-944cbfb2604e.html" title="Janitor" rel="noopener noreferrer">Janitor</a> or make with Autolathe)</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Proximitysensor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c3/Proximitysensor.png" width="32"></a></span> proximity sensor.</li>
-<li>(Optional) Name the bot with a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pen.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/4f/Pen.png" width="32"></a></span> pen.</li>
+<ol><li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Bucket.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/5/52/Bucket.png" width="32"/></a></span> bucket (Grab it from the <a href="../pages/janitor-944cbfb2604e.html" rel="noopener noreferrer" title="Janitor">Janitor</a> or make with Autolathe)</li>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Proximitysensor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c3/Proximitysensor.png" width="32"/></a></span> proximity sensor.</li>
+<li>(Optional) Name the bot with a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pen.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/4f/Pen.png" width="32"/></a></span> pen.</li>
 <li>Cyborg Right or Left Arm.</li></ol>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
-<div class="mw-heading mw-heading3"><h3 id="Farmbot"><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Farmbot.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/b/bc/Farmbot.png" width="50"></a></span> Farmbot</h3></div>
+<div class="mw-heading mw-heading3"><h3 id="Farmbot"><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Farmbot.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/b/bc/Farmbot.png" width="50"/></a></span> Farmbot</h3></div>
 <p>A relatively useful bot that helps with the mundane aspects of Hydroponics and Xenobotany.
 </p>
 <div class="mw-collapsible-content">
 <p>It will water plants, clearout weeds, harvest plants, and refill nutrients
 To make one:
 </p>
-<ol><li>Attach a robot arm (cyborg right or left arm) to a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Watertank.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Watertank.png" width="32"></a></span> water tank.</li>
+<ol><li>Attach a robot arm (cyborg right or left arm) to a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Watertank.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Watertank.png" width="32"/></a></span> water tank.</li>
 <li>Attach a plant analyzer.</li>
-<li>Attach a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Bucket.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/5/52/Bucket.png" width="32"></a></span> bucket.</li>
-<li>(Optional) Name the bot with a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pen.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/4f/Pen.png" width="32"></a></span> pen.</li>
+<li>Attach a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Bucket.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/5/52/Bucket.png" width="32"/></a></span> bucket.</li>
+<li>(Optional) Name the bot with a <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pen.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/4/4f/Pen.png" width="32"/></a></span> pen.</li>
 <li>Attach a mini-hoe.</li>
-<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Proximitysensor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c3/Proximitysensor.png" width="32"></a></span> proximity sensor.</li></ol>
+<li><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Proximitysensor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/c/c3/Proximitysensor.png" width="32"/></a></span> proximity sensor.</li></ol>
 </div></div>
-<div class="mw-heading mw-heading1"><h1 id="Exosuits">Exosuits</h1></div>
-<p>Construction of exosuits are restricted by ID, so they are typically the product of <a href="../pages/machinist-57c1cdb9d5e8.html" title="Machinist" rel="noopener noreferrer">machinists</a> and the <a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer">Research Director</a>. These can be tremendously helpful or tremendously annoying depending on who uses it. They take more work to make than robots and require special circuits, which are obtained through the <a href="../pages/operations-manager-0466b3895491.html" title="Operations Manager" rel="noopener noreferrer">Operations Manager</a> or the Research and Development console.
+<div class="mw-heading mw-heading1"><h1 id="Exosuits">Exosuits</h1></div><div data-guides-section="Advanced_interior_repair--4" data-section-label="Advanced interior repair (4)">
+<p>Construction of exosuits are restricted by ID, so they are typically the product of <a href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Machinist">machinists</a> and the <a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director">Research Director</a>. These can be tremendously helpful or tremendously annoying depending on who uses it. They take more work to make than robots and require special circuits, which are obtained through the <a href="../pages/operations-manager-0466b3895491.html" rel="noopener noreferrer" title="Operations Manager">Operations Manager</a> or the Research and Development console.
 </p><p>Exosuits are wholly modular, meaning what you make can (mostly) be mixed and matched to create whatever vehicle you desire. From chicken-legged brawling mecha to tread-based taxis, the possibilities are endless.
 </p><p>The current list of exosuit parts is as follows.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Exosuit_Construction">Exosuit Construction</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Exosuit_Construction">Exosuit Construction</h2></div>
 <div class="toccolours mw-collapsible mw-collapsed">
-<div class="mw-heading mw-heading3"><h3 id="The_Frame"><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mechframe.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/8/80/Mechframe.png" width="96"></a></span> The Frame</h3></div>
+<div class="mw-heading mw-heading3"><h3 id="The_Frame"><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mechframe.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/8/80/Mechframe.png" width="96"/></a></span> The Frame</h3></div>
 <p>The backbone of the mech itself, this can be modified at any stage of construction.
 </p>
 <div class="mw-collapsible-content">
@@ -385,7 +423,7 @@ To make one:
 <li>Weld the steel sheets in place.</li>
 <li>Wire the frame.</li>
 <li>Wire cutters to neaten the wiring.</li>
-<li>The following is the limitation and requirement for the frame's finished parts&nbsp;:</li>
+<li>The following is the limitation and requirement for the frame's finished parts :</li>
 <li>- Motivators</li>
 <li>- Sensors</li>
 <li>- Manipulators</li>
@@ -393,7 +431,7 @@ To make one:
 <li>Once it's all applied, screwdriver to complete.</li></ul>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
-<div class="mw-heading mw-heading3"><h3 id="The_Parts"><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Robotarmor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/1/18/Robotarmor.png" width="96"></a></span> The Parts</h3></div>
+<div class="mw-heading mw-heading3"><h3 id="The_Parts"><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Robotarmor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/1/18/Robotarmor.png" width="96"/></a></span> The Parts</h3></div>
 <p>The actual defining features of the mech, appearance and performance wise.
 Each part has unique attributes that make them superior or inferior to the other parts, depending on situation.
 </p>
@@ -412,7 +450,7 @@ Each part has unique attributes that make them superior or inferior to the other
 <ul><li>Apply the exosuit armor of your choice. This is very important as it judges the durability of your mech.</li>
 <li>Apply one power cell of your choice.</li>
 <li>Apply one robot diagnostic unit.</li></ul>
-<p><br>
+<p><br/>
 </p>
 <ul><li>Once it's all done, place the parts on the mech frame.</li></ul>
 <div class="mw-heading mw-heading4"><h4 id="The_Exosuit_Control_Module">The Exosuit Control Module</h4></div>
@@ -425,31 +463,31 @@ Each part has unique attributes that make them superior or inferior to the other
 <li>Medical Systems Control - Controls medical systems such as sleepers, health analyzers and crisis drones.</li></ul>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
-<div class="mw-heading mw-heading3"><h3 id="The_Details"><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Robotradio.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/d/d3/Robotradio.png" width="96"></a></span> The Details</h3></div>
+<div class="mw-heading mw-heading3"><h3 id="The_Details"><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Robotradio.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/d/d3/Robotradio.png" width="96"/></a></span> The Details</h3></div>
 <p>The specifics on each frame available to robotics.
 </p>
 <div class="mw-collapsible-content">
 <div class="mw-heading mw-heading4"><h4 id="Exosuit_Frames">Exosuit Frames</h4></div>
-<p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:ModularAPLU.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="144" loading="lazy" src="https://wiki.aurorastation.org/images/9/97/ModularAPLU.png" width="144"></a></span><b>Powerloader</b> - Parts for an industrial-grade power loader. The modular mecha adaptation of the APLU "Ripley," tends to be utilized for mining and heavy lifting.
+<p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:ModularAPLU.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="144" loading="lazy" src="https://wiki.aurorastation.org/images/9/97/ModularAPLU.png" width="144"/></a></span><b>Powerloader</b> - Parts for an industrial-grade power loader. The modular mecha adaptation of the APLU "Ripley," tends to be utilized for mining and heavy lifting.
 </p>
 <ul><li>Has decent armor across the board.</li>
 <li>Has an open chassis, not protected against the environment. Can carry two people inside of it.</li>
 <li>Powerful, heavy manipulators with substantial damage per swing.</li>
 <li>Slow and bulky but hard to damage motivators.</li></ul>
-<p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:ModularLight.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="144" loading="lazy" src="https://wiki.aurorastation.org/images/2/2e/ModularLight.png" width="144"></a></span><b>Light Chassis</b> - Parts for a light, maneuverable and fragile mech. The modular mecha adaptation of the Odysseus, tends to be utilized for medical response and scouting.
+<p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:ModularLight.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="144" loading="lazy" src="https://wiki.aurorastation.org/images/2/2e/ModularLight.png" width="144"/></a></span><b>Light Chassis</b> - Parts for a light, maneuverable and fragile mech. The modular mecha adaptation of the Odysseus, tends to be utilized for medical response and scouting.
 </p>
 <ul><li>Has terrible armor, generally.</li>
 <li>Has a sealed chassis, protected from the environment.</li>
 <li>Light, nigh harmless manipulators that are unable to damage windows or doors.</li>
 <li>Fast and agile motivators basically made of glass.</li>
 <li>Has sensors that allow you to see turfs (floors and walls) through walls. Useful for spotting damage if you don't have mesons.</li></ul>
-<p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:ModularHeavy.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="144" loading="lazy" src="https://wiki.aurorastation.org/images/1/11/ModularHeavy.png" width="144"></a></span><b>Heavy Chassis</b> - Parts for an absurdly large, heavy-duty mech. The modular mecha adaptation of the Durand, tends to be utilized for really big problem solving.
+<p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:ModularHeavy.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="144" loading="lazy" src="https://wiki.aurorastation.org/images/1/11/ModularHeavy.png" width="144"/></a></span><b>Heavy Chassis</b> - Parts for an absurdly large, heavy-duty mech. The modular mecha adaptation of the Durand, tends to be utilized for really big problem solving.
 </p>
 <ul><li>Has phenomenal armor, generally.</li>
 <li>Has a sealed chassis, protected from the environment.</li>
 <li>Extremely heavy and equally slow motivators.</li>
 <li>The heaviest duty manipulators available, presumably carries the impact of a train.</li></ul>
-<p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:ModularCombat.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="144" loading="lazy" src="https://wiki.aurorastation.org/images/5/56/ModularCombat.png" width="144"></a></span><b>Combat Chassis</b> - Parts for a well-balanced combat mech. The modular mecha adaptation of the Gygax, tends to be utilized for dynamic combat situations.
+<p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:ModularCombat.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="144" loading="lazy" src="https://wiki.aurorastation.org/images/5/56/ModularCombat.png" width="144"/></a></span><b>Combat Chassis</b> - Parts for a well-balanced combat mech. The modular mecha adaptation of the Gygax, tends to be utilized for dynamic combat situations.
 </p>
 <ul><li>Has relatively good armor.</li>
 <li>Has a sealed chassis, protected from the environment.</li>
@@ -462,7 +500,7 @@ Each part has unique attributes that make them superior or inferior to the other
 <li>Quadruped Motivators - A set of stable motivators that permit the scaling of walls and have instant turn speed.</li>
 <li>Spherical Pod Chassis - A spherical hoverpod chassis, in modular mech form! About as useless as its predecessor and only a little prettier.</li></ul>
 <div class="mw-heading mw-heading4"><h4 id="Exosuit_Armor">Exosuit Armor</h4></div>
-<p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Robotarmor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/1/18/Robotarmor.png" width="96"></a></span> <b>Armor</b> - The armor of your mech determines a plethora of things and can be changed depending on the specialty you expect for your mech. Some available are listed below.
+<p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Robotarmor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/1/18/Robotarmor.png" width="96"/></a></span> <b>Armor</b> - The armor of your mech determines a plethora of things and can be changed depending on the specialty you expect for your mech. Some available are listed below.
 </p>
 <ul><li>Basic exosuit armor - Simple enough, durable armor with no special attributes.</li>
 <li>Radiation-proof armor - Exactly what the name says, this will protect the user entirely from the threat of radiation.</li>
@@ -470,13 +508,13 @@ Each part has unique attributes that make them superior or inferior to the other
 <li>Combat armor - Extremely durable without the special attributes of the former plating.</li></ul>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
-<div class="mw-heading mw-heading3"><h3 id="The_Equipment"><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:ModularRFD.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/ModularRFD.png" width="96"></a></span> The Equipment</h3></div>
+<div class="mw-heading mw-heading3"><h3 id="The_Equipment"><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:ModularRFD.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/ModularRFD.png" width="96"/></a></span> The Equipment</h3></div>
 <p>The wielded equipment, utilities and weapons of the mech available to robotics.
 </p>
 <div class="mw-collapsible-content">
 <div class="mw-heading mw-heading4"><h4 id="Weapons">Weapons</h4></div>
 <ul><li>Electro-laser carbine - An electrode-based taser that doesn't pass through windows but does a mighty amount of pain to whoever it hits.</li>
-<li>Heavy Ion Cannon - A mech-mounted duplicate of the ion rifle. Two modes&nbsp;: stun, and lethal. Stun has ten shots, lethal has six. Can't be fitted onto shoulder slots.</li>
+<li>Heavy Ion Cannon - A mech-mounted duplicate of the ion rifle. Two modes : stun, and lethal. Stun has ten shots, lethal has six. Can't be fitted onto shoulder slots.</li>
 <li>Mounted laser carbine - A laser rifle fitted onto a mech. Ten shots, all lethal. Can't be fitted onto shoulder slots.</li>
 <li>Mounted machine gun - A very robust ballistic autocannon for mech usage, very lethal.</li></ul>
 <div class="mw-heading mw-heading4"><h4 id="Utilities">Utilities</h4></div>
@@ -484,9 +522,9 @@ Each part has unique attributes that make them superior or inferior to the other
 <li>Mounted Drill - A drill with an interchangeable head that excels at destroying pretty much anything in the game, from rocks to killer monsters to people to rocks again. More efficient the harder the head's material is.</li>
 <li>Floodlight - Very bright headlamps for exosuit mounting. Wonderful for just about any mech.</li>
 <li>Mounted Plasma Cutter - A robust plasma cutter for mech usage.</li>
-<li>Gravitational Catapult - A grav-pult with two modes&nbsp;; area, and targeted selection. Utilizing either, you're able to push, pull or shove any object not bolted down.</li></ul>
+<li>Gravitational Catapult - A grav-pult with two modes ; area, and targeted selection. Utilizing either, you're able to push, pull or shove any object not bolted down.</li></ul>
 <div class="mw-heading mw-heading4"><h4 id="Engineering">Engineering</h4></div>
-<ul><li>Mounted RFD - An RFD with three modes&nbsp;; construct wall/plating, deconstruct wall/plating/airlock, and construct airlock.</li>
+<ul><li>Mounted RFD - An RFD with three modes ; construct wall/plating, deconstruct wall/plating/airlock, and construct airlock.</li>
 <li>Extinguisher - A very high capacity fire extinguisher.</li></ul>
 <div class="mw-heading mw-heading4"><h4 id="Medical">Medical</h4></div>
 <ul><li>Mounted sleeper - A sleeper that permits the operator to scoop up people quickly, it's also fitted onto the back of the mech and comes with a variety of beneficial chemicals.</li>
@@ -494,7 +532,7 @@ Each part has unique attributes that make them superior or inferior to the other
 <li>Crisis Drone - Automatically attempts to stabilize people nearby when activated.</li></ul>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
-<div class="mw-heading mw-heading3"><h3 id="Mech_Piloting"><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Examplemech.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/f/fa/Examplemech.png" width="96"></a></span> Mech Piloting</h3></div>
+<div class="mw-heading mw-heading3"><h3 id="Mech_Piloting"><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Examplemech.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/f/fa/Examplemech.png" width="96"/></a></span> Mech Piloting</h3></div>
 <p>Simple tips to piloting your new death robot.
 </p>
 <div class="mw-collapsible-content">
@@ -503,7 +541,7 @@ Each part has unique attributes that make them superior or inferior to the other
 </p><p>To climb into the mech, drag your character's sprite onto the mech. Provided the canopy is open, you'll simply enter the mech after a brief delay. Any action will interrupt this process, especially being knocked over or pushed.
 </p><p>If the hatch/canopy/roll cage/etc. is closed, simply click on the mecha itself to swing it open.
 </p><p>Once you're inside, you ought to have full access to your inventory with the exception of using some items, using RIG modules, etc.
-</p><p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:MechaInterface.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="204" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/MechaInterface.png" width="81"></a></span>
+</p><p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:MechaInterface.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="204" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/MechaInterface.png" width="81"/></a></span>
 </p><p>The interface of the mech starts here. This is where basic functions are controlled.
 </p>
 <ul><li><b>The MAINT button</b> toggles the maintenance protocol on/off. Maintenance protocol permits the manipulation/deconstruction of the completed mecha, regardless of the presence of a pilot.</li>
@@ -514,9 +552,9 @@ Each part has unique attributes that make them superior or inferior to the other
 <li><b>The RADIO button</b> permits configuration of the exosuit's internal radio.</li>
 <li><b>The CAMERA button</b> activates your mech head's sensors, provided it has some.</li>
 <li><b>The RENAME button</b> permits the relabeling of the exosuit to whatever hilarious or cool thing you can come up with.</li></ul>
-<p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mechainterface2.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="384" loading="lazy" src="https://wiki.aurorastation.org/images/3/3f/Mechainterface2.png" width="192"></a></span>
+<p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mechainterface2.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="384" loading="lazy" src="https://wiki.aurorastation.org/images/3/3f/Mechainterface2.png" width="192"/></a></span>
 </p><p>The next part of the exosuit interface is seen here. Basically, clicking on the background of the icon in question permits you to select the specific module that occupies that slot. Alt+clicking on the icon activates one of its utilities, like setting something to burst fire or dropping something from a clamp. Ctrl+clicking on the icon's background will eject the module entirely from your mech. To the right of this, ammunition/drill integrity/clamp contents can be seen.
-</p><p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mechainterface3.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="109" loading="lazy" src="https://wiki.aurorastation.org/images/e/e5/Mechainterface3.png" width="112"></a></span>
+</p><p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mechainterface3.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="109" loading="lazy" src="https://wiki.aurorastation.org/images/e/e5/Mechainterface3.png" width="112"/></a></span>
 </p><p>The final piece is seen here, this displays the integrity of your mech. Damage will display on various specific parts, like motivators/manipulators/sensors/etc as it comes.
 </p>
 <div class="mw-heading mw-heading4"><h4 id="Repairing_Your_Mech">Repairing Your Mech</h4></div>
@@ -527,7 +565,7 @@ Each part has unique attributes that make them superior or inferior to the other
 </p>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
-<div class="mw-heading mw-heading3"><h3 id="Remote_Piloting"><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:RemoteChairT.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/a/aa/RemoteChairT.png" width="96"></a></span> Remote Piloting</h3></div>
+<div class="mw-heading mw-heading3"><h3 id="Remote_Piloting"><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:RemoteChairT.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/a/aa/RemoteChairT.png" width="96"/></a></span> Remote Piloting</h3></div>
 <p>How to setup and remotely control a mech.
 </p>
 <div class="mw-collapsible-content">
@@ -536,15 +574,15 @@ Each part has unique attributes that make them superior or inferior to the other
 <p>Simply follow the steps above to create your own mech. Take it for a test ride and make sure it is charged. Parking it on a charger will ensure it remains charged until it is actually needed.
 </p>
 <ul><li><b>Remote control upgrade</b></li></ul>
-<p>Those can be printed via the integrated circuit printer. You can get one of those from your friendly <a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">scientist</a> over at R&amp;D.
-They come in three forms, which respond to three different control networks: Standard for public use, penal for use in prisoner programs or the mines and AI to be controlled by the <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">station intelligence</a>. It can only be attached to a fully working mech and cannot be removed. Only if the mech and control chair are on the same network will you be able to pilot your Mech from it.
+<p>Those can be printed via the integrated circuit printer. You can get one of those from your friendly <a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">scientist</a> over at R&amp;D.
+They come in three forms, which respond to three different control networks: Standard for public use, penal for use in prisoner programs or the mines and AI to be controlled by the <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">station intelligence</a>. It can only be attached to a fully working mech and cannot be removed. Only if the mech and control chair are on the same network will you be able to pilot your Mech from it.
 </p>
 <ul><li><b>Linked remote control chair</b></li></ul>
 <p>You will need a mech control center assembly kit, which can be printed on the protolathe in R&amp;D. It can be deployed anywhere and moved by using your wrench on it. Entering the chair will give you a list of all mechs connected to the corresponding network. You are able to control the mech as long as you remain within the chair itself.
 </p>
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
-<div class="mw-heading mw-heading3"><h3 id="Voice_Commands"><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:VoiceHead.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/f/fb/VoiceHead.png" width="96"></a></span> Voice Commands</h3></div>
+<div class="mw-heading mw-heading3"><h3 id="Voice_Commands"><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:VoiceHead.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="96" loading="lazy" src="https://wiki.aurorastation.org/images/f/fb/VoiceHead.png" width="96"/></a></span> Voice Commands</h3></div>
 <p>Controlling a mech with only voice commands.
 </p>
 <div class="mw-collapsible-content">
@@ -556,7 +594,7 @@ They come in three forms, which respond to three different control networks: Sta
 <ul><li><b>Assigning the leader</b>
 <ul><li>Enable the mech's maintenance protocols, it will NOT listen to the "listen to" command if the maintenance protocols aren't active. This is to prevent easy theft.</li>
 <li>Use the 'listen to' command, using either "me", or the name of any humanoid with an ID within the mech's view. It will need to be their full name. If you use the "me" version of the command, a named ID is not necessary.</li></ul></li></ul>
-<p><br>
+<p><br/>
 </p>
 <ul><li><b>Leaderless Commands</b>
 <ul><li>"report diagnostics" | This will output a short burst of information, namely: The mech's current leader, who the mech is following, its assigned nickname, and whether its maintenance protocols are enabled or not.</li>
@@ -572,10 +610,10 @@ They come in three forms, which respond to three different control networks: Sta
 <li>"toggle lock" | Toggles the mech's hatch lock.</li>
 <li>"unlink" | Unlinks the current leader from the mech, allowing a new leader to be assigned using the "listen to" command.</li></ul></li></ul>
 </div></div>
-<div class="mw-heading mw-heading1"><h1 id="Hardsuits">Hardsuits</h1></div>
-<p><a href="../pages/guide-to-eva-662ec612748d.html#Hardsuits" title="Guide to EVA" rel="noopener noreferrer">Hardsuits</a> are wacky pieces of equipment that fit on your back and deploy to give you protection from vacuum and grants you integrated tools to use, assuming they're installed. There aren't many hardsuits around the station but you're able to build new ones here in robotics via the exosuit fabricators. <b>Note that you may need to press <i>Sync</i> before the hardsuit categories appear.</b> Below will describe how to assemble different suits.
+<div class="mw-heading mw-heading1"><h1 id="Hardsuits">Hardsuits</h1></div><div data-guides-section="Exosuit_Construction" data-section-label="Exosuit Construction">
+<p><a href="../pages/guide-to-eva-662ec612748d.html#Hardsuits" rel="noopener noreferrer" title="Guide to EVA">Hardsuits</a> are wacky pieces of equipment that fit on your back and deploy to give you protection from vacuum and grants you integrated tools to use, assuming they're installed. There aren't many hardsuits around the station but you're able to build new ones here in robotics via the exosuit fabricators. <b>Note that you may need to press <i>Sync</i> before the hardsuit categories appear.</b> Below will describe how to assemble different suits.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Civilian_Hardsuits">Civilian Hardsuits</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Civilian_Hardsuits">Civilian Hardsuits</h2></div><div data-guides-section="Civilian_Hardsuits" data-section-label="Civilian Hardsuits">
 <p>Most departmental RIGs can be fabricated and assembled, though the CE rig will need some research done in RND.
 </p>
 <ol><li>Fabricate the hardsuit assembly of your choosing</li>
@@ -587,7 +625,7 @@ They come in three forms, which respond to three different control networks: Sta
 <li>Install steel sheets onto the assembly</li>
 <li>Secure the steel with a wrench</li>
 <li>Weld it all together to finish the assembly</li></ol>
-<div class="mw-heading mw-heading2"><h2 id="Combat_Hardsuits">Combat Hardsuits</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Combat_Hardsuits">Combat Hardsuits</h2></div><div data-guides-section="Combat_Hardsuits" data-section-label="Combat Hardsuits">
 <p>Combat hardsuits mostly refers to the Hazard and Combat hardsuits, though you won't see these unless extensive research has gone into combat technologies. Additionally, their assembly is a bit more involved:
 </p>
 <ol><li>Fabricate the hardsuit assembly of your choosing</li>
@@ -608,9 +646,9 @@ They come in three forms, which respond to three different control networks: Sta
 <li>Install plasteel sheets onto the assembly</li>
 <li>Secure the plasteel with a wrench</li>
 <li>Weld the plasteel onto the assembly</li></ol>
-<p><br>
+<p><br/>
 </p>
-<center>
+</div><center>
 <div class="table-scroll"><table class="mw-collapsible mw-collapsed wikitable">
 <tbody><tr>
 <td colspan="2"><div><b>Guides of the Horizon</b></div>
@@ -618,57 +656,54 @@ They come in three forms, which respond to three different control networks: Sta
 <tr>
 <td><b>General</b>
 </td>
-<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" rel="noopener noreferrer" title="Getting Started">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" rel="noopener noreferrer" title="Combat">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">Guide to EVA</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Guide to Communication</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>
 </td></tr>
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">Guide to Paperwork</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" rel="noopener noreferrer" title="Guide to Command">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" rel="noopener noreferrer" title="Guide to Paperwork">Guide to Paperwork</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" rel="noopener noreferrer" title="Guide to Faxes">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Construction">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Advanced Construction">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" rel="noopener noreferrer" title="Hacking">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" rel="noopener noreferrer" title="Solars">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" rel="noopener noreferrer" title="Guide to Shields">Shields</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" title="Guide to Chemistry" rel="noopener noreferrer">Guide to Chemistry</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" rel="noopener noreferrer" title="Guide to Chemistry">Guide to Chemistry</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/guide-to-mining-738263bb8077.html" title="Guide to Mining" rel="noopener noreferrer">Guide to Mining</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Robotics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html#Shuttle_Maintenance" title="Guide to Piloting" rel="noopener noreferrer">Guide to Shuttle Maintenance</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html#Operations" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a>
+<td><a href="../pages/guide-to-mining-738263bb8077.html" rel="noopener noreferrer" title="Guide to Mining">Guide to Mining</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Robotics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html#Shuttle_Maintenance" rel="noopener noreferrer" title="Guide to Piloting">Guide to Shuttle Maintenance</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html#Operations" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a>
 </td></tr>
 <tr>
 <td><b>Civilian</b>
 </td>
-<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" rel="noopener noreferrer" title="Guide to Food">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" rel="noopener noreferrer" title="Guide to Drinks">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">Cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">Cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" rel="noopener noreferrer" title="Psionics">Guide to Psionics</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Ninja">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" rel="noopener noreferrer" title="Improvised Weapons">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>
 </td></tr></tbody></table></div>
 </center>
-
-
-
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Robotics">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

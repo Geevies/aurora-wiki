@@ -19,14 +19,14 @@ Open [the local preview](http://localhost:8000/). The Publish Aurora Wiki workfl
 
 The crawler uses the public MediaWiki article list when it responds, then follows links in rendered articles. It limits requests to two per second and keeps response data in the ignored `.cache/` folder. Pages that return errors are recorded and can be retried with `python crawl.py --retry`. To refresh already captured pages, start a fresh crawl with a separate cache, such as `python crawl.py --cache .cache/refresh` followed by `python build.py --cache .cache/refresh`. Review the generated snapshot before pushing it.
 
-## Edit or restore Guides
+## Edit or restore a guide
 
-1. Open the [Guides page](https://geevies.github.io/aurora-wiki/pages/guides-572cd72feb9a.html), choose **Edit Guides**, and select a section. The editor supports text, emphasis, lists, and links. Imported section titles and the navigation table stay in place.
+1. Open the guide you want to change and choose **Edit** in its header. Select a section. The editor supports text, emphasis, lists, and links. Imported headings and navigation tables stay in place.
 2. Choose **Preview** to see the draft on the real page. Choose **Copy request**, then **Open GitHub to publish**.
 3. Sign in to GitHub with an account that has write access to this repository. Choose **Run workflow** on `main`, paste the copied text into **Publish request**, and run it. The workflow commits the edit and deploys Pages. Open the run to see its progress.
 4. To roll back, choose **Version history** in the editor, select an older revision or the original import, and choose **Prepare rollback**. Copy and publish that request the same way. Restoring adds a commit to the history.
 
-Edits are stored in `edits/guides.json` and reapplied during snapshot builds. Publication checks that the live revision still matches the copy the editor opened. A new crawl that changes an edited source section stops the build so the mirror edit can be reconciled with the upstream copy.
+Each guide stores its edits and history separately under `edits/`. The build reapplies those edits to that guide. Publication checks that its live revision still matches the copy the editor opened. A new crawl that changes an edited source section stops the build so the local edit can be reconciled with the upstream copy.
 
 ## Coverage and attribution
 

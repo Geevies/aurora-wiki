@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Revenant · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,45 +30,81 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Revenant</h1><a href="https://wiki.aurorastation.org/index.php/Revenant">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Revenant</h1><a href="https://wiki.aurorastation.org/index.php/Revenant">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
+    <section class="guides-editor" data-guides-page="revenant-1b94ad0c76e3" data-guides-state="edits/revenant-1b94ad0c76e3.json" data-guides-revision="142dea839e6aa10b5eb5368e18a0d0f18ff940d2b589f40a3ae749f8436cabb7" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
     <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Abilities">Abilities</a></li><li><a href="#Riftspeak">Riftspeak</a></li><li><a href="#Neutralizers">Neutralizers</a></li><li><a href="#Avengers">Avengers</a></li><li><a href="#Haunting">Haunting</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div class="table-scroll"><table>
 <tbody><tr>
 <td colspan="2"><b>EXTRADIMENSIONAL STAFF</b>
 </td></tr>
 <tr>
-<td><a href="https://wiki.aurorastation.org/index.php/File:Revenant96x.png" rel="noopener noreferrer"><img alt="Revenant" loading="lazy" src="https://wiki.aurorastation.org/images/9/94/Revenant96x.png" width="64"></a> <br> <b>Revenant</b>
+<td><a href="https://wiki.aurorastation.org/index.php/File:Revenant96x.png" rel="noopener noreferrer"><img alt="Revenant" loading="lazy" src="https://wiki.aurorastation.org/images/9/94/Revenant96x.png" width="64"/></a> <br/> <b>Revenant</b>
 </td>
-<td><b>Access:</b> Anywhere, provided you still have hands<br><b>Qualifications:</b> Not defined<br><b>Employers:</b> Not defined<br><b>Supervisors:</b> No one<br><b>Duties:</b> Be creative! Make interesting gimmicks that revolve around bluespace, the possibilities are nigh endless<br><b>Guides:</b> This is the guide, duh
+<td><b>Access:</b> Anywhere, provided you still have hands<br/><b>Qualifications:</b> Not defined<br/><b>Employers:</b> Not defined<br/><b>Supervisors:</b> No one<br/><b>Duties:</b> Be creative! Make interesting gimmicks that revolve around bluespace, the possibilities are nigh endless<br/><b>Guides:</b> This is the guide, duh
 </td></tr></tbody></table></div>
 <div>
-</div>
+</div><div data-guides-section="intro" data-section-label="Introduction">
 <p>A <b>Revenant</b> is an intelligent trans-dimensional being that is able to perforate reality and appear in non-bluespace realms (such as the station). Humanoid in appearance, these beings are equipped with blades lined along their arms as well as eyes capable of piercing even the darkest of voids. Revenants are gifted with numerous boons; they are able to continue surviving within space, learning languages mere seconds after first hearing them and intelligence that is comparable of that to most species found within the Orion Spur.
 </p>
-<h1><span class="mw-headline" id="OOC_Foreword">OOC Foreword</span></h1>
+</div><h1><span class="mw-headline" id="OOC_Foreword">OOC Foreword</span></h1><div data-guides-section="intro--2" data-section-label="Introduction (2)">
 <p>Revenants are typically not selected at round start, and spawn in usually after roughly 20-30 minutes of a round has passed. It is important that those joining as these trans-dimensional beings check into AOOC and find out whether the other players have decided upon a gimmick, as the gamemode heavily relies on various roleplay techniques that can easily be disturbed should a player decide to not follow the agreed upon gimmick!
 </p><p>Like most other antagonists outside of admin-run events, Revenants are considered <b>non-canon</b>; they do not exist outside of the round that they are featured in. A character would not have any information beforehand of these beings as there is no information about them, and roleplaying as if you can will lead to administrative punishment!
 </p>
-<h1><span class="mw-headline" id="Objectives_and_Mechanics">Objectives and Mechanics</span></h1>
+</div><h1><span class="mw-headline" id="Objectives_and_Mechanics">Objectives and Mechanics</span></h1><div data-guides-section="intro--3" data-section-label="Introduction (3)">
 <p>Revenants have no set objectives besides crafting a story that players can engage in and enjoy. It is heavily encouraged to communicate with other revenant players in AOOC in order to devise an enjoyable gimmick. At the end of the page is a section dedicated to possible gimmicks for this gamemode, each with their own objectives and "lore" to go with it.
 </p>
-<h2><span class="mw-headline" id="Abilities">Abilities</span></h2>
+</div><h2><span class="mw-headline" id="Abilities">Abilities</span></h2><div data-guides-section="Abilities" data-section-label="Abilities">
 <p>Revenants possess a few abilities that they can use to advance themselves, usually ones comprised of methods to assist in adjusting to the new dimension they find themselves within.
 </p>
 <ul><li>Revenants have <b>shredding claws</b>, which - when enabled by flipping to harm intent - are capable of destroying windows and ripping open doors. Obviously this makes them formidable weapons against the crew.</li>
 <li>Imbued with vocal cords capable of rupturing eardrums, Revenants are able to <b>shatter lights</b> within a seven turf radius. This shrill sound will destroy most lights in the surrounding area.</li>
 <li>Revenants are equipped with natural night-vision, usually toggled through the deployment of their secondary eyelids which allows for <b>shadow vision</b>. This also grants them thermal vision, allowing them to see others through walls.</li>
 <li>Revenants are capable of dissolving themselves. Mechanically this does nothing other than kill yourself with little consequence. Do note that using this <b>does</b> count towards the rift kill goal.</li></ul>
-<h2><span class="mw-headline" id="Riftspeak">Riftspeak</span></h2>
-<p>Though revenants are capable of learning other languages in an instant, they do have their own, namely Riftspeak. This language transcends most barriers, particularly distance; it can be heard from anywhere, and only heard by those who know how to speak it, namely revenants. Mechanically it can be likened to <a href="https://wiki.aurorastation.org/index.php/Changeling#Hivemind" title="Changeling" rel="noopener noreferrer">Changeling's Hivemind language</a>. Prefacing your speech with <code>,rs</code> will allow you to use Riftspeak, otherwise by default you'll just use the usual revenant language (which can be understood by TCB speakers with 80% accuracy!)
+</div><h2><span class="mw-headline" id="Riftspeak">Riftspeak</span></h2><div data-guides-section="Riftspeak" data-section-label="Riftspeak">
+<p>Though revenants are capable of learning other languages in an instant, they do have their own, namely Riftspeak. This language transcends most barriers, particularly distance; it can be heard from anywhere, and only heard by those who know how to speak it, namely revenants. Mechanically it can be likened to <a href="https://wiki.aurorastation.org/index.php/Changeling#Hivemind" rel="noopener noreferrer" title="Changeling">Changeling's Hivemind language</a>. Prefacing your speech with <code>,rs</code> will allow you to use Riftspeak, otherwise by default you'll just use the usual revenant language (which can be understood by TCB speakers with 80% accuracy!)
 </p>
-<h1><span id="Banishment.21"></span><span class="mw-headline" id="Banishment!">Banishment!</span></h1>
+</div><h1><span id="Banishment.21"></span><span class="mw-headline" id="Banishment!">Banishment!</span></h1><div data-guides-section="Riftspeak--2" data-section-label="Riftspeak (2)">
 <p>Strangely enough, it turns out revenants are more or less linked in some way, thus if enough revenants are <i>forcefully removed from the realm</i>, the rest from the rift are kept from materializing in the station's realm as well. Essentially, when a revenant is vanquished (probably through lethal force), their body may collapse into a rift. These typically show up after enough bluespace disturbance has occurred, namely if enough revenants have been killed. This rift, however, really doesn't feel like staying where it is, thus it will jump elsewhere around the station, anchoring itself and hoping for the best. This gives the crew an opportunity to dispel the rift and prevent more revenants from appearing.
 </p>
-<h2><span class="mw-headline" id="Neutralizers">Neutralizers</span></h2>
+</div><h2><span class="mw-headline" id="Neutralizers">Neutralizers</span></h2><div data-guides-section="Neutralizers" data-section-label="Neutralizers">
 <p>Though revenants are tangible and can be slain, rifts require a bit more finesse to get rid of. Research will need to create devices called Bluespace Neutralizers (which requires levels in materials science, engineering, and bluespace tech), special handheld equipment that is geared towards dematerializing rifts to otherworldly dimensions. The devices are simple to use: simply activate the item in your hand and make sure you can see the rift - the neutralizer will begin its work automatically. You don't even need to hold it, you can set it down wherever you want as long as the device can see the rift and it's turned on.
 </p><p>Once a rift is destroyed, a stockpile of... <i>interesting</i>... equipment may show up in its place. This gear will most likely be useful against any remaining revenants, so you may as well use it all. Obviously other revenants will be doing their best to make sure no neutralizers are attacking their vulnerable rift. In fact, they're informed from wherever they are when their rift takes damage. Beware!
 </p>
-<h1><span class="mw-headline" id="Gimmicks">Gimmicks</span></h1>
+</div><h1><span class="mw-headline" id="Gimmicks">Gimmicks</span></h1>
 <div class="toccolours mw-collapsible mw-collapsed">
 <h2><span class="mw-headline" id="Avengers">Avengers</span></h2>
 <div class="mw-collapsible-content">
@@ -87,7 +125,7 @@
 <tr>
 <td><b>Antagonists</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/traitor-f2feacce5bb6.html" title="Traitor" rel="noopener noreferrer">Traitor</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a href="../pages/operative-cdb377b65d5c.html" title="Operative" rel="noopener noreferrer">Operative</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/borer-d557365cabe1.html" title="Borer" rel="noopener noreferrer">Cortical Borer</a> - <a href="../pages/loner-137724e73bdf.html" title="Loner" rel="noopener noreferrer">Loner</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/traitor-f2feacce5bb6.html" rel="noopener noreferrer" title="Traitor">Traitor</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Operative">Operative</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/borer-d557365cabe1.html" rel="noopener noreferrer" title="Borer">Cortical Borer</a> - <a href="../pages/loner-137724e73bdf.html" rel="noopener noreferrer" title="Loner">Loner</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a>
 </td></tr></tbody></table></div>
 </center>
 <center>
@@ -98,52 +136,52 @@
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/captain-2e786c488b83.html" title="Captain" rel="noopener noreferrer">Captain</a> - <a href="../pages/executive-officer-7fcb105b1fb6.html" title="Executive Officer" rel="noopener noreferrer">Executive Officer</a> - <a href="../pages/head-of-security-9e02d887355f.html" title="Head of Security" rel="noopener noreferrer">Head of Security</a> - <a href="../pages/chief-engineer-9fc064ed0285.html" title="Chief Engineer" rel="noopener noreferrer">Chief Engineer</a> - <a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer">Research Director</a> - <a href="../pages/chief-medical-officer-46d61938acec.html" title="Chief Medical Officer" rel="noopener noreferrer">Chief Medical Officer</a> - <a href="../pages/operations-manager-0466b3895491.html" title="Operations Manager" rel="noopener noreferrer">Operations Manager</a>
+<td><a href="../pages/captain-2e786c488b83.html" rel="noopener noreferrer" title="Captain">Captain</a> - <a href="../pages/executive-officer-7fcb105b1fb6.html" rel="noopener noreferrer" title="Executive Officer">Executive Officer</a> - <a href="../pages/head-of-security-9e02d887355f.html" rel="noopener noreferrer" title="Head of Security">Head of Security</a> - <a href="../pages/chief-engineer-9fc064ed0285.html" rel="noopener noreferrer" title="Chief Engineer">Chief Engineer</a> - <a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director">Research Director</a> - <a href="../pages/chief-medical-officer-46d61938acec.html" rel="noopener noreferrer" title="Chief Medical Officer">Chief Medical Officer</a> - <a href="../pages/operations-manager-0466b3895491.html" rel="noopener noreferrer" title="Operations Manager">Operations Manager</a>
 </td></tr>
 <tr>
 <td><b>Command  Support</b>
 </td>
-<td><a href="../pages/corporate-liaison-8bfc345fd318.html" title="Corporate Liaison" rel="noopener noreferrer">Corporate Liaison</a> - <a href="../pages/consular-officer-391cf3bfd42c.html" title="Consular Officer" rel="noopener noreferrer">Consular Officer</a> - <a href="../pages/bridge-crewman-a8a16d2c960f.html" title="Bridge Crewman" rel="noopener noreferrer">Bridge Crewman</a>
+<td><a href="../pages/corporate-liaison-8bfc345fd318.html" rel="noopener noreferrer" title="Corporate Liaison">Corporate Liaison</a> - <a href="../pages/consular-officer-391cf3bfd42c.html" rel="noopener noreferrer" title="Consular Officer">Consular Officer</a> - <a href="../pages/bridge-crewman-a8a16d2c960f.html" rel="noopener noreferrer" title="Bridge Crewman">Bridge Crewman</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Security Officer</a> - <a href="../pages/warden-81258b7c45d5.html" title="Warden" rel="noopener noreferrer">Warden</a> - <a href="../pages/investigator-d8c079186055.html" title="Investigator" rel="noopener noreferrer">Investigator</a> - <a href="../pages/security-officer-0f25834dcaf7.html#Security_Cadet" title="Security Officer" rel="noopener noreferrer">Security Cadet</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Security Officer</a> - <a href="../pages/warden-81258b7c45d5.html" rel="noopener noreferrer" title="Warden">Warden</a> - <a href="../pages/investigator-d8c079186055.html" rel="noopener noreferrer" title="Investigator">Investigator</a> - <a href="../pages/security-officer-0f25834dcaf7.html#Security_Cadet" rel="noopener noreferrer" title="Security Officer">Security Cadet</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/engineer-d93352a70395.html" title="Engineer" rel="noopener noreferrer">Engineer</a> - <a href="../pages/atmospheric-technician-b52fd0da3891.html" title="Atmospheric Technician" rel="noopener noreferrer">Atmospheric Technician</a> - <a class="mw-redirect" href="../pages/engineer-d93352a70395.html#Engineering_Apprentice" title="Station Engineer" rel="noopener noreferrer">Engineering Apprentice</a>
+<td><a href="../pages/engineer-d93352a70395.html" rel="noopener noreferrer" title="Engineer">Engineer</a> - <a href="../pages/atmospheric-technician-b52fd0da3891.html" rel="noopener noreferrer" title="Atmospheric Technician">Atmospheric Technician</a> - <a class="mw-redirect" href="../pages/engineer-d93352a70395.html#Engineering_Apprentice" rel="noopener noreferrer" title="Station Engineer">Engineering Apprentice</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/surgeon-6593566902f3.html" title="Surgeon" rel="noopener noreferrer">Surgeon</a> - <a href="../pages/physician-a8540cd63ed0.html" title="Physician" rel="noopener noreferrer">Physician</a> - <a href="../pages/paramedic-2c7261dd24da.html" title="Paramedic" rel="noopener noreferrer">Paramedic</a> - <a href="../pages/psychologist-f62c3b20cdde.html" title="Psychologist" rel="noopener noreferrer">Psychologist</a> - <a href="../pages/pharmacist-8bef5e3f6a15.html" title="Pharmacist" rel="noopener noreferrer">Pharmacist</a> - <a href="../pages/medical-intern-405044b785a4.html" title="Medical Intern" rel="noopener noreferrer">Medical Intern</a>
+<td><a href="../pages/surgeon-6593566902f3.html" rel="noopener noreferrer" title="Surgeon">Surgeon</a> - <a href="../pages/physician-a8540cd63ed0.html" rel="noopener noreferrer" title="Physician">Physician</a> - <a href="../pages/paramedic-2c7261dd24da.html" rel="noopener noreferrer" title="Paramedic">Paramedic</a> - <a href="../pages/psychologist-f62c3b20cdde.html" rel="noopener noreferrer" title="Psychologist">Psychologist</a> - <a href="../pages/pharmacist-8bef5e3f6a15.html" rel="noopener noreferrer" title="Pharmacist">Pharmacist</a> - <a href="../pages/medical-intern-405044b785a4.html" rel="noopener noreferrer" title="Medical Intern">Medical Intern</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/scientist-1532e258d9c4.html" title="Scientist" rel="noopener noreferrer">Scientist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" title="Xenoarcheologist" rel="noopener noreferrer">Xenoarcheologist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" title="Xenobiologist" rel="noopener noreferrer">Xenobiologist</a> - <a href="../pages/xenobotanist-5a22bf3f4b89.html" title="Xenobotanist" rel="noopener noreferrer">Xenobotanist</a> - <a href="../pages/scientist-1532e258d9c4.html#Research_Intern" title="Scientist" rel="noopener noreferrer">Research Intern</a>
+<td><a href="../pages/scientist-1532e258d9c4.html" rel="noopener noreferrer" title="Scientist">Scientist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Xenoarcheologist">Xenoarcheologist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Xenobiologist">Xenobiologist</a> - <a href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Xenobotanist">Xenobotanist</a> - <a href="../pages/scientist-1532e258d9c4.html#Research_Intern" rel="noopener noreferrer" title="Scientist">Research Intern</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/hangar-technician-248d26500b7a.html" title="Hangar Technician" rel="noopener noreferrer">Hangar Technician</a> - <a href="../pages/shaft-miner-7d47998b1e71.html" title="Shaft Miner" rel="noopener noreferrer">Shaft Miner</a> - <a href="../pages/machinist-57c1cdb9d5e8.html" title="Machinist" rel="noopener noreferrer">Machinist</a>
+<td><a href="../pages/hangar-technician-248d26500b7a.html" rel="noopener noreferrer" title="Hangar Technician">Hangar Technician</a> - <a href="../pages/shaft-miner-7d47998b1e71.html" rel="noopener noreferrer" title="Shaft Miner">Shaft Miner</a> - <a href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Machinist">Machinist</a>
 </td></tr>
 <tr>
 <td><b>Service</b>
 </td>
-<td><a href="../pages/assistant-391e40515277.html" title="Assistant" rel="noopener noreferrer">Assistant</a> - <a href="../pages/off-duty-crewman-033c9028508a.html" title="Off-Duty Crewman" rel="noopener noreferrer">Off-Duty Crewman</a> - <a href="../pages/passenger-e16c206f617c.html" title="Passenger" rel="noopener noreferrer">Passenger</a> - <a href="../pages/bartender-3e627e8349af.html" title="Bartender" rel="noopener noreferrer">Bartender</a> - <a href="../pages/chef-a9464b40959d.html" title="Chef" rel="noopener noreferrer">Chef</a> - <a href="../pages/chaplain-6792613fe668.html" title="Chaplain" rel="noopener noreferrer">Chaplain</a> - <a href="../pages/librarian-24f57581408a.html" title="Librarian" rel="noopener noreferrer">Librarian</a> - <a href="../pages/janitor-944cbfb2604e.html" title="Janitor" rel="noopener noreferrer">Janitor</a> - <a href="../pages/botanist-8919a27248eb.html" title="Botanist" rel="noopener noreferrer">Botanist</a> - <a href="../pages/corporate-reporter-666965cfb72a.html" title="Corporate Reporter" rel="noopener noreferrer">Corporate Reporter</a>
+<td><a href="../pages/assistant-391e40515277.html" rel="noopener noreferrer" title="Assistant">Assistant</a> - <a href="../pages/off-duty-crewman-033c9028508a.html" rel="noopener noreferrer" title="Off-Duty Crewman">Off-Duty Crewman</a> - <a href="../pages/passenger-e16c206f617c.html" rel="noopener noreferrer" title="Passenger">Passenger</a> - <a href="../pages/bartender-3e627e8349af.html" rel="noopener noreferrer" title="Bartender">Bartender</a> - <a href="../pages/chef-a9464b40959d.html" rel="noopener noreferrer" title="Chef">Chef</a> - <a href="../pages/chaplain-6792613fe668.html" rel="noopener noreferrer" title="Chaplain">Chaplain</a> - <a href="../pages/librarian-24f57581408a.html" rel="noopener noreferrer" title="Librarian">Librarian</a> - <a href="../pages/janitor-944cbfb2604e.html" rel="noopener noreferrer" title="Janitor">Janitor</a> - <a href="../pages/botanist-8919a27248eb.html" rel="noopener noreferrer" title="Botanist">Botanist</a> - <a href="../pages/corporate-reporter-666965cfb72a.html" rel="noopener noreferrer" title="Corporate Reporter">Corporate Reporter</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">Cyborg</a> - <a href="../pages/personal-ai-f7001737203e.html" title="Personal AI" rel="noopener noreferrer">Personal AI</a>
+<td><a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">Cyborg</a> - <a href="../pages/personal-ai-f7001737203e.html" rel="noopener noreferrer" title="Personal AI">Personal AI</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/merchant-1da9a0427225.html" title="Merchant" rel="noopener noreferrer">Merchant</a> - <a href="../pages/guide-to-ghost-roles-7ab6b6e7c44f.html" title="Guide to Ghost Roles" rel="noopener noreferrer">Ghost Roles</a>
+<td><a href="../pages/merchant-1da9a0427225.html" rel="noopener noreferrer" title="Merchant">Merchant</a> - <a href="../pages/guide-to-ghost-roles-7ab6b6e7c44f.html" rel="noopener noreferrer" title="Guide to Ghost Roles">Ghost Roles</a>
 </td></tr></tbody></table></div>
 </center> </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>

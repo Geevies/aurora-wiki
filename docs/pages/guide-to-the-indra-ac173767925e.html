@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to the INDRA · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,45 +30,80 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Guide to the INDRA</h1><a href="https://wiki.aurorastation.org/index.php/INDRA">View on original wiki ↗</a></div>
-    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#The_Fusion_Core">The Fusion Core</a></li><li><a href="#INDRA_Control_Interface">INDRA Control Interface</a></li><li><a href="#The_Fuel_Injectors">The Fuel Injectors</a></li><li><a href="#The_Kinetic_Harvester">The Kinetic Harvester</a></li><li><a href="#If_you_already_have_power_supplied_by_the_Supermatter_Reactor:">If you already have power supplied by the Supermatter Reactor:</a></li><li><a href="#If_the_shift_has_just_started,_or_you_otherwise_have_no_available_external_power_on_the_ship:">If the shift has just started, or you otherwise have no available external power on the ship:</a></li><li><a href="#What_Does_Disaster_Look_Like">What Does Disaster Look Like</a></li><li><a href="#Emergency_Shutdown_Procedures">Emergency Shutdown Procedures</a></li><li><a href="#Hydrogen_Burning">Hydrogen Burning</a></li><li><a href="#Helium-3_Burning">Helium-3 Burning</a></li><li><a href="#Iron_Shot">Iron Shot</a></li><li><a href="#Phoron_Shot">Phoron Shot</a></li><li><a href="#Other_Reactions">Other Reactions</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><p><sup><b>The INDRA is a port of the Baystation 12 R-UST with significant modifications for the Aurora server.</b></sup>
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Guide to the INDRA</h1><a href="https://wiki.aurorastation.org/index.php/INDRA">View on original wiki ↗</a></div>
+    <section class="guides-editor" data-guides-page="guide-to-the-indra-ac173767925e" data-guides-state="edits/guide-to-the-indra-ac173767925e.json" data-guides-revision="8d7b280b605ac9dfba8998df021e4f9af691cd1366dc84dd6354c6fe5cd444b9" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#The_Fusion_Core">The Fusion Core</a></li><li><a href="#INDRA_Control_Interface">INDRA Control Interface</a></li><li><a href="#The_Fuel_Injectors">The Fuel Injectors</a></li><li><a href="#The_Kinetic_Harvester">The Kinetic Harvester</a></li><li><a href="#If_you_already_have_power_supplied_by_the_Supermatter_Reactor:">If you already have power supplied by the Supermatter Reactor:</a></li><li><a href="#If_the_shift_has_just_started,_or_you_otherwise_have_no_available_external_power_on_the_ship:">If the shift has just started, or you otherwise have no available external power on the ship:</a></li><li><a href="#What_Does_Disaster_Look_Like">What Does Disaster Look Like</a></li><li><a href="#Emergency_Shutdown_Procedures">Emergency Shutdown Procedures</a></li><li><a href="#Hydrogen_Burning">Hydrogen Burning</a></li><li><a href="#Helium-3_Burning">Helium-3 Burning</a></li><li><a href="#Iron_Shot">Iron Shot</a></li><li><a href="#Phoron_Shot">Phoron Shot</a></li><li><a href="#Other_Reactions">Other Reactions</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div data-guides-section="intro" data-section-label="Introduction"><p><sup><b>The INDRA is a port of the Baystation 12 R-UST with significant modifications for the Aurora server.</b></sup>
 </p><p>The <b>INDRA</b> is an experimental fusion reactor that acts as an alternative power source on the Horizon. It consists of a fusion core, fuel injectors, a gyrotron and a few control consoles. Fuel comes in two forms: gas injection into the chamber via an injector pump (the most efficient), and as a fuel rod loaded into Injectors (far less efficient, but necessary for some reactant types). If mismanaged, the INDRA can cause extreme amounts of destruction to the adjacent decks and surrounding area.
 </p><p>As for what INDRA stands for, that's a subject of much debate. Some say it stands for INDependent Reactor, Aneutronic. Others say it stands for INDRA. Who knows, really?
-</p><p>Priming, starting, and maintaining the Horizon is the job of the engineering department. However, some <a href="../pages/scientist-1532e258d9c4.html" title="Scientist" rel="noopener noreferrer">scientists</a> may be brought in for certain collaborative efforts with the permission of the engineering department.
+</p><p>Priming, starting, and maintaining the Horizon is the job of the engineering department. However, some <a href="../pages/scientist-1532e258d9c4.html" rel="noopener noreferrer" title="Scientist">scientists</a> may be brought in for certain collaborative efforts with the permission of the engineering department.
 </p>
-
-<div class="mw-heading mw-heading1"><h1 id="Basic_Principles">Basic Principles</h1></div>
+</div><div class="mw-heading mw-heading1"><h1 id="Basic_Principles">Basic Principles</h1></div><div data-guides-section="intro--2" data-section-label="Introduction (2)">
 <p>The INDRA is about as complex as the Supermatter Engine. The basic operating principles are as follows:
 </p>
-<div class="mw-heading mw-heading3"><h3 id="The_Fusion_Core">The Fusion Core</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="The_Fusion_Core">The Fusion Core</h3></div><div data-guides-section="The_Fusion_Core" data-section-label="The Fusion Core">
 <p>The fusion core is the centerpiece of the INDRA, all reactions take place there and it is where the power is generated.
 </p><p>First a note on safety - the reactor produces large quantities of radiation when operational, depending on the active reactions. Check with a geiger counter to see. Ensure that you wear appropriate protective equipment when entering the reactor chamber during or after the reactor has been running.
 </p><p>The INDRA is capable of creating a devastating EMP if operated improperly. Do not exceed the limits specified in this guide, or it will rapidly self-annihilate. The INDRA will create this EMP if plasma temperatures are above 720000K when its instability reaches 100% or if it is turned off without being allowed to cool first. Instability, disaster, and disaster avoidance will be discussed below.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="INDRA_Control_Interface">INDRA Control Interface</h3></div>
-<figure class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:INDRA_control_console.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="310" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/c/ca/INDRA_control_console.png/250px-INDRA_control_console.png" width="250"></a><figcaption>INDRA control console interface.</figcaption></figure>
+</div><div class="mw-heading mw-heading3"><h3 id="INDRA_Control_Interface">INDRA Control Interface</h3></div>
+<figure class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:INDRA_control_console.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="310" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/c/ca/INDRA_control_console.png/250px-INDRA_control_console.png" width="250"/></a><figcaption>INDRA control console interface.</figcaption></figure><div data-guides-section="INDRA_Control_Interface" data-section-label="INDRA Control Interface">
 <p>The fusion core is controlled by the INDRA core control console in the monitoring room. As you can see from the image, this tracks many properties of the fusion core.
 </p>
 <ul><li>Power Status - This tells you the current power output and power draw of the Fusion Core. Power draw is dependent on the field strength, and power output is dependent on the fusion reactions taking place within the core.</li>
 <li>Field Strength - This determines the field size of the fusion core; this is important for catching fuel pellets and can be set between 20 and 120 for the default INDRA configuration; 20 is the safest value. If any object besides the core (or atmospheric machinery) is inside the INDRA chamber while it is online, it will interfere with the magnetic field, causing a catastrophic rise in instability and near-instantaneous destruction of the INDRA. Increasing the field strength has several effects:</li></ul>
-<pre>  * Field Strength scales the size of the torus. With higher field strength, the diameter of the magnetic torus will increase (20-40: 1m, 40-80: 3m, 80-120: 5m)
+</div><pre>  * Field Strength scales the size of the torus. With higher field strength, the diameter of the magnetic torus will increase (20-40: 1m, 40-80: 3m, 80-120: 5m)
   * Field Strength scales power output per temperature. With higher field strength, each degree Kelvin will produce drastically more electricity. This is what a skilled Engineer will adjust Field Strength to optimize for.
   * Field Strength scales plasma temperature entropy. With higher field strength, each tick will lose more temp and produce more radiation.
   * Field Strength scales instability increase. With higher field strength, more instability for a given reaction will be produced each tick. This, as well as temperature entropy, is what a skilled Engineer must monitor and manage while optimizing energy output.
-</pre>
+</pre><div data-guides-section="INDRA_Control_Interface--2" data-section-label="INDRA Control Interface (2)">
 <ul><li>Instability - Instability is raised by two things: the fusion reactions taking place and the fusion core field touching machinery or objects. It is controlled by using the Gyrotron to fire a beam of energy into the fusion core field that maintains its containment. If your instability is steadily rising despite the gyrotron then you must <b>immediately</b> adjust the Gyrotron settings and/or reduce the amount of reactants being added to the field.</li>
 <li>Plasma temperature - This determines the reactions that can take place. Initially your fusion core will be at room temperature, and it will take some time to warm up. Once it is above a few thousand kelvin the rest of the reactions will kick in and it will keep itself stable. When turning off the fusion core this value <b>must</b> be below 720000K or it will cause an EMP and destruction of the INDRA containment, likely flooding engineering and research with extremely hot gas. To cool this down stop adding reactants and turn the gyrotron power up, then wait.</li>
 <li>Reactants - This is a list of all current reactants in the field. Every tick of the INDRA, it will try and react these reactants together and create some radiation, instability and power based on what reactions are possible. Reactants exceeding 10,000 total reactants will be removed and turned into radiation (this is not something to worry about, just don't try to add more reactants if you are consistently hitting this threshold).</li></ul>
-<div class="mw-heading mw-heading3"><h3 id="The_Fuel_Injectors">The Fuel Injectors</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="The_Fuel_Injectors">The Fuel Injectors</h3></div><div data-guides-section="The_Fuel_Injectors" data-section-label="The Fuel Injectors">
 <p>These are used to add solid fuel into the INDRA. They are controlled using the Fuel Injection Control Computer within the control room. They must be provided with a fuel rod that can be created by putting solid fuel types into the Fuel Compressor, and then toggled on from their control computer. They will then start firing pellets through the glass into the fusion core field and be absorbed. There are a few different types of fuel materials, but the most common are tritium and deuterium. Iron may be used for other purposes, and there are various other rarer materials not worth covering here. <b>Injecting deuterium and tritium using fuel rods is far less efficient than gas injection, but can be useful for tweaking reactor behavior.</b>
 </p>
-<div class="mw-heading mw-heading3"><h3 id="The_Kinetic_Harvester">The Kinetic Harvester</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="The_Kinetic_Harvester">The Kinetic Harvester</h3></div><div data-guides-section="The_Kinetic_Harvester" data-section-label="The Kinetic Harvester">
 <p>This is used to extract certain materials from the plasma field and rapidly compile them into usable ingots. It is another massive power consumer, but extremely valuable. While the volumes of material it can produce is marginal compared to what Miners can bring in, it is nonetheless a valuable supplement to the ship's resource income. When the Kinetic Harvester is turned on, it will display a list of materials currently in the core that can be siphoned off (i.e. you must already be producing the material for it to appear in the list). By enabling a given material, the Harvester will pull reactants from the core for ingot production. This is critical in the case of gold, as gold is a powerful reactor poison and failing to siphon it off can result in drastic temperature decreases. This may seem confusing at first, but the behavior is explained below in the Additional Reactions section.
 </p>
-<div class="mw-heading mw-heading1"><h1 id="Setup">Setup</h1></div>
+</div><div class="mw-heading mw-heading1"><h1 id="Setup">Setup</h1></div><div data-guides-section="The_Kinetic_Harvester--2" data-section-label="The Kinetic Harvester (2)">
 <p>Now that you understand the important components of the INDRA, we will discuss how to set it up at the start of the shift. It is initially in a completely inert state.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="If_you_already_have_power_supplied_by_the_Supermatter_Reactor:">If you already have power supplied by the Supermatter Reactor:</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="If_you_already_have_power_supplied_by_the_Supermatter_Reactor:">If you already have power supplied by the Supermatter Reactor:</h3></div><div data-guides-section="If_you_already_have_power_supplied_by_the_Supermatter_Reactor:" data-section-label="If you already have power supplied by the Supermatter Reactor:">
 <ul><li>Ensure that the INDRA reactor is receiving external power; both the fusion core and gyrotron are heavy power consumers.</li>
 <li>From the INDRA gas storage locker, connect the 'Fusion Reactor Cold Ignition Mix' canister to one of the connector ports. This is a 50-50 mixture of Deuterium and Tritium, which is the only mixture that can start fusing at low temperatures.</li>
 <li>Set the core to <b>Field Strength 20</b>, then turn on the fusion core.</li>
@@ -75,7 +112,7 @@
 <li>Return to the monitoring room and watch the temperature and power rise on the fusion core console.</li>
 <li>Make sure that the instability is being managed by the gyrotron (less than 40%). A spike or two above 50% is possible, but again, it should level out quickly.</li>
 <li>Increase the gyrotron's power setting to 40. You can adjust this up or down based on your observation of reactor temperature and instability, along with fire delay, but you should always ensure that instability remains below 40%. If a spike past this occurs, increase gyrotron power and/or reduce fire delay.</li></ul>
-<div class="mw-heading mw-heading3"><h3 id="If_the_shift_has_just_started,_or_you_otherwise_have_no_available_external_power_on_the_ship:"><span id="If_the_shift_has_just_started.2C_or_you_otherwise_have_no_available_external_power_on_the_ship:"></span>If the shift has just started, or you otherwise have no available external power on the ship:</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="If_the_shift_has_just_started,_or_you_otherwise_have_no_available_external_power_on_the_ship:"><span id="If_the_shift_has_just_started.2C_or_you_otherwise_have_no_available_external_power_on_the_ship:"></span>If the shift has just started, or you otherwise have no available external power on the ship:</h3></div><div data-guides-section="If_the_shift_has_just_started,_or_you_otherwise_have_no_available_external_power_on_the_ship:" data-section-label="If the shift has just started, or you otherwise have no available external power on the ship:">
 <ul><li>The fusion core and gyrotron have a heavy power drain when operational. At round start, you will need to use the Advanced Portable Generator to jumpstart the reactor.</li>
 <li>To do this, also disable the Grid Output breaker as well as the Grid Output PSU's input while using the generator. This guarantees that the portable generator's power output only supplies the fusion core and gyrotron. <b>Do not modify the settings of the breaker or PSU of the Containment Grid, located in the tiny room on the right side of the reactor chamber.</b></li>
 <li>Fuel the generator, set power output to any value between 1 and 4, and turn it on. The maximum output level, 5, causes it to overheat much faster and we don't need that much power.</li>
@@ -90,13 +127,13 @@
 <p>You have now set up the INDRA for a deuterium-tritium reaction, which is the simplest power-positive reaction.
 </p><p>The power from the INDRA will not be fully utilized until you adjust the SMES. Make what upgrades you desire, but if nothing else at least make sure input and output are maximized.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="What_Does_Disaster_Look_Like">What Does Disaster Look Like</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="What_Does_Disaster_Look_Like">What Does Disaster Look Like</h3></div><div data-guides-section="What_Does_Disaster_Look_Like" data-section-label="What Does Disaster Look Like">
 <p>Failure of the fusion core's magnetic containment field results in all the plasma contained in the core to be released into the atmosphere. This can occur either due to instability reaching 100% or by an emergency override shutdown on the main console.
 </p><p>At temperatures below 720000K, nothing else will occur; the gas can be vented out the back (using the core vent blast door controls mentioned below), or else it will quickly destroy the core containment chamber and fill the reactor with superheated gas.
 </p><p>At temperatures above 720000K, the magnetic containment field failure will also result in a powerful electromagnetic pulse (EMP) effect, scaling with the current plasma temperature. At extremely high temperatures, this can potentially EMP the entire ship.
 </p><p>This should be avoided, as EMPing the entire ship can result in mass casualties and/or getting yelled at by the Captain, Chief Engineer, and anyone else who knows you did it.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Emergency_Shutdown_Procedures">Emergency Shutdown Procedures</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Emergency_Shutdown_Procedures">Emergency Shutdown Procedures</h3></div><div data-guides-section="Emergency_Shutdown_Procedures" data-section-label="Emergency Shutdown Procedures">
 <p>In the event that you need to shutdown the INDRA quickly follow these steps:
 </p>
 <ul><li>Set the gyrotron to maximum (sustainable) power and minimum firing delay.</li>
@@ -107,26 +144,26 @@
 <li>The shutdown command from the fusion core will require override when temperatures are above 1000K, but the reactor can be shut down semi-safely while below 720000K.</li>
 <li><b>Shutting down the reactor will cause the gases currently in the magnetic field to be dumped into the core's atmosphere at their current temperature. Ensure the core vent blast doors are opened before doing this; the controls are located at the back of the INDRA reactor room.</b></li>
 <li>It is far preferable to allow the core to reach temperatures below 5000K before shutting it down, as this will prevent any damage to the superstructure.</li></ul>
-<div class="mw-heading mw-heading1"><h1 id="Additional_Reactions">Additional Reactions</h1></div>
+</div><div class="mw-heading mw-heading1"><h1 id="Additional_Reactions">Additional Reactions</h1></div><div data-guides-section="Emergency_Shutdown_Procedures--2" data-section-label="Emergency Shutdown Procedures (2)">
 <p>The INDRA is not limited to hydrogen isotopes. There are a variety of fusion reactions that can be performed, with varying levels of danger and usefulness. While all reactor configurations rely on the initial 1:1 deuterium-tritium burn, many more primary power reactions are possible.
 </p><p><b>Your first and best resource for additional reactions is the in-game Fusion Codex app, available on Engineering PDAs and computer consoles.</b>
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Hydrogen_Burning">Hydrogen Burning</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Hydrogen_Burning">Hydrogen Burning</h3></div><div data-guides-section="Hydrogen_Burning" data-section-label="Hydrogen Burning">
 <p>Hydrogen only begins to fuse at 400000K, but is a powerful addition to a standard deut-trit mixture. Connecting a hydrogen can to the second available gas connector and enabling it after passing the 400000K plasma temperature mark will result in a marked jump in power.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Helium-3_Burning">Helium-3 Burning</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Helium-3_Burning">Helium-3 Burning</h3></div><div data-guides-section="Helium-3_Burning" data-section-label="Helium-3 Burning">
 <p>Helium-3 is a very expensive fusion fuel, highly sought after because not only does it produce massive amounts of power when fusing, but it also does so extremely cleanly. Deuterium-tritium fusion produces massive amounts of radiation, but Helium-3 produces almost none in comparison, and is also far more stable. It requires a temperature of at least 3.2 million K to start fusing. Trace amounts of Helium-3 are generated by other fusion chains, but this is highly inefficient to rely upon compared to a direct feed. The Horizon comes with a single Helium-3 can available at shift start.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Iron_Shot">Iron Shot</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Iron_Shot">Iron Shot</h3></div><div data-guides-section="Iron_Shot" data-section-label="Iron Shot">
 <p>Iron is a very useful reaction for the ship as a whole, but not so much the engineering department specifically. When inserting at least one hundred units of liquid iron (the kind you'd get from chemistry) or 5 iron ingots into the fuel compressor, you get an iron fuel rod, which can be inserted into the fuel injectors. Iron fuses with itself and creates instability spikes while generating lead, gold, silver, and platinum. Research and operations will be especially pleased to receive these, but there are two catches: one, iron only fuses above 2.8 million degrees. Two, every time it does, it will drastically cool the INDRA core (iron poisoning). Iron reactions are best paired with a Helium-3 burning to prevent it cooling down the core to uselessness. What's more, gold is an even stronger reactor poison than iron; failing to enable and configure the Kinetic Harvester to remove gold from the core can cause the reactor to quickly stall out. A clever engineer could also use this behavior to cool down a reactor that has gotten too hot.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Phoron_Shot">Phoron Shot</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Phoron_Shot">Phoron Shot</h3></div><div data-guides-section="Phoron_Shot" data-section-label="Phoron Shot">
 <p>The more dangerous little brother to the Iron reaction. With 5 phoron crystals, a phoron rod can be created that fuses with iron plasma above 4 million degrees. It generates osmium, borosilicate glass, and uranium. The first two are of dubious usefulness on the average shift, but research values uranium shipments highly. In exchange, phoron reactions spike instability quite high and saps core temperature much like iron reactions do. They can still be managed with a strong gyrotron even when being run with Helium-3 but have a little caution.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Other_Reactions">Other Reactions</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Other_Reactions">Other Reactions</h3></div><div data-guides-section="Other_Reactions" data-section-label="Other Reactions">
 <p>There are other reactants available, but they are either of dubious usefulness, incredibly difficult to acquire, actively harmful, or all three. Oxygen, for instance, spikes radiation to lethal levels while generating no power. Metallic hydrogen fusion is the only fusion chain that has a negative instability coefficient, making it hugely useful for stabilizing otherwise unmanageable mixtures. For the mad or the outright evil, certain forms of supermatter crystal may fit into the fuel compressor, and a single Supermatter Fuel Rod is stored in the Secure Technical Storage vault. A Chief Engineer sufficient deranged could authorize its use with a good plan in place; or a nefarious engineer might take it upon themselves to experiment. Just remember to ahelp to confirm before potentially blowing up reactors as an antagonist!
 </p>
-<hr>
+</div><hr/>
 <center>
 <div class="table-scroll"><table>
 <tbody><tr>
@@ -135,17 +172,17 @@
 <tr>
 <td><b>Head of Department</b>
 </td>
-<td><a href="../pages/chief-engineer-9fc064ed0285.html" title="Chief Engineer" rel="noopener noreferrer">Chief Engineer</a>
+<td><a href="../pages/chief-engineer-9fc064ed0285.html" rel="noopener noreferrer" title="Chief Engineer">Chief Engineer</a>
 </td></tr>
 <tr>
 <td><b>Personnel</b>
 </td>
-<td><a href="../pages/engineer-d93352a70395.html" title="Engineer" rel="noopener noreferrer">Engineer</a> - <a href="../pages/atmospheric-technician-b52fd0da3891.html" title="Atmospheric Technician" rel="noopener noreferrer">Atmospheric Technician</a>
+<td><a href="../pages/engineer-d93352a70395.html" rel="noopener noreferrer" title="Engineer">Engineer</a> - <a href="../pages/atmospheric-technician-b52fd0da3891.html" rel="noopener noreferrer" title="Atmospheric Technician">Atmospheric Technician</a>
 </td></tr>
 <tr>
 <td><b>Useful Guides</b>
 </td>
-<td><a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to the INDRA</a> - <a href="../pages/turbine-engine-4d3b04df79aa.html" title="Turbine Engine" rel="noopener noreferrer">Turbine Engine</a> - <a href="../pages/guide-to-thrusters-2b123a890d97.html" title="Guide to Thrusters" rel="noopener noreferrer">Guide to Thrusters</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/integrated-electronics-74964710d6db.html" title="Integrated Electronics" rel="noopener noreferrer">Integrated Electronics</a>
+<td><a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to the INDRA</a> - <a href="../pages/turbine-engine-4d3b04df79aa.html" rel="noopener noreferrer" title="Turbine Engine">Turbine Engine</a> - <a href="../pages/guide-to-thrusters-2b123a890d97.html" rel="noopener noreferrer" title="Guide to Thrusters">Guide to Thrusters</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/integrated-electronics-74964710d6db.html" rel="noopener noreferrer" title="Integrated Electronics">Integrated Electronics</a>
 </td></tr></tbody></table></div>
 </center>
 <center>
@@ -156,58 +193,54 @@
 <tr>
 <td><b>General</b>
 </td>
-<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" rel="noopener noreferrer" title="Getting Started">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" rel="noopener noreferrer" title="Combat">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">Guide to EVA</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Guide to Communication</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>
 </td></tr>
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">Guide to Paperwork</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" rel="noopener noreferrer" title="Guide to Command">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" rel="noopener noreferrer" title="Guide to Paperwork">Guide to Paperwork</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" rel="noopener noreferrer" title="Guide to Faxes">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Construction">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Advanced Construction">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" rel="noopener noreferrer" title="Hacking">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" rel="noopener noreferrer" title="Solars">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" rel="noopener noreferrer" title="Guide to Shields">Shields</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" title="Guide to Chemistry" rel="noopener noreferrer">Guide to Chemistry</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" rel="noopener noreferrer" title="Guide to Chemistry">Guide to Chemistry</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/guide-to-mining-738263bb8077.html" title="Guide to Mining" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html#Shuttle_Maintenance" title="Guide to Piloting" rel="noopener noreferrer">Guide to Shuttle Maintenance</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html#Operations" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a>
+<td><a href="../pages/guide-to-mining-738263bb8077.html" rel="noopener noreferrer" title="Guide to Mining">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html#Shuttle_Maintenance" rel="noopener noreferrer" title="Guide to Piloting">Guide to Shuttle Maintenance</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html#Operations" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a>
 </td></tr>
 <tr>
 <td><b>Civilian</b>
 </td>
-<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" rel="noopener noreferrer" title="Guide to Food">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" rel="noopener noreferrer" title="Guide to Drinks">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">Cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">Cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" rel="noopener noreferrer" title="Psionics">Guide to Psionics</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Ninja">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" rel="noopener noreferrer" title="Improvised Weapons">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>
 </td></tr></tbody></table></div>
 </center>
-
-
-
-
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/INDRA">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

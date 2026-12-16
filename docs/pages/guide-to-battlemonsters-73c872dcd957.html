@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Battlemonsters · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,9 +30,45 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Guide to Battlemonsters</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Battlemonsters">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Guide to Battlemonsters</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Battlemonsters">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
+    <section class="guides-editor" data-guides-page="guide-to-battlemonsters-73c872dcd957" data-guides-state="edits/guide-to-battlemonsters-73c872dcd957.json" data-guides-revision="02ab7c904db7b10190600a7d457d6192015b4b79928e6cc6419451319fbb02be" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
     <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Determining_Rules">Determining Rules</a></li><li><a href="#Sportsmanship_Rules">Sportsmanship Rules</a></li><li><a href="#Quick_Glossary">Quick Glossary</a></li><li><a href="#During_Your_Turn">During Your Turn</a></li><li><a href="#Actions">Actions</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en">
-<h2><span class="mw-headline" id="Determining_Rules">Determining Rules</span></h2>
+<h2><span class="mw-headline" id="Determining_Rules">Determining Rules</span></h2><div data-guides-section="Determining_Rules" data-section-label="Determining Rules">
 <p>The priority in which rules are enforced is the following order, from highest priority to lowest priority:
 </p>
 <ul><li><b>Rules agreed upon by both players BEFORE the game starts. If a rule is added, modified, or removed, then it is not an Official Battle Monsters Game.</b></li>
@@ -38,7 +76,7 @@
 <li><b>Rules enforced by this manual.</b></li></ul>
 <p>If in the event that two rules introduced by special effects contradict with each other, the card that was played last should receive priority unless stated otherwise by either cards.
 </p>
-<h2><span class="mw-headline" id="Sportsmanship_Rules">Sportsmanship Rules</span></h2>
+</div><h2><span class="mw-headline" id="Sportsmanship_Rules">Sportsmanship Rules</span></h2><div data-guides-section="Sportsmanship_Rules" data-section-label="Sportsmanship Rules">
 <p>No contact should be made with the other player or their cards. If illegal contact is made with the player or their cards, the offender is disqualified. Hand contact with your opponent's cards can only occur if a special effect or an additional rule is put into play, such as temporarily borrowing cards.
 Illegal Contact Includes, but is not limited to:
 </p>
@@ -56,7 +94,7 @@ Unfair Advantages Include, but is not limited to:
 <li><b>Unlicensed and/or unauthorized modification of cards.</b></li>
 <li><b>Manipulation of your opponent's physical well-being.</b></li>
 <li><b>Using unapproved technology. A list of approved technology can be found on the company website www.battlemonsters.bm.</b></li></ul>
-<h2><span class="mw-headline" id="Quick_Glossary">Quick Glossary</span></h2>
+</div><h2><span class="mw-headline" id="Quick_Glossary">Quick Glossary</span></h2><div data-guides-section="Quick_Glossary" data-section-label="Quick Glossary">
 <ul><li><b>Game, or Duel:</b></li></ul>
 <p>A game of Battle Monsters, where cards do battle with each other inside a field. The game is won when the opponent's lives reach 0, or if the opponent runs out of cards in their deck.
 </p>
@@ -183,24 +221,24 @@ See section "Summoning Cards" for more information.
 </p><p>Monster cards cannot be placed face down if they were placed face down before, unless stated otherwise by special effects.
 </p><p>Trap cards in this position are triggered when the conditions are met. They can be attacked by monsters.
 </p><p>Spell cards in this position are not applied until they are put face up. They can be attacked by monsters.
-</p><p><br>
+</p><p><br/>
 </p>
-<h2><span class="mw-headline" id="During_Your_Turn">During Your Turn</span></h2>
+</div><h2><span class="mw-headline" id="During_Your_Turn">During Your Turn</span></h2><div data-guides-section="During_Your_Turn" data-section-label="During Your Turn">
 <p>There are many actions and sub-actions you can perform during your turn. Actions refer to moves that take up your turn, and sub-actions refer to moves that do not. You're limited to only 1 action per round, and the number of sub-actions you can perform is based on each card.
 </p>
-<h3><span class="mw-headline" id="Actions">Actions</span></h3>
+</div><h3><span class="mw-headline" id="Actions">Actions</span></h3><div data-guides-section="Actions" data-section-label="Actions">
 <p>There are 3 actions you can perform; Draw Card, Discard Card, Skip. Performing one of these actions signals the opponent that you are finished your turn and you cannot perform an action until it is your turn again, or if a special effect says otherwise. You can perform sub-actions before perform an action, but NOT after.
 </p>
 <ul><li><b>Draw Card</b> - allows you to draw 1 card from your supply deck. Drawing cards triggered from special effects does not count towards ending your turn, unless otherwise specified.</li></ul>
 <ul><li><b>Discard Card</b> - allows you to discard 1 card from your hand to your graveyard. In most situations, you will never need to do this, as you're allowed to hold an unlimited number of cards. Special effects that involve the card being sent to the graveyard WILL NOT trigger.</li></ul>
 <ul><li><b>Skip</b> - allows you to skip drawing a card. Again, in most situations you will never need to do this, however players may be forced to skip a turn if they cannot draw any more cards.</li></ul>
-<h4><span class="mw-headline" id="Sub-Actions">Sub-Actions</span></h4>
+</div><h4><span class="mw-headline" id="Sub-Actions">Sub-Actions</span></h4><div data-guides-section="Sub-Actions" data-section-label="Sub-Actions">
 <p>	There are 4 sub-actions you can perform; Reveal, Attack, Switch Mode, and Summon Card. All sub-actions are limited to one per card. Note that sub-actions caused by special effects don't count towards the sub-action limit.
 </p>
 <ul><li><b>Reveal</b> - allows you to change a face down card to a face up card. Note that cards cannot be concealed again unless stated otherwise by a special effect.</li></ul>
 <ul><li><b>Attack</b> - allows you to attack with a card. Only monster cards can attack, and each monster card can attack only once per turn. Cards cannot attack on the turn they are summoned or revealed unless stated otherwise by a special effect.</li></ul>
 <ul><li><b>Switch Mode</b> - allows you to switch between attack and defense mode. Remember, you're only allowed to one sub-action per card which means you cannot attack with cards switched to attack mode until the next turn, and you cannot put cards in defense mode on the same turn they were revealed.</li></ul>
-<ul><li><b>Summon Card</b> - allows you to summon a card from your hand to the field. Cards can be summoned face down or face up, sideways or vertical, as outlined in "Summoning Cards". You're allowed to summon as many monsters to the field at once, and a card summon does not take up a sub-action for that card, meaning you can summon a card in defence mode, but then move it to attack mode.</li></ul></div></article></div></main>
+<ul><li><b>Summon Card</b> - allows you to summon a card from your hand to the field. Cards can be summoned face down or face up, sideways or vertical, as outlined in "Summoning Cards". You're allowed to summon as many monsters to the field at once, and a card summon does not take up a sub-action for that card, meaning you can summon a card in defence mode, but then move it to attack mode.</li></ul></div></div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Battlemonsters">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>
     <div class="credits"><p>Article by <a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Battlemonsters&amp;action=history">Aurora wiki contributors</a>. <a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Battlemonsters&amp;oldid=9729">Source revision 9729</a> · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Battlemonsters">Current article</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a> where indicated.</p><p>Formatting, navigation and presentation adapted for this mirror. Images load from their original sources. Individual media may carry separate terms.</p><p>Archived by <a href="https://archive.org/details/wiki-wiki.aurorastation.org-20250921">WikiTeam export</a> on 2025-09-21.</p></div></div>

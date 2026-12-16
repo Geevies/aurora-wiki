@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Wages and Pay · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,7 +30,43 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Guide to Wages and Pay</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Wages_and_Pay">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2026-04-22">2026-04-22</time>.</p></div>
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Guide to Wages and Pay</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Wages_and_Pay">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2026-04-22">2026-04-22</time>.</p></div>
+    <section class="guides-editor" data-guides-page="guide-to-wages-and-pay-9c4b440ef3af" data-guides-state="edits/guide-to-wages-and-pay-9c4b440ef3af.json" data-guides-revision="55b61ebd3316b5adf264d77b02412e834354c37eb2e28f6f48a80b828329a917" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
     <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Net_Income">Net Income</a></li><li><a href="#The_Stellar_Corporate_Conglomorate">The Stellar Corporate Conglomorate</a></li><li><a href="#Command">Command</a></li><li><a href="#Command_Support">Command Support</a></li><li><a href="#NanoTrasen">NanoTrasen</a></li><li><a href="#Command_Support_2">Command Support</a></li><li><a href="#Medical">Medical</a></li><li><a href="#Research">Research</a></li><li><a href="#Civilian_&amp;_Service">Civilian &amp; Service</a></li><li><a href="#Idris_Incorporated">Idris Incorporated</a></li><li><a href="#Command_Support_3">Command Support</a></li><li><a href="#Security">Security</a></li><li><a href="#Civilian_&amp;_Service_2">Civilian &amp; Service</a></li><li><a href="#Hephaestus_Industries">Hephaestus Industries</a></li><li><a href="#Command_Support_4">Command Support</a></li><li><a href="#Engineering">Engineering</a></li><li><a href="#Operations">Operations</a></li><li><a href="#Zavodskoi_Interstellar">Zavodskoi Interstellar</a></li><li><a href="#Command_Support_5">Command Support</a></li><li><a href="#Research_2">Research</a></li><li><a href="#Engineering_2">Engineering</a></li><li><a href="#Security_2">Security</a></li><li><a href="#Zeng-Hu_Pharmaceuticals">Zeng-Hu Pharmaceuticals</a></li><li><a href="#Command_Support_6">Command Support</a></li><li><a href="#Medical_2">Medical</a></li><li><a href="#Research_3">Research</a></li><li><a href="#Private_Military_Contracting_Group">Private Military Contracting Group</a></li><li><a href="#Command_Support_7">Command Support</a></li><li><a href="#Medical_3">Medical</a></li><li><a href="#Security_3">Security</a></li><li><a href="#Orion_Express">Orion Express</a></li><li><a href="#Command_Support_8">Command Support</a></li><li><a href="#Operations_2">Operations</a></li><li><a href="#Civilian_&amp;_Service_3">Civilian &amp; Service</a></li><li><a href="#Insurance">Insurance</a></li><li><a href="#No_Insurance">No Insurance</a></li><li><a href="#Basic_Insurance_Package">Basic Insurance Package</a></li><li><a href="#SCC_Contractor_Insurance_Package">SCC Contractor Insurance Package</a></li><li><a href="#Idris_Premium_Insurance_Package">Idris Premium Insurance Package</a></li><li><a href="#Housing_Aboard_the_Horizon">Housing Aboard the Horizon</a></li><li><a href="#Gross_Salaries_and_Wages">Gross Salaries and Wages</a></li><li><a href="#Command_2">Command</a></li><li><a href="#Command_Support_9">Command Support</a></li><li><a href="#Medical_4">Medical</a></li><li><a href="#Research_4">Research</a></li><li><a href="#Security_4">Security</a></li><li><a href="#Engineering_3">Engineering</a></li><li><a href="#Operations_3">Operations</a></li><li><a href="#Civilian_&amp;_Service_4">Civilian &amp; Service</a></li><li><a href="#Raw_Wants_and_Needs">Raw Wants and Needs</a></li><li><a href="#Food">Food</a></li><li><a href="#Insurance_2">Insurance</a></li><li><a href="#Clothing">Clothing</a></li><li><a href="#Utilities">Utilities</a></li><li><a href="#Medical_Care">Medical Care</a></li><li><a href="#Rent">Rent</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div class="mw-heading mw-heading1"><h1 id="The_Cost_of_Living">The Cost of Living</h1></div>
 <div class="table-scroll"><table class="mw-collapsible mw-collapsed">
 <tbody><tr>
@@ -36,13 +74,13 @@
 </th></tr>
 <tr>
 <td><span id="togglelink"></span>
-</td></tr></tbody></table></div>
+</td></tr></tbody></table></div><div data-guides-section="intro" data-section-label="Introduction">
 <p>In the 25th century, when megacorporations dominate the Orion Spur, living is not something one can do for free. While some can eke out a meager existence on frontier worlds where money is not needed to provide for oneself, in civilized space megacorporations squeeze everything they can out of the people, charging for as much as they can. This includes their own employees, and even on top-of-the-line ships, like the SCCV Horizon, very few things come for free to the people who work aboard.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Net_Income">Net Income</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Net_Income">Net Income</h2></div><div data-guides-section="Net_Income" data-section-label="Net Income">
 <p>The following is the amount characters generally take home, given their species, occupation, and corporation. <b>ALL ESSENTIAL EXPENSES, INCLUDING FOOD, INSURANCE, CLOTHING, UTILITIES, MEDICAL EXPENSES, TAXES AND RENT, ARE FACTORED INTO THIS. THIS IS BASICALLY THE ONLY SECTION THAT IS IMPORTANT TO PLAYERS.</b> The raw values can be found below this section if you wish to do the calculations yourself, however these values are still canon. What that practically means for players is that while they are free to adjust their individual characters' pay based on preference and character to account for things like hazard pay, bonuses, or similar; the end result of any adjustments should still fall within a reasonable range of the base wage per month regularly. There is an exception with positronics, all the values calculated are for self-owned/free positronics <b>only.</b> Nothing here applies to corporate owned or privately owned positronics.
 </p>
-<div class="toccolours mw-collapsible mw-collapsed">
+</div><div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading2"><h2 id="The_Stellar_Corporate_Conglomorate">The Stellar Corporate Conglomorate</h2></div>
 <p>Salaries and Wages for the SCC
 </p>
@@ -488,7 +526,7 @@
 </div></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading2"><h2 id="Private_Military_Contracting_Group">Private Military Contracting Group</h2></div>
-<p>Salaries and Wages for the PMCG. <b>NOTE:</b> Due to the disparate nature of the PMCG, pay fluctuates heavily based on which PMC a character is employed by. To get a general idea of what each PMC pays, please consult the <a href="../pages/private-military-contracting-group-ca2e3e83de8d.html" title="Private Military Contracting Group" rel="noopener noreferrer">Private Military Contracting Group</a> page.
+<p>Salaries and Wages for the PMCG. <b>NOTE:</b> Due to the disparate nature of the PMCG, pay fluctuates heavily based on which PMC a character is employed by. To get a general idea of what each PMC pays, please consult the <a href="../pages/private-military-contracting-group-ca2e3e83de8d.html" rel="noopener noreferrer" title="Private Military Contracting Group">Private Military Contracting Group</a> page.
 </p>
 <div class="mw-collapsible-content">
 <div class="mw-heading mw-heading3"><h3 id="Command_Support_7">Command Support</h3></div>
@@ -645,34 +683,34 @@
 </p><p><b>Positronic Chef/Cook:</b> Struggling, 338cr a month
 </p>
 </div></div>
-<div class="mw-heading mw-heading2"><h2 id="Insurance">Insurance</h2></div>
+<div class="mw-heading mw-heading2"><h2 id="Insurance">Insurance</h2></div><div data-guides-section="Insurance" data-section-label="Insurance">
 <p>While also brought up in wants and needs, Insurance varies by plan and needs further explanation. Not everyone gets free insurance from work. Injuries are only covered through insurance or if <b>they happen in the workplace, and can be proven NOT to have been caused by the negligence of the injuried employee.</b> The only exception to this is the captain, who has the Idris Premium Package for free on account of their station; they are also one of the <b>only two</b> occupations aboard the Horizon who get insurance for free, the other being Consular Officers. <b>However the cost of this is already factored into the Net-Income for each job shown above.</b>
 </p>
-<div class="mw-heading mw-heading3"><h3 id="No_Insurance">No Insurance</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="No_Insurance">No Insurance</h3></div><div data-guides-section="No_Insurance" data-section-label="No Insurance">
 <p>A costs-saver, especially for those indebted. Everything is out of pocket besides workplace accidents.
 </p><p>Price; Free.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Basic_Insurance_Package">Basic Insurance Package</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Basic_Insurance_Package">Basic Insurance Package</h3></div><div data-guides-section="Basic_Insurance_Package" data-section-label="Basic Insurance Package">
 <p>Covers only essential appointments and treatments or appointments and treatments for chronic conditions. It is the standard package for Operations, Service, Command Support, and all Interns.
 </p><p>Price; 585cr a month
 </p>
-<div class="mw-heading mw-heading3"><h3 id="SCC_Contractor_Insurance_Package">SCC Contractor Insurance Package</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="SCC_Contractor_Insurance_Package">SCC Contractor Insurance Package</h3></div><div data-guides-section="SCC_Contractor_Insurance_Package" data-section-label="SCC Contractor Insurance Package">
 <p>Only available to employees actively working aboard the Horizon, covers most appointments and treatments, fairly generous. It is the standard package for all non-intern occupations in Engineering, Security, Medical, and Research.
 </p><p>Price; 2025cr a month
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Idris_Premium_Insurance_Package">Idris Premium Insurance Package</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Idris_Premium_Insurance_Package">Idris Premium Insurance Package</h3></div><div data-guides-section="Idris_Premium_Insurance_Package" data-section-label="Idris Premium Insurance Package">
 <p>Where you're set insurance-wise, for all intents and purposes covers everything. It is the standard package used for calculations with Command, excepting the Captain who gets it for free.
 </p><p>Price; 5985cr a month
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Housing_Aboard_the_Horizon">Housing Aboard the Horizon</h2></div>
-<p>The <a class="mw-redirect" href="../pages/sccv-horizon-7a74578ecf91.html" title="Horizon" rel="noopener noreferrer">Horizon</a> offers a wide array of housing options for the crew, and the SCC assigns members of the Horizon's Crew a room aboard, something that cannot be turned down; however one can request a room change, up or down, though changing up is significantly easier. The SCC further collects rent from the Horizon's Crew in order to pay for the continual maintenance of the Horizon's Residential Deck, this rent tends to automatically be taken out of an employees paycheck. <b>This means every character has a room on the horizon and will pay rent. It's already factored in to Net Income.</b> More about the specifics of the Horizon's Housing can be read about <a href="../pages/sccv-horizon-7a74578ecf91.html" title="SCCV Horizon" rel="noopener noreferrer"> here.</a>
+</div><div class="mw-heading mw-heading2"><h2 id="Housing_Aboard_the_Horizon">Housing Aboard the Horizon</h2></div><div data-guides-section="Housing_Aboard_the_Horizon" data-section-label="Housing Aboard the Horizon">
+<p>The <a class="mw-redirect" href="../pages/sccv-horizon-7a74578ecf91.html" rel="noopener noreferrer" title="Horizon">Horizon</a> offers a wide array of housing options for the crew, and the SCC assigns members of the Horizon's Crew a room aboard, something that cannot be turned down; however one can request a room change, up or down, though changing up is significantly easier. The SCC further collects rent from the Horizon's Crew in order to pay for the continual maintenance of the Horizon's Residential Deck, this rent tends to automatically be taken out of an employees paycheck. <b>This means every character has a room on the horizon and will pay rent. It's already factored in to Net Income.</b> More about the specifics of the Horizon's Housing can be read about <a href="../pages/sccv-horizon-7a74578ecf91.html" rel="noopener noreferrer" title="SCCV Horizon"> here.</a>
 </p><p><b>Dormitories</b> are the second most common type of room, used by the lower rungs of the crew, and are incredibly cheap. Characters working in occupations that are above described as Middling, or Struggling likely have a Dormitory.
 </p><p><b>Cubicles</b> are the most common type of room aboard, resembling a studio apartment. Characters working in occupations that are above described as Alright likely have a Cubicle, though they are still affordable at a stretch to characters working in Middling Occupations.
 </p><p><b>Condominiums</b> are two room apartments aboard the Horizon, and significantly more expensive than either Cubicles or Dormitories. Characters working in occupations that are above described as Well Off or above tend to have Condominiums, though couples who are both described as alright, also often rent them.
 </p><p><b>Corapt and Family Corpats</b> are the biggest rooms the Horizon has on offer, and are insanely expensive to rent on a monthly basis. However even without the price tag, due to their size and limited number <b>only members of the Horizon Command Team, or Consular Officers are allowed to rent Corpats and Family Corpats.</b> Members of the Horizon Command team also receive some discounts on Family Corpats provided they have a family member aboard who is also employed on the Horizon.
 </p><p><b>END OF IMPORTANT STUFF, THE REST IS DOCUMENTATION OR RAW VALUES FOR THOSE WHO WANT THEM.</b>
 </p>
-<div class="mw-heading mw-heading1"><h1 id="General_Pay_Classes">General Pay Classes</h1></div>
+</div><div class="mw-heading mw-heading1"><h1 id="General_Pay_Classes">General Pay Classes</h1></div><div data-guides-section="Housing_Aboard_the_Horizon--2" data-section-label="Housing Aboard the Horizon (2)">
 <p>Struggling = 2925
 </p><p>Middling = 5850
 </p><p>Alright = 17550
@@ -681,7 +719,7 @@
 </p><p>Lavish = 52650
 </p><p>These are generalizations and aren't precise.
 </p>
-<div class="toccolours mw-collapsible mw-collapsed">
+</div><div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading2"><h2 id="Gross_Salaries_and_Wages">Gross Salaries and Wages</h2></div>
 <p>Salaries and wages are determined by the position an employee fulfils aboard the SCCV Horizon. After Taxes <b>I'm not doing the math for aliens and corporations, it makes this whole section way more complicated than it needs to be.</b>
 </p>
@@ -787,10 +825,10 @@
 </p><p>Cubicles: 3810cr a month
 </p><p>Condominium: 7429.5cr a month
 </p><p>Corpat: 11430cr a month
-</p><p><br>
+</p><p><br/>
 </p>
 </div></div>
-<div class="mw-heading mw-heading1"><h1 id="Back-end_Documentation">Back-end Documentation</h1></div>
+<div class="mw-heading mw-heading1"><h1 id="Back-end_Documentation">Back-end Documentation</h1></div><div data-guides-section="Housing_Aboard_the_Horizon--3" data-section-label="Housing Aboard the Horizon (3)">
 <p><b>THIS IS NOT IMPORTANT TO PLAYERS.</b>
 </p><p><b>DO NOT TOUCH ANY VALUES WITHOUT THE PERMISSION OF THE CURRENT LORE TEAM ADMINISTRATION.</b>
 </p><p>This page fundamentally works off the {{#expr: }} function of mediawiki, alongside magic words(assigned variables) and parsing functions(mediawiki pulling an expression from a different page then parsing it to use in math on this page). This is an issue with the wiki itself - parsing functions are incredibly irritating to work with and around, and it's not possible to define them(or any value) with magic words in mediawiki without creating a whole separate page for just that parsing function. Anything in brackets besides the expression itself is is a value the wiki is pulling from a completely separate page, so {{Tax}} means the wiki pulls the value on the Template:Tax page, or 0.15 to then use in the math; these pages can contain only raw numerical values or expressions that output only raw numerical values or it'll error.
@@ -812,10 +850,7 @@
 </p><p>Hope that explains everything! If more info is needed, here's all the documentation in the lore staff archive. <a class="external autonumber" href="https://forums.aurorastation.org/topic/21633-guide-to-wages-and-salary-calculations-documentation-and-digitized-notes/" rel="noopener noreferrer">[1]</a>
 </p><p><b>DO NOT TOUCH ANY VALUES WITHOUT THE PERMISSION OF THE CURRENT LORE TEAM ADMINISTRATION.</b>
 </p>
-
-
-
-</div></article></div></main>
+</div></div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Wages_and_Pay">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>
     <div class="credits"><p>Article by <a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Wages_and_Pay&amp;action=history">Aurora wiki contributors</a>. <a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Wages_and_Pay&amp;oldid=36740">Source revision 36740</a> · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Wages_and_Pay">Current article</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a> where indicated.</p><p>Formatting, navigation and presentation adapted for this mirror. Images load from their original sources. Individual media may carry separate terms.</p><p>Archived by <a href="https://commoncrawl.org/">Common Crawl</a> on 2026-04-22.</p></div></div>

@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Mining · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,15 +30,50 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Guide to Mining</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Mining">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-10-14">2025-10-14</time>.</p></div>
-    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Your_Base_of_Operations">Your Base of Operations</a></li><li><a href="#Important_Equipment">Important Equipment</a></li><li><a href="#EVA_Equipment">EVA Equipment</a></li><li><a href="#Other_Gear">Other Gear</a></li><li><a href="#The_Spark_(and_how_to_fly_it)">The Spark (and how to fly it)</a></li><li><a href="#Mining">Mining</a></li><li><a href="#Processing_your_goods">Processing your goods</a></li><li><a href="#Mining_Points_And_The_Mining_Vendor">Mining Points And The Mining Vendor</a></li><li><a href="#Mining_Vendor_Contents">Mining Vendor Contents</a></li><li><a href="#Furnace_101">Furnace 101</a></li><li><a href="#The_Ores">The Ores</a></li><li><a href="#The_Alloys">The Alloys</a></li><li><a href="#Upgrading_Your_Equipment">Upgrading Your Equipment</a></li><li><a href="#Shipping_the_Ores">Shipping the Ores</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><p>Mining is a job that can range from blandly safe to life-threateningly dangerous at the drop of a hat. Hazards can range from dangerous alien wildlife, to meteor belts, to roving bands of pirates out to steal your livelihood. Nevertheless, you are the Horizon's main source for precious materials, and in the wake of the phoron shortage, any hint of phoron you can unearth will gain the Operations account a hefty sum.
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Guide to Mining</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Mining">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-10-14">2025-10-14</time>.</p></div>
+    <section class="guides-editor" data-guides-page="guide-to-mining-738263bb8077" data-guides-state="edits/guide-to-mining-738263bb8077.json" data-guides-revision="bd271a26c5f2da4628ab906dc6f2e768eb26155cf253cd602d3165905f822704" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Your_Base_of_Operations">Your Base of Operations</a></li><li><a href="#Important_Equipment">Important Equipment</a></li><li><a href="#EVA_Equipment">EVA Equipment</a></li><li><a href="#Other_Gear">Other Gear</a></li><li><a href="#The_Spark_(and_how_to_fly_it)">The Spark (and how to fly it)</a></li><li><a href="#Mining">Mining</a></li><li><a href="#Processing_your_goods">Processing your goods</a></li><li><a href="#Mining_Points_And_The_Mining_Vendor">Mining Points And The Mining Vendor</a></li><li><a href="#Mining_Vendor_Contents">Mining Vendor Contents</a></li><li><a href="#Furnace_101">Furnace 101</a></li><li><a href="#The_Ores">The Ores</a></li><li><a href="#The_Alloys">The Alloys</a></li><li><a href="#Upgrading_Your_Equipment">Upgrading Your Equipment</a></li><li><a href="#Shipping_the_Ores">Shipping the Ores</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div data-guides-section="intro" data-section-label="Introduction"><p>Mining is a job that can range from blandly safe to life-threateningly dangerous at the drop of a hat. Hazards can range from dangerous alien wildlife, to meteor belts, to roving bands of pirates out to steal your livelihood. Nevertheless, you are the Horizon's main source for precious materials, and in the wake of the phoron shortage, any hint of phoron you can unearth will gain the Operations account a hefty sum.
 </p>
-
-<div class="mw-heading mw-heading2"><h2 id="Your_Base_of_Operations">Your Base of Operations</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Your_Base_of_Operations">Your Base of Operations</h2></div><div data-guides-section="Your_Base_of_Operations" data-section-label="Your Base of Operations">
 <p>This is the mining bay, your base of operations. It is located on deck one, just underneath the Operations Lobby. If you spawn in at roundstart, you'll start out in your locker room.
 </p>
-<figure class="mw-default-size mw-halign-right"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_bay.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="213" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/c/c8/Mining_bay.png/300px-Mining_bay.png" width="300"></a><figcaption>The mining bay of the SCCV Horizon.</figcaption></figure>
-<div class="mw-heading mw-heading3"><h3 id="Important_Equipment">Important Equipment</h3></div>
+</div><figure class="mw-default-size mw-halign-right"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_bay.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="213" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/c/c8/Mining_bay.png/300px-Mining_bay.png" width="300"/></a><figcaption>The mining bay of the SCCV Horizon.</figcaption></figure>
+<div class="mw-heading mw-heading3"><h3 id="Important_Equipment">Important Equipment</h3></div><div data-guides-section="Important_Equipment" data-section-label="Important Equipment">
 <p>Within the orange lockers, you will find some items to help you start out your shift. This basic gear will be your way to gain some mining points so that you can gain better, more efficient gear (more on that later). Below is a list of the gear found in the lockers.
 </p>
 <ul><li><b>Global positioning unit (GPS):</b> A tool for tracking your position, and having others track your position, in case of emergency. To interact with it, click on the GPS while it is in your hand.</li>
@@ -48,7 +85,7 @@
 <li><b>Mining Satchel:</b> Clicking on a tile with this bag will pick up all the ore on said tile into the bag for quick storage. While you're holding it in a hand, you can also walk over a tile and it automatically picks up ore for you. You can also store it on your belt!</li>
 <li><b>Analyzer:</b> Click on this to get a reading of the atmosphere of your chosen mining site.</li>
 <li><b>Machete:</b> Found in the Spark. Useful for defense from hostile xenofauna.</li></ul>
-<div class="mw-heading mw-heading4"><h4 id="Kinetic_Accelerators">Kinetic Accelerators</h4></div>
+</div><div class="mw-heading mw-heading4"><h4 id="Kinetic_Accelerators">Kinetic Accelerators</h4></div><div data-guides-section="Kinetic_Accelerators" data-section-label="Kinetic Accelerators">
 <p>The Kinetic Accelerator (KA for short) is a handheld device that clears out rock and hostile wildlife in a 3x3 tile radius. KAs are heavily customizable, though not all combinations of parts result in a functional KA.
 </p><p>Each KA is made from three or more parts: The frame, a power cell, a power converter, and optionally, an upgrade chip.
 </p><p>Miners are issued a standard KA (stored in their lockers). Upgrade parts may be found in the warehouse, bought from the mining vendors, and sometimes bought from merchants.
@@ -63,7 +100,7 @@
 </p><p>The best way to deal with space carp and other nasties using a KA is to let go of your ore box, turn around, and RUN in the other direction. The critter will follow you, and as long as there is at least one space between you, your KA will fire when you click on it, hopefully hitting the critter. You can also bash enemies in melee range, but this is not preferable unless you cannot run.
 </p><p>KAs can also be used to pop open locked crates and destroy walls. It usually takes multiple blasts.
 </p>
-<div class="mw-heading mw-heading5"><h5 id="Building_Your_KA">Building Your KA</h5></div>
+</div><div class="mw-heading mw-heading5"><h5 id="Building_Your_KA">Building Your KA</h5></div><div data-guides-section="Building_Your_KA" data-section-label="Building Your KA">
 <p>Each KA has various attributes, determined by your choice of parts:
 </p>
 <ul><li><b>KA Size</b> is determined by the frame size. Normal-sized frames can be stored in a standard backpack; Large frames won't fit into your backpack but can still be fired one-handed; Huge frames must be fired two-handed. All frames must be held two-handed to charge the cells.</li>
@@ -93,7 +130,7 @@ Make sure:
 <li>If you are using an Ultra Heavy frame, make sure you are Unathi-sized or bigger.</li>
 <li>If you are using a Recoil Reloader chip, make sure your Recoil is at least 1.</li>
 <li>If your KA requires phoron, uranium, or hydrogen fuel, make sure it is fueled.</li></ul>
-<div class="mw-heading mw-heading5"><h5 id="KA_Frames">KA Frames</h5></div>
+</div><div class="mw-heading mw-heading5"><h5 id="KA_Frames">KA Frames</h5></div>
 <div class="mw-collapsible-content">
 <div class="table-scroll"><table class="sortable">
 <tbody><tr>
@@ -116,7 +153,7 @@ Make sure:
 <th>Notes
 </th></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Frame01.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/f/f0/Frame01.PNG" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Frame01.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/f/f0/Frame01.PNG" width="64"/></a></span>
 </td>
 <td><b>Compact</b>
 </td>
@@ -135,7 +172,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Frame02.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/ae/Frame02.PNG" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Frame02.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/ae/Frame02.PNG" width="64"/></a></span>
 </td>
 <td><b>Light</b>
 </td>
@@ -154,7 +191,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Frame03.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/a5/Frame03.PNG" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Frame03.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/a5/Frame03.PNG" width="64"/></a></span>
 </td>
 <td><b>Medium</b>
 </td>
@@ -173,7 +210,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Frame04.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/6b/Frame04.PNG" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Frame04.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/6b/Frame04.PNG" width="64"/></a></span>
 </td>
 <td><b>Heavy</b>
 </td>
@@ -192,7 +229,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Frame05.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/4/45/Frame05.PNG" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Frame05.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/4/45/Frame05.PNG" width="64"/></a></span>
 </td>
 <td><b>Tactical</b>
 </td>
@@ -211,7 +248,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Frame_cyborg.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/94/Frame_cyborg.PNG" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Frame_cyborg.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/94/Frame_cyborg.PNG" width="64"/></a></span>
 </td>
 <td><b>Cyborg</b>
 </td>
@@ -230,7 +267,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:FrameA.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/1/16/FrameA.PNG" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:FrameA.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/1/16/FrameA.PNG" width="64"/></a></span>
 </td>
 <td><b>Vented</b>
 </td>
@@ -249,7 +286,7 @@ Make sure:
 <td>AOE max 3x3
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:FrameB.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/1/13/FrameB.PNG" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:FrameB.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/1/13/FrameB.PNG" width="64"/></a></span>
 </td>
 <td><b>Ultra Heavy</b>
 </td>
@@ -268,7 +305,7 @@ Make sure:
 <td>If you are smaller than an Unathi (size &lt;10), you can fire it, but it will fly out of your hands and damage your hand.
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:FrameC.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/93/FrameC.PNG" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:FrameC.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/93/FrameC.PNG" width="64"/></a></span>
 </td>
 <td><b>Vaurca</b>
 </td>
@@ -287,7 +324,7 @@ Make sure:
 <td>Cannot be wielded by non-Vaurca.
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:FrameD.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/dc/FrameD.PNG" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:FrameD.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/dc/FrameD.PNG" width="64"/></a></span>
 </td>
 <td><b>Burst Fire</b>
 </td>
@@ -306,7 +343,7 @@ Make sure:
 <td>Burst Fire 3
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:FrameE.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/f/f6/FrameE.PNG" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:FrameE.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/f/f6/FrameE.PNG" width="64"/></a></span>
 </td>
 <td><b>Large</b>
 </td>
@@ -325,7 +362,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:FrameF.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/df/FrameF.PNG" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:FrameF.PNG" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/df/FrameF.PNG" width="64"/></a></span>
 </td>
 <td><b>Long</b>
 </td>
@@ -373,7 +410,7 @@ Make sure:
 <th>Notes
 </th></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell01.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/4/49/Cell01.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell01.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/4/49/Cell01.png" width="64"/></a></span>
 </td>
 <td><b>Pump Recharging</b>
 </td>
@@ -398,7 +435,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell02.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/d5/Cell02.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell02.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/d5/Cell02.png" width="64"/></a></span>
 </td>
 <td><b>Advanced Pump Recharging</b>
 </td>
@@ -423,7 +460,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell03.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/2/27/Cell03.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell03.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/2/27/Cell03.png" width="64"/></a></span>
 </td>
 <td><b>Kinetic Charging</b>
 </td>
@@ -448,7 +485,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell04.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/9a/Cell04.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell04.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/9a/Cell04.png" width="64"/></a></span>
 </td>
 <td><b>Uranium Charging</b>
 </td>
@@ -473,7 +510,7 @@ Make sure:
 <td>Recharges itself slowly
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell05.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/b1/Cell05.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell05.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/b1/Cell05.png" width="64"/></a></span>
 </td>
 <td><b>Recoil Reloader</b>
 </td>
@@ -498,7 +535,7 @@ Make sure:
 <td>No upgrade chip; must have a recoil of 1 or more
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell_cyborg.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/5/50/Cell_cyborg.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell_cyborg.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/5/50/Cell_cyborg.png" width="64"/></a></span>
 </td>
 <td><b>Cyborg</b>
 </td>
@@ -523,7 +560,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell_illegal.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/2/2f/Cell_illegal.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell_illegal.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/2/2f/Cell_illegal.png" width="64"/></a></span>
 </td>
 <td><b>Pump Action</b>
 </td>
@@ -548,7 +585,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell_burst.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/1/16/Cell_burst.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell_burst.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/1/16/Cell_burst.png" width="64"/></a></span>
 </td>
 <td><b>Inertial Charging</b>
 </td>
@@ -573,7 +610,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell_phoronloader.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/37/Cell_phoronloader.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell_phoronloader.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/37/Cell_phoronloader.png" width="64"/></a></span>
 </td>
 <td><b>Phoron Loading</b>
 </td>
@@ -598,7 +635,7 @@ Make sure:
 <td>Uses phoron as fuel, 100 charge per sheet
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell_uraniumloader.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/61/Cell_uraniumloader.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell_uraniumloader.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/61/Cell_uraniumloader.png" width="64"/></a></span>
 </td>
 <td><b>Uranium Loading</b>
 </td>
@@ -623,7 +660,7 @@ Make sure:
 <td>Uses uranium as fuel, 75 charge per sheet
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell_hydrogenloader.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/be/Cell_hydrogenloader.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell_hydrogenloader.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/be/Cell_hydrogenloader.png" width="64"/></a></span>
 </td>
 <td><b>Hydrogen Loading</b>
 </td>
@@ -672,7 +709,7 @@ Make sure:
 <th>Notes
 </th></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel01.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/96/Barrel01.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel01.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/96/Barrel01.png" width="64"/></a></span>
 </td>
 <td><b>Standard</b>
 </td>
@@ -691,7 +728,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel02.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/66/Barrel02.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel02.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/66/Barrel02.png" width="64"/></a></span>
 </td>
 <td><b>Professional</b>
 </td>
@@ -710,7 +747,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel03.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/0/00/Barrel03.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel03.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/0/00/Barrel03.png" width="64"/></a></span>
 </td>
 <td><b>Meteor</b>
 </td>
@@ -729,7 +766,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel04.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/2/2a/Barrel04.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel04.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/2/2a/Barrel04.png" width="64"/></a></span>
 </td>
 <td><b>Planet</b>
 </td>
@@ -748,7 +785,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel05.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/a0/Barrel05.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel05.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/a0/Barrel05.png" width="64"/></a></span>
 </td>
 <td><b>Experimental</b>
 </td>
@@ -767,7 +804,7 @@ Make sure:
 <td>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel_laser.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/b0/Barrel_laser.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel_laser.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/b0/Barrel_laser.png" width="64"/></a></span>
 </td>
 <td><b>Laser</b>
 </td>
@@ -786,7 +823,7 @@ Make sure:
 <td>Does laser damage
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel02_alt.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/c/c1/Barrel02_alt.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel02_alt.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/c/c1/Barrel02_alt.png" width="64"/></a></span>
 </td>
 <td><b>Rapid</b>
 </td>
@@ -805,7 +842,7 @@ Make sure:
 <td>AOE max 3x3
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel_phoron.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/e/ed/Barrel_phoron.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel_phoron.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/e/ed/Barrel_phoron.png" width="64"/></a></span>
 </td>
 <td><b>Phoron</b>
 </td>
@@ -824,7 +861,7 @@ Make sure:
 <td>Cannot use upgrade chip
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel_supermatter.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/a6/Barrel_supermatter.png" width="64"></a></span>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Barrel_supermatter.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/a6/Barrel_supermatter.png" width="64"/></a></span>
 </td>
 <td><b>Supermatter</b>
 </td>
@@ -843,10 +880,10 @@ Make sure:
 <td>Cannot use upgrade chip
 </td></tr>
 </tbody></table></div>
-</div>
-<p><br>
+</div><div data-guides-section="KA_Power_Converters" data-section-label="KA Power Converters">
+<p><br/>
 </p>
-<div class="mw-heading mw-heading5"><h5 id="KA_Upgrade_Chips">KA Upgrade Chips</h5></div>
+</div><div class="mw-heading mw-heading5"><h5 id="KA_Upgrade_Chips">KA Upgrade Chips</h5></div>
 <div class="mw-collapsible-content">
 <div class="table-scroll"><table class="sortable">
 <tbody><tr>
@@ -1022,25 +1059,25 @@ Make sure:
 </td></tr>
 </tbody></table></div>
 </div>
-<div class="mw-heading mw-heading3"><h3 id="EVA_Equipment">EVA Equipment</h3></div>
+<div class="mw-heading mw-heading3"><h3 id="EVA_Equipment">EVA Equipment</h3></div><div data-guides-section="EVA_Equipment" data-section-label="EVA Equipment">
 <p>Inside your locker room, you will find a rack with voidsuits, helmets, and magboots. Naturally, these are very important to be wearing if you are mining in space or on a planet with a hostile environment; even if the air is breathable, you'll want protection against inhaling rock dust. Begin by gathering up your helmet, suit, and magboots; if you're a human, you can attach the helmet and boots to the voidsuit by clicking on the suit while holding the equipment.
 </p><p>If you're a different species, you need to put the voidsuit and helmet (unattached to each other) in a suit cycler, then set it to your race. After cycling the suit, attach everything to the voidsuit.
 </p><p>Next, move to the tank storage unit and deposit an oxygen tank. Fill it at an oxygen canister, then attach the oxygen tank to your voidsuit.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Other_Gear">Other Gear</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Other_Gear">Other Gear</h3></div><div data-guides-section="Other_Gear" data-section-label="Other Gear">
 <ul><li><b>Ore boxes:</b> The boxes that will hold all of your ore while you mine. Can be dragged around behind you easily, and comfortably loaded on the front of the Spark (but remember that the front of the Spark is in a vacuum while you're on the Horizon). They work most efficiently with ore satchels; pick up the ore with the satchel and click on the ore box with the satchel in-hand to transfer all of its contents into the box. When you've returned from your mining trip, they can be placed against the unloading machine. This will deposit its contents on the conveyor belt to the ore smelter.</li>
 <li><b>Portable suit cooling units:</b> Used by IPCs to prevent overheating within voidsuits and hardsuits. Xion Industrial and Hephaestus G2 IPCs can wear suit coolers on their backs and do not require a suit. Other IPC types, however, require a suit as well as a cooler in the suit storage slot.</li>
 <li><b>Mechanical toolbox:</b> A toolbox containing a standard set of tools. Useful for adding and removing power cells and modules to hardsuits, and for working with mining drills.</li>
 <li><b>Mobile ladder:</b> A ladder that can be placed either below an open space (allowing the user to travel up a level) or on an open space (allowing the user to travel down a level). However, most away sites have only one Z-level.</li>
 <li><b>Hoist kit:</b> A deployable and collapsible hoist that can be used to raise or lower objects between levels. To use the hoist kit, first click and drag the object to the clamp using your mouse. Next, click on the green frame of the hoist kit; this will give a message stating that you reverse the direction. Clicking the green frame again will raise or lower the clamp and thus, the object attached (though an object does not need to be attached for the hoist to raise/lower). To detach an object from the hoist, drag the clamp to an empty tile adjacent to the hoist that is not blocked. If there is nowhere to unclamp to, you can click and drag the hoist to your own tile.</li></ul>
-<div class="mw-heading mw-heading2"><h2 id="The_Spark_(and_how_to_fly_it)"><span id="The_Spark_.28and_how_to_fly_it.29"></span>The Spark (and how to fly it)</h2></div>
-<p><i>See also: <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a></i>
+</div><div class="mw-heading mw-heading2"><h2 id="The_Spark_(and_how_to_fly_it)"><span id="The_Spark_.28and_how_to_fly_it.29"></span>The Spark (and how to fly it)</h2></div><div data-guides-section="The_Spark_(and_how_to_fly_it)" data-section-label="The Spark (and how to fly it)">
+<p><i>See also: <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a></i>
 </p><p><b>Important: Don't walk into the doors by the Spark marked with "Vacuum" unless you're wearing a voidsuit. As the sign implies, there's no pressure, and you'll pop your lungs.</b>
 </p><p>The SCCV Spark is the mining shuttle of the SCCV Horizon. Equipped with a functional sensor suite and two gas thrusters, it is very self-sufficient. Piloting it properly means you don't need to wait for the Horizon to ferry you to every away site--but be careful; the Spark has no shields and is vulnerable to hazards. To prepare for flying, grab the CO2 canister and attach it to the port inside the Spark with a wrench; then set the pumps (installed in the floor of the Spark) to transfer gas and fuel to the thrusters.
 </p><p>The Spark will probably need an extra tank of fuel to move across the map in any great capacity. It's also a good idea to just have one in case of emergencies. To refill your CO2 canister, use a wrench on your canister and drag it over to the Fuel Bay, which is just to the right of the Spark's hangar, beside the Intrepid. Open up the glass door, attach the canister to the rightmost connector, and turn on the pump. After a few minutes, you should have a decent amount of CO2 in the canister (roughly 5,000 kPa). If there's already a canister there, just grab it and swap them out.
 </p><p>The Horizon will usually spawn next to an asteroid, planet, or other away site that you can mine freely. However, there may come a time when there's no away sites in range, and you have to actually pilot the ship. Finding these sites can be painful without the help of a <b>sensor readout</b>; these spawn at every communication console a few minutes into the round, and will list which away sites are in the sector. They will point to the radial direction that the away site is in; this means if a lush exoplanet is bearing 0 degrees, it's directly north of the Horizon's starting position.
 </p>
-<figure class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Radial_bearings.webp" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="296" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/a/ab/Radial_bearings.webp/300px-Radial_bearings.webp.png" width="300"></a><figcaption>A reference for the bearings used on the overmap.</figcaption></figure>
+</div><figure class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Radial_bearings.webp" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="296" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/a/ab/Radial_bearings.webp/300px-Radial_bearings.webp.png" width="300"/></a><figcaption>A reference for the bearings used on the overmap.</figcaption></figure><div data-guides-section="The_Spark_(and_how_to_fly_it)--2" data-section-label="The Spark (and how to fly it) (2)">
 <p>While the Guide to Piloting will help with all the fine details, a new miner should remember the following:
 </p>
 <ul><li><b>DON'T USE AUTOPILOT.</b> It will take you on the straightest path to your destination possible-- through every hazard, with no regard for fuel.</li>
@@ -1048,16 +1085,16 @@ Make sure:
 <li><b>Set your engine thrusters to a value less than 100%.</b> You can set the thrust percentage by clicking on the engine control console. You really don't need any more than 70-80%, and it means you'll conserve fuel.</li>
 <li><b>Your sensors don't activate immediately.</b> You don't have to fly at the speed of molasses to make sure you don't bang up the shuttle, but if you're new to piloting, it's best to take it slow so you know what's in front of you.</li>
 <li><b>Inertia is a harsh mistress.</b> In space, an object in motion stays in motion; you need to apply a reverse burn (or press <code>■</code> on the center of your flight controls) to properly stop the Spark. Unlike on land, there's no friction to slow you down.</li></ul>
-<div class="mw-heading mw-heading5"><h5 id="In_case_of_emergency...">In case of emergency...</h5></div>
+</div><div class="mw-heading mw-heading5"><h5 id="In_case_of_emergency...">In case of emergency...</h5></div><div data-guides-section="In_case_of_emergency..." data-section-label="In case of emergency...">
 <ul><li><b>You drifted into an electrical storm and lost power!</b> Eject your ID, walk over to the Spark APC, and swipe your ID through the APC. This will unlock the APC, and allow you to control it. Turn all the options (Lighting, equipment, and environment) to AUTO. Now, go over to the power storage unit and turn it back on. This should give you the power to get the hell out of dodge.</li>
 <li><b>You're dying of something!</b> Use the NanoMed in the Spark to vend bandages to bandage any bleeding. Vend an inaprovaline injector to stabilize you. If you're in pain, vend a Perconol pill. If you can't breathe, vend a blue low oxygenation pouch. The oxygen locker also has Pneumalin autoinhalers.</li>
 <li><b>You're lost on the surface of a planet/asteroid!</b> Take out your GPS (you did bring your GPS, right?), open up the interface, and find the SPARK on the drop-down menu. Click on the button next to it labelled Compass. Marvel as you are now able to see the direction the Spark is in.</li>
 <li><b>Something's chasing you!</b> Shoot it with a kinetic accelerator, you big baby. A full blast from a kinetic accelerator can take out a space carp in one hit; sharks, reavers, and eels are a little tougher.</li></ul>
-<div class="mw-heading mw-heading2"><h2 id="Mining">Mining</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Mining">Mining</h2></div><div data-guides-section="Mining" data-section-label="Mining">
 <p>Once you've actually touched down on an away site, it's time to cycle out of the Spark and start hunting for those ore veins.
 </p><p>Click on the internal access button next to the airlock to open it, and be sure to turn on your oxygen tank (on the right side of the screen) before you cycle. At the top left of your screen, you can turn on your helmet light by clicking the button that looks like your helmet. Grab your ore box and get to exploring for ore! If you're not specifically trying to produce steel (coal and hematite) or plasteel (coal, hematite, and platinum), prioritize high-value ores like silver, gold, diamond, and platinum. You can set your ore detector to highlight these veins.
 </p>
-<div class="mw-heading mw-heading5"><h5 id="Safe_kinetic_accelerator_use">Safe kinetic accelerator use</h5></div>
+</div><div class="mw-heading mw-heading5"><h5 id="Safe_kinetic_accelerator_use">Safe kinetic accelerator use</h5></div><div data-guides-section="Safe_kinetic_accelerator_use" data-section-label="Safe kinetic accelerator use">
 <p>Though you could use a pickaxe or drill, the kinetic accelerator is the fastest and simplest way to clear an area of rocks. Using a kinetic accelerator is simple:
 </p>
 <ol><li>Hold the kinetic accelerator in both hands by clicking on it while you have an empty hand highlighted.</li>
@@ -1065,7 +1102,7 @@ Make sure:
 <li>Click on an area in front of you to fire the accelerator. The area is 3 tiles by 3 tiles if you're using a default one.</li></ol>
 <p>It's best to stand at least a tile away from any rock you want to clear with your KA; catching yourself in your own KA blast can be a quick and easy way to hurt yourself. In the worst case scenario, you can even break your own bones or rupture an artery with it. The KA has rudimentary safety features and may refuse to fire if you try to target something that's too close... but you can easily hit yourself if the blast hits something between you and your target.
 </p>
-<div class="mw-heading mw-heading5"><h5 id="Defending_yourself_(and_your_feet)"><span id="Defending_yourself_.28and_your_feet.29"></span>Defending yourself (and your feet)</h5></div>
+</div><div class="mw-heading mw-heading5"><h5 id="Defending_yourself_(and_your_feet)"><span id="Defending_yourself_.28and_your_feet.29"></span>Defending yourself (and your feet)</h5></div><div data-guides-section="Defending_yourself_(and_your_feet)" data-section-label="Defending yourself (and your feet)">
 <p>During your time on your exoplanet of choice, you and your partner are bound to encounter a variety of creatures, some that are hostile to anything that happens to be within their line of sight. While the creatures you may encounter may vary and come in many forms, follow these tips to ensure you can protect yourself in case you happen to encounter one. Be sure to:
 </p>
 <ul><li><b>Be wary of your surroundings</b>, especially in large, open areas. Scout the area a bit with your PKA pumped and ready before you let your guard down. Creatures may come from seemingly out of nowhere and interrupt your progress.</li>
@@ -1077,13 +1114,13 @@ Make sure:
 <li><b>Know basic first aid.</b> Your character is a miner, not a medic, but most miners know how to use an autoinjector, take a pill, and apply a bandage. Some may know how to read a hand-held health scanner and do CPR. If your buddy comes back to the Spark bleeding, help them stop the bleeding. There is a small first-aid vendor in the Spark with color-coded packages meant for non-professionals to use. Get the appropriate package and use everything in it, and you may buy your partner some time.</li></ul>
 <p>It is common for mining accidents to happen. By learning from each mistake you make, you can do better the next time you mine. If you do happen to survive and get enough ore, you’re ready to make a return trip to the Horizon and process your earnings.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Processing_your_goods">Processing your goods</h3></div>
-<p>First and foremost, set up the smelter; see Furnace 101 below. Assuming you've collected your ore, you're going to want to transfer it to the smelting belt on the far right of the mining bay. To do this, either dump the ore in front of the unloading machine <span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Unloader.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/2f/Unloader.gif" width="32"></a></span> and it will start to move the items onto the belt. Assuming you set the smelter correctly and it is turned on, you should see materials go in as ore and come out as sheets and bars corresponding to the type of ore put in. After smelting, compressing or alloying, the materials will now follow the belt round to the stacking machine, which will stack the materials. The stacking machine can be controlled via the console on the wall below it <span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Miningconsole.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/6/6f/Miningconsole.gif" width="32"></a></span>. This will allow you to place the materials in a crate for cargo to ship to whoever needs them.
+</div><div class="mw-heading mw-heading3"><h3 id="Processing_your_goods">Processing your goods</h3></div><div data-guides-section="Processing_your_goods" data-section-label="Processing your goods">
+<p>First and foremost, set up the smelter; see Furnace 101 below. Assuming you've collected your ore, you're going to want to transfer it to the smelting belt on the far right of the mining bay. To do this, either dump the ore in front of the unloading machine <span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Unloader.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/2f/Unloader.gif" width="32"/></a></span> and it will start to move the items onto the belt. Assuming you set the smelter correctly and it is turned on, you should see materials go in as ore and come out as sheets and bars corresponding to the type of ore put in. After smelting, compressing or alloying, the materials will now follow the belt round to the stacking machine, which will stack the materials. The stacking machine can be controlled via the console on the wall below it <span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Miningconsole.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/6/6f/Miningconsole.gif" width="32"/></a></span>. This will allow you to place the materials in a crate for cargo to ship to whoever needs them.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Mining_Points_And_The_Mining_Vendor">Mining Points And The Mining Vendor</h3></div>
-<p>As materials pass through the smelter, points begin to rack up on the ore processing console <span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Miningconsole.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/6/6f/Miningconsole.gif" width="32"></a></span>. "Claim points" to register the points to your ID. Points can be cashed in at the mining equipment vendor <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:MinerEquip.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/b/b1/MinerEquip.png" width="32"></a></span> to purchase new tools and devices to aid your mining.
+</div><div class="mw-heading mw-heading3"><h3 id="Mining_Points_And_The_Mining_Vendor">Mining Points And The Mining Vendor</h3></div><div data-guides-section="Mining_Points_And_The_Mining_Vendor" data-section-label="Mining Points And The Mining Vendor">
+<p>As materials pass through the smelter, points begin to rack up on the ore processing console <span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Miningconsole.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/6/6f/Miningconsole.gif" width="32"/></a></span>. "Claim points" to register the points to your ID. Points can be cashed in at the mining equipment vendor <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:MinerEquip.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/b/b1/MinerEquip.png" width="32"/></a></span> to purchase new tools and devices to aid your mining.
 </p>
-<div class="toccolours mw-collapsible">
+</div><div class="toccolours mw-collapsible">
 <center>
 <div class="mw-heading mw-heading3"><h3 id="Mining_Vendor_Contents">Mining Vendor Contents</h3></div>
 </center>
@@ -1099,7 +1136,7 @@ Make sure:
 <th>Description
 </th></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Liquidfood.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/7/77/Liquidfood.png/50px-Liquidfood.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Liquidfood.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/7/77/Liquidfood.png/50px-Liquidfood.png" width="50"/></a></span>
 </th>
 <th>LiquidFood Ration
 </th>
@@ -1108,7 +1145,7 @@ Make sure:
 <td>Lunch! Comes in various flavors. Contains 10u nutriment and 3u iron.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Rolled_poster.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/9d/Rolled_poster.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Rolled_poster.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/9d/Rolled_poster.png" width="50"/></a></span>
 </th>
 <th>Rolled-up Poster
 </th>
@@ -1117,7 +1154,7 @@ Make sure:
 <td>A poster that you could put up somewhere. Collect them all!
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pinpointer.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/1/16/Pinpointer.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pinpointer.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/1/16/Pinpointer.png" width="50"/></a></span>
 </th>
 <th>Scanner Pad
 </th>
@@ -1126,7 +1163,7 @@ Make sure:
 <td>Points to the nearest ore deposit. Green means close, blue means quite close, red means far away.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Redflag.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/f/ff/Redflag.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Redflag.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/f/ff/Redflag.png" width="50"/></a></span>
 </th>
 <th>25 Red Beacons
 </th>
@@ -1135,7 +1172,7 @@ Make sure:
 <td>Can be placed. Could be used for marking a route on the asteroid.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Greenflag.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/b/be/Greenflag.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Greenflag.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/b/be/Greenflag.png" width="50"/></a></span>
 </th>
 <th>25 Green Beacons
 </th>
@@ -1144,7 +1181,7 @@ Make sure:
 <td>Can be placed. Could be used for marking a route on the asteroid.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Yellowflag.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/2/2b/Yellowflag.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Yellowflag.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/2/2b/Yellowflag.png" width="50"/></a></span>
 </th>
 <th>25 Yellow Beacons
 </th>
@@ -1153,7 +1190,7 @@ Make sure:
 <td>Can be placed. Could be used for marking a route on the asteroid.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Purpleflag.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/3/3f/Purpleflag.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Purpleflag.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/3/3f/Purpleflag.png" width="50"/></a></span>
 </th>
 <th>25 Purple Beacons
 </th>
@@ -1162,7 +1199,7 @@ Make sure:
 <td>Can be placed. Could be used for marking a route on the asteroid.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Satchel.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/4c/Satchel.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Satchel.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/4c/Satchel.png" width="50"/></a></span>
 </th>
 <th>Mining Satchel
 </th>
@@ -1171,7 +1208,7 @@ Make sure:
 <td>Can pick up large amounts of ore with just one click. Can also transfer said ore to an ore box or drop it all.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pizzabox.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/49/Pizzabox.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pizzabox.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/49/Pizzabox.png" width="50"/></a></span>
 </th>
 <th>Pizza Box
 </th>
@@ -1180,7 +1217,7 @@ Make sure:
 <td>Contains 1 meat pizza.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Lantern.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/f/f5/Lantern.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Lantern.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/f/f5/Lantern.png" width="50"/></a></span>
 </th>
 <th>Lantern
 </th>
@@ -1189,7 +1226,7 @@ Make sure:
 <td>Light source: Shines light around you with a radius that extends behind you, unlike your voiduit's lights. Good for keeping an eye out for enemies.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Shovel.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/7/77/Shovel.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Shovel.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/7/77/Shovel.png" width="50"/></a></span>
 </th>
 <th>Shovel
 </th>
@@ -1198,7 +1235,7 @@ Make sure:
 <td>For digging holes in the sand.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pickaxe.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/b/b7/Pickaxe.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pickaxe.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/b/b7/Pickaxe.png" width="50"/></a></span>
 </th>
 <th>Pickaxe
 </th>
@@ -1207,7 +1244,7 @@ Make sure:
 <td>Used for breaking down rocks and gaining the treasures within.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Compressed_matter_cartridge.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/b/ba/Compressed_matter_cartridge.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Compressed_matter_cartridge.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/b/ba/Compressed_matter_cartridge.png" width="50"/></a></span>
 </th>
 <th>Compressed  Matter Cartridge
 </th>
@@ -1216,7 +1253,7 @@ Make sure:
 <td>Refills for the RFD.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ka_E.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="27" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/6/66/Ka_E.png/50px-Ka_E.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ka_E.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="27" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/6/66/Ka_E.png/50px-Ka_E.png" width="50"/></a></span>
 </th>
 <th>Class E Kinetic Accelerator
 </th>
@@ -1225,7 +1262,7 @@ Make sure:
 <td>Components: Compact frame, pump-recharging power cell, standard power converter, and upgrade chip - focusing.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:OreCrate.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/97/OreCrate.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:OreCrate.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/97/OreCrate.png" width="50"/></a></span>
 </th>
 <th>Ore Box
 </th>
@@ -1234,7 +1271,7 @@ Make sure:
 <td>A huge, heavy box for storing large amounts of ore. When ordered through the equipment vendor, it is delivered via cargo shuttle.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Inf_box.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/c/ca/Inf_box.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Inf_box.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/c/ca/Inf_box.png" width="50"/></a></span>
 </th>
 <th>Emergency Floodlight Kit
 </th>
@@ -1243,7 +1280,7 @@ Make sure:
 <td>A kit that can be assembled for a long range light source. Delivered via cargo shuttle.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cigar2off.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/b/bd/Cigar2off.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cigar2off.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/b/bd/Cigar2off.png" width="50"/></a></span>
 </th>
 <th>Premium Havanian Cigar
 </th>
@@ -1252,7 +1289,7 @@ Make sure:
 <td>A cigar.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Plastic_explosive.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/6a/Plastic_explosive.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Plastic_explosive.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/6a/Plastic_explosive.png" width="50"/></a></span>
 </th>
 <th>Seismic Charge
 </th>
@@ -1261,7 +1298,7 @@ Make sure:
 <td>A plantable explosive that delivers a low-medium intensity explosion for the purpose of shattering rock.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mobile_ladder.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/40/Mobile_ladder.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mobile_ladder.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/40/Mobile_ladder.png" width="50"/></a></span>
 </th>
 <th>Mobile Ladder
 </th>
@@ -1270,7 +1307,7 @@ Make sure:
 <td>Deployable ladder used to move between z-levels.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Hoist_case.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/c/c5/Hoist_case.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Hoist_case.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/c/c5/Hoist_case.png" width="50"/></a></span>
 </th>
 <th>Hoist Kit
 </th>
@@ -1279,7 +1316,7 @@ Make sure:
 <td>Used to lift things. Will deploy in the direction you're facing.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Miningdrill.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/e/e5/Miningdrill.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Miningdrill.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/e/e5/Miningdrill.png" width="50"/></a></span>
 </th>
 <th>Mining Drill
 </th>
@@ -1288,7 +1325,7 @@ Make sure:
 <td>A drill that is faster than the pickaxe.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Forensic0old.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/d/de/Forensic0old.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Forensic0old.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/d/de/Forensic0old.png" width="50"/></a></span>
 </th>
 <th>Deep Ore Scanner
 </th>
@@ -1297,7 +1334,7 @@ Make sure:
 <td>Scans for mineral deposits within the ground.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Magboots.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/3/3d/Magboots.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Magboots.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/3/3d/Magboots.png" width="50"/></a></span>
 </th>
 <th>Magboots
 </th>
@@ -1306,7 +1343,7 @@ Make sure:
 <td>Can stop you from falling down open spaces
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:KA_D.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="26" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/b/b1/KA_D.png/50px-KA_D.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:KA_D.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="26" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/b/b1/KA_D.png/50px-KA_D.png" width="50"/></a></span>
 </th>
 <th>Class D Kinetic Accelerator
 </th>
@@ -1315,7 +1352,7 @@ Make sure:
 <td>Light frame, professional power converter, advanced pump recharging cell, upgrade chip - fire delay increase.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Chisel.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/2/2b/Chisel.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Chisel.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/2/2b/Chisel.png" width="50"/></a></span>
 </th>
 <th>Auto-chisel
 </th>
@@ -1324,7 +1361,7 @@ Make sure:
 <td>Use this on unmined rock to create a sculpture.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Jetpack.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/0/07/Jetpack.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Jetpack.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/0/07/Jetpack.png" width="50"/></a></span>
 </th>
 <th>Jetpack
 </th>
@@ -1333,7 +1370,7 @@ Make sure:
 <td>Allows traversal up, down and across open spaces. Note that you must activate the jetpack and the stabilizers for it to work. It should also be placed on your back.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mainboard.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/8/8b/Mainboard.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mainboard.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/8/8b/Mainboard.png" width="50"/></a></span>
 </th>
 <th>Minebot Drill Upgrade
 </th>
@@ -1342,7 +1379,7 @@ Make sure:
 <td>Allows you to upgrade the mining drill on a Mining Drone
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_brace.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="75" loading="lazy" src="https://wiki.aurorastation.org/images/d/dd/Mining_brace.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_brace.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="75" loading="lazy" src="https://wiki.aurorastation.org/images/d/dd/Mining_brace.png" width="50"/></a></span>
 </th>
 <th>Mining Drill Brace
 </th>
@@ -1351,7 +1388,7 @@ Make sure:
 <td>A large brace that is part of the Industrial Drill Assembly. Delivered by cargo shuttle.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Data1.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/d/de/Data1.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Data1.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/d/de/Data1.png" width="50"/></a></span>
 </th>
 <th>Mining Points Card
 </th>
@@ -1360,7 +1397,7 @@ Make sure:
 <td>Gives you a card loaded with 500 points. Can be used to give points to other miners.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Explorer.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/c/ca/Explorer.png/50px-Explorer.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Explorer.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/c/ca/Explorer.png/50px-Explorer.png" width="50"/></a></span>
 </th>
 <th>Explorer's Belt
 </th>
@@ -1369,7 +1406,7 @@ Make sure:
 <td>A belt that can hold multiple items, usually items to do with mining.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Subspace_amplifier.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/7/7f/Subspace_amplifier.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Subspace_amplifier.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/7/7f/Subspace_amplifier.png" width="50"/></a></span>
 </th>
 <th>Warp Extraction Beacon Signaller
 </th>
@@ -1378,7 +1415,7 @@ Make sure:
 <td>A beacon that is used along with the item warp pack to transport non-living matter. Extremely useful; see Warp Packs for more information.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Fulton.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/d/d0/Fulton.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Fulton.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/d/d0/Fulton.png" width="50"/></a></span>
 </th>
 <th>Warp Extraction Pack
 </th>
@@ -1387,7 +1424,7 @@ Make sure:
 <td>A pack that is used along with the item warp beacon to transport non-living matter. Attach this to your mining satchel, attach a beacon to your ore box, and your satchel will automatically empty into the ore box, wherever it is--even if you leave it on the shuttle or back on the ship.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mainboard.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/8/8b/Mainboard.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mainboard.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/8/8b/Mainboard.png" width="50"/></a></span>
 </th>
 <th>Minebot Chassis Upgrade
 </th>
@@ -1396,7 +1433,7 @@ Make sure:
 <td>Increases the max health of a mining drone.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Rfd.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/3/3f/Rfd.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Rfd.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/3/3f/Rfd.png" width="50"/></a></span>
 </th>
 <th>Rapid Fabrication Device M-Class
 </th>
@@ -1405,7 +1442,7 @@ Make sure:
 <td>A RFT modified to deploy mine tracks
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Traumafirstaid.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/91/Traumafirstaid.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Traumafirstaid.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/91/Traumafirstaid.png" width="50"/></a></span>
 </th>
 <th>Trauma First-aid kit
 </th>
@@ -1414,7 +1451,7 @@ Make sure:
 <td>Contains four emergency trauma pouches.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Magneto.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/5/5e/Magneto.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Magneto.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/5/5e/Magneto.png" width="50"/></a></span>
 </th>
 <th>Ore magnet
 </th>
@@ -1423,7 +1460,7 @@ Make sure:
 <td>Teleports nearby ore to your location.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_Cart.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/0/0f/Mining_Cart.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_Cart.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/0/0f/Mining_Cart.png" width="50"/></a></span>
 </th>
 <th>Mine-cart
 </th>
@@ -1432,7 +1469,7 @@ Make sure:
 <td>A trolley that attaches to the Mining Engine. Delivered by cargo shuttle.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Resonator.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/93/Resonator.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Resonator.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/93/Resonator.png" width="50"/></a></span>
 </th>
 <th>Resonator
 </th>
@@ -1441,7 +1478,7 @@ Make sure:
 <td>A handheld device used for shattering rock.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Jaunter.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/e/e2/Jaunter.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Jaunter.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/e/e2/Jaunter.png" width="50"/></a></span>
 </th>
 <th>Wormhole Jaunter
 </th>
@@ -1450,7 +1487,7 @@ Make sure:
 <td>A single-use, short-range teleportation device.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Industrial_rig.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/c/cb/Industrial_rig.png/50px-Industrial_rig.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Industrial_rig.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/c/cb/Industrial_rig.png/50px-Industrial_rig.png" width="50"/></a></span>
 </th>
 <th>Industrial Suit Control Module
 </th>
@@ -1459,7 +1496,7 @@ Make sure:
 <td>Mining hardsuit.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Inf_box.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/c/ca/Inf_box.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Inf_box.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/c/ca/Inf_box.png" width="50"/></a></span>
 </th>
 <th>Mass Driver Kit
 </th>
@@ -1468,7 +1505,7 @@ Make sure:
 <td>A device that can "throw" objects and even people. Use with care.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_Drone.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/2/2c/Mining_Drone.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_Drone.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/2/2c/Mining_Drone.png" width="50"/></a></span>
 </th>
 <th>Autonomous Mining Drone
 </th>
@@ -1477,7 +1514,7 @@ Make sure:
 <td>A nifty little drone that mines for you.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_Engine.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/2/2c/Mining_Engine.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_Engine.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/2/2c/Mining_Engine.png" width="50"/></a></span>
 </th>
 <th>Mine Cart Engine
 </th>
@@ -1486,7 +1523,7 @@ Make sure:
 <td>The main mine-cart engine. Good for cross-asteroid transportation. Delivered by cargo shuttle.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mainboard.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/8/8b/Mainboard.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mainboard.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/8/8b/Mainboard.png" width="50"/></a></span>
 </th>
 <th>Minebot Kinetic Accelerator Upgrade
 </th>
@@ -1495,7 +1532,7 @@ Make sure:
 <td>Increases the efficiency of the Drone KA.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Supermagneto.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/a/a3/Supermagneto.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Supermagneto.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/a/a3/Supermagneto.png" width="50"/></a></span>
 </th>
 <th>Ore Summoner
 </th>
@@ -1504,7 +1541,7 @@ Make sure:
 <td>Teleports any ore you can see onto your tile instantly. Does not work between levels.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Lazarus.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/46/Lazarus.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Lazarus.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/46/Lazarus.png" width="50"/></a></span>
 </th>
 <th>Lazarus Injector
 </th>
@@ -1513,7 +1550,7 @@ Make sure:
 <td>Resuscitates simple animals when injected.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell_rack.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/64/Cell_rack.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Cell_rack.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/64/Cell_rack.png" width="50"/></a></span>
 </th>
 <th>Power Cell Backpack
 </th>
@@ -1522,7 +1559,7 @@ Make sure:
 <td>A specially designed power cell rack backpack. Includes an interior holographic display that shows held cells' charge.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_drill.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="75" loading="lazy" src="https://wiki.aurorastation.org/images/0/08/Mining_drill.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_drill.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="75" loading="lazy" src="https://wiki.aurorastation.org/images/0/08/Mining_drill.png" width="50"/></a></span>
 </th>
 <th>Mining Drill Head
 </th>
@@ -1531,7 +1568,7 @@ Make sure:
 <td>A large, automatic drill that digs for ore deposits underground. Must be attached to two drill braces to work. Delivered by cargo shuttle.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Resonatoru.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/e/e7/Resonatoru.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Resonatoru.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/e/e7/Resonatoru.png" width="50"/></a></span>
 </th>
 <th>Upgraded Resonator
 </th>
@@ -1540,7 +1577,7 @@ Make sure:
 <td>An upgraded version of the Resonator.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Dpickaxe.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/4e/Dpickaxe.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Dpickaxe.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/4e/Dpickaxe.png" width="50"/></a></span>
 </th>
 <th>Diamond Pickaxe
 </th>
@@ -1549,7 +1586,7 @@ Make sure:
 <td>Pickaxe with a diamond pick head.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Thermaldrill.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/f/f8/Thermaldrill.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Thermaldrill.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/f/f8/Thermaldrill.png" width="50"/></a></span>
 </th>
 <th>Thermal Drill
 </th>
@@ -1558,7 +1595,7 @@ Make sure:
 <td>A large drill that fires 2, 4 or 6 second bursts of laser-based projectiles to mine rock quickly.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Drillpointer.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/5/57/Drillpointer.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Drillpointer.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/5/57/Drillpointer.png" width="50"/></a></span>
 </th>
 <th>Minecart Train Dropper
 </th>
@@ -1567,7 +1604,7 @@ Make sure:
 <td>A device used to paint a target, which will then drop a minecart train from orbit.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Drillpointer.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/5/57/Drillpointer.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Drillpointer.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/5/57/Drillpointer.png" width="50"/></a></span>
 </th>
 <th>Drill Dropper
 </th>
@@ -1576,7 +1613,7 @@ Make sure:
 <td>A device used to paint a target, which will then drop a drill from orbit.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Drillpointer.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/5/57/Drillpointer.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Drillpointer.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/5/57/Drillpointer.png" width="50"/></a></span>
 </th>
 <th>Mecha Dropper
 </th>
@@ -1585,11 +1622,11 @@ Make sure:
 <td>-
 </td></tr></tbody></table></div>
 </div></div>
-<div class="mw-heading mw-heading2"><h2 id="Furnace_101">Furnace 101</h2></div>
-<p>The furnace <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Furnace.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/9f/Furnace.gif" width="32"></a></span> can be loaded via the unloading machine <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Unloader.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/2f/Unloader.gif" width="32"></a></span> and must be turned on via the ore redemption console <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Miningconsole.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/6/6f/Miningconsole.gif" width="32"></a></span> infront of it. It is also configured from here. You can produce multiple products at once, but smelting or compressing something that has no corresponding product will produce useless slag and the system will dock your mining points by three times the value of the ore!
+<div class="mw-heading mw-heading2"><h2 id="Furnace_101">Furnace 101</h2></div><div data-guides-section="Furnace_101" data-section-label="Furnace 101">
+<p>The furnace <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Furnace.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/9f/Furnace.gif" width="32"/></a></span> can be loaded via the unloading machine <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Unloader.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/2f/Unloader.gif" width="32"/></a></span> and must be turned on via the ore redemption console <span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Miningconsole.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/6/6f/Miningconsole.gif" width="32"/></a></span> infront of it. It is also configured from here. You can produce multiple products at once, but smelting or compressing something that has no corresponding product will produce useless slag and the system will dock your mining points by three times the value of the ore!
 </p><p>Smelting creates one product per piece of ore; compressing creates one product per two pieces; alloying creates one product for each set of ore. Mining points are the same no matter which way the ore is processed, as long as it does not create slag.
 </p>
-<figure class="mw-halign-center"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:SmelterExample.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="239" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/2/29/SmelterExample.png/200px-SmelterExample.png" width="200"></a><figcaption>an example of a working setup for the smelter.</figcaption></figure>
+</div><figure class="mw-halign-center"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:SmelterExample.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="239" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/2/29/SmelterExample.png/200px-SmelterExample.png" width="200"/></a><figcaption>an example of a working setup for the smelter.</figcaption></figure>
 <center>
 <div class="mw-heading mw-heading3"><h3 id="The_Ores">The Ores</h3></div>
 <div class="table-scroll"><table>
@@ -1607,89 +1644,89 @@ Make sure:
 <th>Mining Points
 </th></tr>
 <tr>
-<th>Sand<br><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_glass.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/9e/Ore_glass.png" width="50"></a></span>
+<th>Sand<br/><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_glass.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/9e/Ore_glass.png" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Minefloor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/e/e9/Minefloor.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Minefloor.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/e/e9/Minefloor.png" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-glass.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/8/85/Sheet-glass.png" width="50"></a></span><br>Glass
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-glass.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/8/85/Sheet-glass.png" width="50"/></a></span><br/>Glass
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-sandstone.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/62/Sheet-sandstone.png" width="50"></a></span><br>Sandstone
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-sandstone.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/62/Sheet-sandstone.png" width="50"/></a></span><br/>Sandstone
 </th>
 <td>For making glass. Sandstone can be ground up for acetone and silicon as a chemical reagent, or used to build soil for planting.
 </td>
 <td>1
 </td></tr>
 <tr>
-<th>Raw Carbon<br><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Coalore.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/f/fb/Coalore.png" width="50"></a></span>
+<th>Raw Carbon<br/><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Coalore.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/f/fb/Coalore.png" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_coal.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/69/Mining_coal.gif" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_coal.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/69/Mining_coal.gif" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-plastic.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/3/3c/Sheet-plastic.png" width="50"></a></span><br>Plastic
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-plastic.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/3/3c/Sheet-plastic.png" width="50"/></a></span><br/>Plastic
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-graphite.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/a/aa/Sheet-graphite.png" width="50"></a></span><br>Graphite
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-graphite.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/a/aa/Sheet-graphite.png" width="50"/></a></span><br/>Graphite
 </th>
 <td>Steelmaking and plastics.
 </td>
 <td>2
 </td></tr>
 <tr>
-<th>Hematite<br><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_iron.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/1/1d/Ore_iron.png" width="50"></a></span>
+<th>Hematite<br/><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_iron.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/1/1d/Ore_iron.png" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_iron.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/62/Mining_iron.gif" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_iron.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/62/Mining_iron.gif" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-iron.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/95/Sheet-iron.png" width="50"></a></span><br>Iron
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-iron.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/95/Sheet-iron.png" width="50"/></a></span><br/>Iron
 </th>
 <th>None
 </th>
-<td>Alloyed for steel. Iron bars can be ground up for iron as a chemical reagent, or used in the <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA</a> for nucleosynthesis of rarer materials.
+<td>Alloyed for steel. Iron bars can be ground up for iron as a chemical reagent, or used in the <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">INDRA</a> for nucleosynthesis of rarer materials.
 </td>
 <td>4
 </td></tr>
 <tr>
-<th>Bauxite<br><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_bauxite.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/d/d4/Ore_bauxite.png" width="50"></a></span>
+<th>Bauxite<br/><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_bauxite.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/d/d4/Ore_bauxite.png" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_bauxite.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/5/57/Mining_bauxite.gif" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_bauxite.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/5/57/Mining_bauxite.gif" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-aluminium.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/7/70/Sheet-aluminium.png" width="50"></a></span><br>Aluminium
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-aluminium.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/7/70/Sheet-aluminium.png" width="50"/></a></span><br/>Aluminium
 </th>
 <th>None
 </th>
-<td>Used for various recipes in the autolathe. Aluminium is required by <a href="../pages/machinist-57c1cdb9d5e8.html" title="Machinist" rel="noopener noreferrer">machinists</a> for manufacturing <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">light exosuits</a> and <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">most hardsuits</a>.
+<td>Used for various recipes in the autolathe. Aluminium is required by <a href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Machinist">machinists</a> for manufacturing <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">light exosuits</a> and <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">most hardsuits</a>.
 </td>
 <td>5
 </td></tr>
 <tr>
-<th>Galena<br><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_galena.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/7/7c/Ore_galena.png" width="50"></a></span>
+<th>Galena<br/><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_galena.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/7/7c/Ore_galena.png" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_galena.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/c/c3/Mining_galena.gif" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_galena.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/c/c3/Mining_galena.gif" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-lead.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/c/c7/Sheet-lead.png" width="50"></a></span><br>Lead
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-lead.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/c/c7/Sheet-lead.png" width="50"/></a></span><br/>Lead
 </th>
 <th>None
 </th>
-<td>Used to make bullets in the autolathe. Lead is required by <a href="../pages/machinist-57c1cdb9d5e8.html" title="Machinist" rel="noopener noreferrer">machinists</a> for manufacturing <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">hardsuits</a>
+<td>Used to make bullets in the autolathe. Lead is required by <a href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Machinist">machinists</a> for manufacturing <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">hardsuits</a>
 </td>
 <td>10
 </td></tr>
 <tr>
-<th>Platinum<br><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_platinum.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/4d/Ore_platinum.png" width="50"></a></span>
+<th>Platinum<br/><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_platinum.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/4d/Ore_platinum.png" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_platinum.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/6a/Mining_platinum.gif" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_platinum.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/6a/Mining_platinum.gif" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-adamantine.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/a/a3/Sheet-adamantine.png" width="50"></a></span><br>Platinum
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-adamantine.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/a/a3/Sheet-adamantine.png" width="50"/></a></span><br/>Platinum
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-osmium.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Sheet-osmium.png" width="50"></a></span><br>Osmium
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-osmium.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/92/Sheet-osmium.png" width="50"/></a></span><br/>Osmium
 </th>
 <td>Alloyed into plasteel.
 </td>
 <td>15
 </td></tr>
 <tr>
-<th>Native Silver Ore<br><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_silver.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/1/15/Ore_silver.png" width="50"></a></span>
+<th>Native Silver Ore<br/><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_silver.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/1/15/Ore_silver.png" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_silver.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/1/11/Mining_silver.gif" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_silver.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/1/11/Mining_silver.gif" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-silver.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/5/5e/Sheet-silver.png" width="50"></a></span><br>Silver
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-silver.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/5/5e/Sheet-silver.png" width="50"/></a></span><br/>Silver
 </th>
 <th>None
 </th>
@@ -1698,11 +1735,11 @@ Make sure:
 <td>20
 </td></tr>
 <tr>
-<th>Pitchblende<br><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_uranium.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Ore_uranium.png" width="50"></a></span>
+<th>Pitchblende<br/><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_uranium.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/c/c0/Ore_uranium.png" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_pitchblende.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/8/8e/Mining_pitchblende.gif" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_pitchblende.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/8/8e/Mining_pitchblende.gif" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-uranium.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/95/Sheet-uranium.png" width="50"></a></span><br>Uranium
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-uranium.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/95/Sheet-uranium.png" width="50"/></a></span><br/>Uranium
 </th>
 <th>None
 </th>
@@ -1711,24 +1748,24 @@ Make sure:
 <td>25
 </td></tr>
 <tr>
-<th>Hydrogen<br><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_hydrogen.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/e/e3/Ore_hydrogen.png" width="50"></a></span>
+<th>Hydrogen<br/><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_hydrogen.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/e/e3/Ore_hydrogen.png" width="50"/></a></span>
 </th>
 <th>Mining Drill
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-tritium.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/f/fa/Sheet-tritium.png" width="50"></a></span><br>Tritium
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-tritium.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/f/fa/Sheet-tritium.png" width="50"/></a></span><br/>Tritium
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-metalhydrogen.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/1/10/Sheet-metalhydrogen.png" width="50"></a></span><br>Metallic Hydrogen
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-metalhydrogen.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/1/10/Sheet-metalhydrogen.png" width="50"/></a></span><br/>Metallic Hydrogen
 </th>
 <td>For making tritium fuel or metallic hydrogen for R&amp;D.
 </td>
 <td>30
 </td></tr>
 <tr>
-<th>Native Gold Ore<br><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_gold.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/9b/Ore_gold.png" width="50"></a></span>
+<th>Native Gold Ore<br/><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_gold.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/9/9b/Ore_gold.png" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_gold.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/d/de/Mining_gold.gif" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_gold.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/d/de/Mining_gold.gif" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-gold.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/1/12/Sheet-gold.png" width="50"></a></span><br>Gold
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-gold.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/1/12/Sheet-gold.png" width="50"/></a></span><br/>Gold
 </th>
 <th>None
 </th>
@@ -1737,26 +1774,26 @@ Make sure:
 <td>30
 </td></tr>
 <tr>
-<th>Phoron Crystals<br><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_phoron.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/a/a6/Ore_phoron.png" width="50"></a></span>
+<th>Phoron Crystals<br/><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_phoron.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/a/a6/Ore_phoron.png" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_phoron.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/a/a8/Mining_phoron.gif" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_phoron.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/a/a8/Mining_phoron.gif" width="50"/></a></span>
 </th>
 <th>None
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-phoron.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/2/25/Sheet-phoron.png" width="50"></a></span><br>Solid Phoron
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sheet-phoron.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/2/25/Sheet-phoron.png" width="50"/></a></span><br/>Solid Phoron
 </th>
 <td>Can be ground for phoron as a reagent.
 </td>
 <td>30
 </td></tr>
 <tr>
-<th>Diamonds<br><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_diamond.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/40/Ore_diamond.png" width="50"></a></span>
+<th>Diamonds<br/><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ore_diamond.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/4/40/Ore_diamond.png" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_diamond.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/8/8a/Mining_diamond.gif" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Mining_diamond.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/8/8a/Mining_diamond.gif" width="50"/></a></span>
 </th>
 <th>None
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Diamonddone.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Diamonddone.png" width="50"></a></span><br>Diamond
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Diamonddone.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Diamonddone.png" width="50"/></a></span><br/>Diamond
 </th>
 <td>Mech parts and research.
 </td>
@@ -1775,52 +1812,52 @@ Make sure:
 <th>Uses
 </th></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ironore.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/61/Ironore.png" width="50"></a></span> <span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Coalore.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/f/fb/Coalore.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ironore.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/61/Ironore.png" width="50"/></a></span> <span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Coalore.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/f/fb/Coalore.png" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Metal.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/e/e1/Metal.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Metal.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/e/e1/Metal.png" width="50"/></a></span>
 </th>
 <td>Steel
 </td>
 <td>For use in all kinds of tasks around the ship.
 </td></tr>
 <tr>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ironore.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/61/Ironore.png" width="50"></a></span> <span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Coalore.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/f/fb/Coalore.png" width="50"></a></span> <span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Platinumore.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/a/a4/Platinumore.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ironore.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/6/61/Ironore.png" width="50"/></a></span> <span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Coalore.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/f/fb/Coalore.png" width="50"/></a></span> <span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Platinumore.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/a/a4/Platinumore.png" width="50"/></a></span>
 </th>
-<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Metal_r.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/d/dd/Metal_r.png" width="50"></a></span>
+<th><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Metal_r.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="50" loading="lazy" src="https://wiki.aurorastation.org/images/d/dd/Metal_r.png" width="50"/></a></span>
 </th>
 <td>Plasteel
 </td>
-<td>An alloy of hematite, platinum and coal, for reinforced tables and reinforced walls. It is also required for <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">combat mechs and security hardsuits</a>.
+<td>An alloy of hematite, platinum and coal, for reinforced tables and reinforced walls. It is also required for <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">combat mechs and security hardsuits</a>.
 </td></tr>
 </tbody></table></div>
 </center>
 <div class="mw-heading mw-heading2"><h2 id="Upgrading_Your_Equipment">Upgrading Your Equipment</h2></div>
-<div class="mw-heading mw-heading4"><h4 id="Kinetic_Accelerators_2">Kinetic Accelerators</h4></div>
+<div class="mw-heading mw-heading4"><h4 id="Kinetic_Accelerators_2">Kinetic Accelerators</h4></div><div data-guides-section="Kinetic_Accelerators_2" data-section-label="Kinetic Accelerators">
 <p>For the futuristic space miner. Kinetic accelerators can be modified, upgraded, and altered to a miner's preference, but they require a frame, a focusing chip, and a power converter. To take apart a kinetic accelerator, you need to use a wrench on it.
 </p><p>At the start of the round, you can use the coin that spawns in your hand on the mining vendor to get one upgraded part for your kinetic accelerator.
 </p>
-<div class="mw-heading mw-heading4"><h4 id="Item_warp_packs_&amp;_Warp_Beacons"><span id="Item_warp_packs_.26_Warp_Beacons"></span>Item warp packs &amp; Warp Beacons</h4></div>
+</div><div class="mw-heading mw-heading4"><h4 id="Item_warp_packs_&amp;_Warp_Beacons"><span id="Item_warp_packs_.26_Warp_Beacons"></span>Item warp packs &amp; Warp Beacons</h4></div><div data-guides-section="Item_warp_packs_&amp;_Warp_Beacons" data-section-label="Item warp packs &amp; Warp Beacons">
 <p>Possibly one of the most useful upgrades you can buy for a relatively small amount of mining points. A warp beacon can be attached to your ore box by clicking on the box with the beacon in hand, and the warp pack can be attached to your mining satchel. Tap the modified mining satchel to the modified ore box, and you should get a message that your warp pack and beacon are linked. From now on, any ore that you pick up with the satchel will be deposited directly into the ore box; this means you can leave the ore box next to the unloader while you mine.
 </p>
-<div class="mw-heading mw-heading4"><h4 id="Pickaxes">Pickaxes</h4></div>
-<p>These come in different forms and flavors. The material usually affects how efficient you can get to your ores. Make sure to wield it with both hands while you swing. While not the most fancy option, they fit into an excavation belt and can make short work of any dangerous creatures you encounter on an asteroid. Rarely, digging with them also allows you to find anomalies and artifacts, prized by <a href="../pages/xenoarcheologist-bbcadb46233e.html" title="Xenoarcheologist" rel="noopener noreferrer">specialized scientists.</a> Just make sure to be extra careful with anything that glows more than it should.
+</div><div class="mw-heading mw-heading4"><h4 id="Pickaxes">Pickaxes</h4></div><div data-guides-section="Pickaxes" data-section-label="Pickaxes">
+<p>These come in different forms and flavors. The material usually affects how efficient you can get to your ores. Make sure to wield it with both hands while you swing. While not the most fancy option, they fit into an excavation belt and can make short work of any dangerous creatures you encounter on an asteroid. Rarely, digging with them also allows you to find anomalies and artifacts, prized by <a href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Xenoarcheologist">specialized scientists.</a> Just make sure to be extra careful with anything that glows more than it should.
 </p>
-<div class="mw-heading mw-heading4"><h4 id="Shovel">Shovel</h4></div>
+</div><div class="mw-heading mw-heading4"><h4 id="Shovel">Shovel</h4></div><div data-guides-section="Shovel" data-section-label="Shovel">
 <p>The classic concept of digging through the dirt for valuable materials. If you just need some glass sheets, this is a quick way to get some sand to smelt.
 </p>
-<div class="mw-heading mw-heading4"><h4 id="Resonators">Resonators</h4></div>
+</div><div class="mw-heading mw-heading4"><h4 id="Resonators">Resonators</h4></div><div data-guides-section="Resonators" data-section-label="Resonators">
 <p>This little device creates a force field which crumbles everything inside of it like paper. Can be used to crush a lot of rocks rapidly. Activating the field again when set up lets it collapse instantly. Just make sure that you do not step into your own fields if you value your bones. The biggest bonus of these is that they never run out of charge and make mining an easier job for the not-so-muscular.
 </p>
-<div class="mw-heading mw-heading4"><h4 id="Seismic_Charges">Seismic Charges</h4></div>
+</div><div class="mw-heading mw-heading4"><h4 id="Seismic_Charges">Seismic Charges</h4></div><div data-guides-section="Seismic_Charges" data-section-label="Seismic Charges">
 <p>These can be purchased from the mining vendor; think dynamite--in space. Find a mineral-rich area and plant one to rip a big hole into the rock. Keep a safe distance when it goes off, and you should be able to collect any ore it broke free. Although designed to remove lose rocks, the charges can also damage walls and other constructed areas; set them off away from anything you don't want to demolish.
 </p>
-<div class="mw-heading mw-heading4"><h4 id="Mining_Mech">Mining Mech</h4></div>
-<p>If <a href="../pages/machinist-57c1cdb9d5e8.html" title="Machinist" rel="noopener noreferrer">Robotics</a> is supplied and able, odds are one of the first creations from their lab will be a mech for Mining. The machine is typically outfitted with a drill and a hydraulic clamp. All mechs usually offer external lighting and life support. To load an ore box into the mech, click on the box while facing it with an active hydraulic clamp. To mine, walk into the rock wall with your drill active or click on the floor to start digging through the sand. Refer to <a href="../pages/guide-to-robotics-c7d04966e2db.html#Mech_Piloting" title="Guide to Robotics" rel="noopener noreferrer">this guide</a> for more information on how to pilot your new mech and keep in mind that miners would probably not know a lot about repairing or modifying those complex machines.
+</div><div class="mw-heading mw-heading4"><h4 id="Mining_Mech">Mining Mech</h4></div><div data-guides-section="Mining_Mech" data-section-label="Mining Mech">
+<p>If <a href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Machinist">Robotics</a> is supplied and able, odds are one of the first creations from their lab will be a mech for Mining. The machine is typically outfitted with a drill and a hydraulic clamp. All mechs usually offer external lighting and life support. To load an ore box into the mech, click on the box while facing it with an active hydraulic clamp. To mine, walk into the rock wall with your drill active or click on the floor to start digging through the sand. Refer to <a href="../pages/guide-to-robotics-c7d04966e2db.html#Mech_Piloting" rel="noopener noreferrer" title="Guide to Robotics">this guide</a> for more information on how to pilot your new mech and keep in mind that miners would probably not know a lot about repairing or modifying those complex machines.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Shipping_the_Ores">Shipping the Ores</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Shipping_the_Ores">Shipping the Ores</h2></div><div data-guides-section="Shipping_the_Ores" data-section-label="Shipping the Ores">
 <p>To ship ores that you've processed, they need to be in a crate on the cargo shuttle. One of the main reasons the SCCV Horizon exists is to search for phoron, meaning that sheets of phoron are highly prized compared to the other materials that you've shipped. Though gold, silver, and diamonds will bring in good credits, phoron brings in the most.
 </p>
-<center>
+</div><center>
 <div class="table-scroll"><table class="mw-collapsible mw-collapsed wikitable">
 <tbody><tr>
 <td colspan="2"><div><b>Guides of the Horizon</b></div>
@@ -1828,57 +1865,54 @@ Make sure:
 <tr>
 <td><b>General</b>
 </td>
-<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" rel="noopener noreferrer" title="Getting Started">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" rel="noopener noreferrer" title="Combat">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Guide to Communication</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>
 </td></tr>
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Guide to Standard Procedure" rel="noopener noreferrer">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" rel="noopener noreferrer" title="Guide to Command">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" rel="noopener noreferrer" title="Guide to Paperwork">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Guide to Standard Procedure">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" rel="noopener noreferrer" title="Guide to Faxes">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Construction">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Advanced Construction">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" rel="noopener noreferrer" title="Hacking">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" rel="noopener noreferrer" title="Solars">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" rel="noopener noreferrer" title="Guide to Shields">Shields</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" title="Guide to Chemistry" rel="noopener noreferrer">Guide to Chemistry</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" rel="noopener noreferrer" title="Guide to Chemistry">Guide to Chemistry</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a>
+<td><a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a>
 </td></tr>
 <tr>
 <td><b>Civilian</b>
 </td>
-<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" rel="noopener noreferrer" title="Guide to Food">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" rel="noopener noreferrer" title="Guide to Drinks">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" rel="noopener noreferrer" title="Psionics">Guide to Psionics</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Ninja">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" rel="noopener noreferrer" title="Improvised Weapons">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>
 </td></tr></tbody></table></div>
 </center>
-
-
-
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Mining">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

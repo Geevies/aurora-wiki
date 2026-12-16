@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Research and Development · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,80 +30,116 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Guide to Research and Development</h1><a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Research_and_Development">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2026-01-21">2026-01-21</time>.</p></div>
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Guide to Research and Development</h1><a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Research_and_Development">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2026-01-21">2026-01-21</time>.</p></div>
+    <section class="guides-editor" data-guides-page="guide-to-research-and-development-7dc7dfd0c4f0" data-guides-state="edits/guide-to-research-and-development-7dc7dfd0c4f0.json" data-guides-revision="1e39198e838b58418ea2460d0e6d0bba9e5f27d894c6a109be790e30dccf9337" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
     <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#LAZY_SCIENTIST&#x27;S_GUIDE_TO_WORKING_RND">LAZY SCIENTIST&#x27;S GUIDE TO WORKING RND</a></li><li><a href="#Deconstruction">Deconstruction</a></li><li><a href="#Protolathe">Protolathe</a></li><li><a href="#Circuit_Imprinter">Circuit Imprinter</a></li><li><a href="#Server_Saving">Server Saving</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div>
-</div>
+</div><div data-guides-section="intro" data-section-label="Introduction">
 <p>Research and development basically consists of a scientist shoving everything he can find into a destructive scanner, where it is disintegrated, its workings analyzed, and the connected computer tries to integrate the technology with other known workings at the highest efficiencies it can. Essentially this means that a scientist in this modern world doesn't actually have to know any of the concepts he's working with; it's all about melting things down and playing with the resulting toys! Ain't life grand?
-Some machines can even be <a href="https://wiki.aurorastation.org/index.php/Research_Director#Upgrading_the_station" title="Research Director" rel="noopener noreferrer">upgraded by replacing parts with newer parts</a> from the protolathe to make them more efficient.
+Some machines can even be <a href="https://wiki.aurorastation.org/index.php/Research_Director#Upgrading_the_station" rel="noopener noreferrer" title="Research Director">upgraded by replacing parts with newer parts</a> from the protolathe to make them more efficient.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="LAZY_SCIENTIST'S_GUIDE_TO_WORKING_RND"><span id="LAZY_SCIENTIST.27S_GUIDE_TO_WORKING_RND"></span>LAZY SCIENTIST'S GUIDE TO WORKING RND</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="LAZY_SCIENTIST'S_GUIDE_TO_WORKING_RND"><span id="LAZY_SCIENTIST.27S_GUIDE_TO_WORKING_RND"></span>LAZY SCIENTIST'S GUIDE TO WORKING RND</h2></div><div data-guides-section="LAZY_SCIENTIST&#x27;S_GUIDE_TO_WORKING_RND" data-section-label="LAZY SCIENTIST&#x27;S GUIDE TO WORKING RND">
 <p>The previous guides were several years out of date, so have a new one. Effective as of 20 January 2023.
 Notes will be in <i>italics</i>.
-</p><p>- DECON: Telepad board (Data 5, Engi 4, Mats 4, Bluespace 5)<br>
-<i>Disassemble the telepad in telescience. We make another board to replace it later, trust me.</i><br>
-<i>We do this because it's the only reliable way to get Bluespace 5, it gives us a huge head-start and streamlines research, and we can literally just make another board now.</i><br>
-- LATHE: Nanopaste (Mats 5)<br>
-- LATHE + KEEP: Portable integrated circuit printer + advanced designs card<br>
-- LATHE + KEEP: Rapid Part Exchange Device + pico-manipulator x4<br>
-<i>You can start making the integrated circuits while you wait for the lathe.</i><br>
-- ICP: large power transmission circuit (Engineering 5, Power 7, EM 6)<br>
-- ICP: metabolic siphon (Biotech 6)<br>
-- ICP: large tesla power relay (Engi 6)<br>
-- UPGRADE: Protolathe, Circuit Imprinter<br>
-- LATHE: Pico-manipulator (Mats 6)<br>
-- CIRC: Advanced radioisotope thermoelectric generator board (Phoron 4)<br>
-- CIRC: Hazard hardsuit control and targeting board (Data 6, Combat 5)<br>
-- CIRC: Combat hardsuit control and targeting board (Data 8, Combat 7)<br>
-- CIRC + KEEP: Telepad board<br>
-<i>I told you we'd replace it!</i><br>
-</p><p>Total without mining (🏆 indicates all items unlocked)<br>
-Materials 6 (pico-manipulator)<br>
-Engineering 6 (large tesla power relay)<br>
-Phoron 4 (advanced radioisotope thermoelectric generator board)<br>
-🏆 Power 7 (large power transmission circuit)<br>
-🏆 Bluespace 5 (telepad board)<br>
-🏆 Biotech 6 (metabolic siphon)<br>
-🏆 Combat 7 (combat hardsuit control and targeting board)<br>
-🏆 Electromagnetic 6 (large power transmission circuit)<br>
-🏆  Data 8 (combat hardsuit control and targeting board)<br>
-</p><p>Got mining? Want to go even further beyond?<br>
-- DECON: Diamond (Mats 8, REQ: Diamond)<br>
-<i>Unlocks incision management system at Mats 7.</i><br>
-- LATHE: Planet core KA power converter (Phoron 5, REQ: Gold, Uranium, Diamond)<br>
-<i>Unlocks phoron capacitor, gatling rotator, and various KA upgrades at Phoron 5.</i><br>
-- LATHE: Recoil reloader KA cell (Engineering 7, Phoron 6, REQ: Silver, Gold, Uranium)<br>
-<i>Unlocks bluespace capacitor at Phoron 6, Engineering 7.</i><br>
-</p><p>Total with mining:<br>
-🏆 Materials 8 (diamond)<br>
-🏆 Engineering 7 (recoil reloader KA cell)<br>
-🏆 Phoron 6 (recoil reloader KA cell)<br>
-</p><p><i>Illegal tech requirements cap at 4 (energy glaive, energy shield). You can get all the other illegal stuff at 3, though.<br></i>
+</p><p>- DECON: Telepad board (Data 5, Engi 4, Mats 4, Bluespace 5)<br/>
+<i>Disassemble the telepad in telescience. We make another board to replace it later, trust me.</i><br/>
+<i>We do this because it's the only reliable way to get Bluespace 5, it gives us a huge head-start and streamlines research, and we can literally just make another board now.</i><br/>
+- LATHE: Nanopaste (Mats 5)<br/>
+- LATHE + KEEP: Portable integrated circuit printer + advanced designs card<br/>
+- LATHE + KEEP: Rapid Part Exchange Device + pico-manipulator x4<br/>
+<i>You can start making the integrated circuits while you wait for the lathe.</i><br/>
+- ICP: large power transmission circuit (Engineering 5, Power 7, EM 6)<br/>
+- ICP: metabolic siphon (Biotech 6)<br/>
+- ICP: large tesla power relay (Engi 6)<br/>
+- UPGRADE: Protolathe, Circuit Imprinter<br/>
+- LATHE: Pico-manipulator (Mats 6)<br/>
+- CIRC: Advanced radioisotope thermoelectric generator board (Phoron 4)<br/>
+- CIRC: Hazard hardsuit control and targeting board (Data 6, Combat 5)<br/>
+- CIRC: Combat hardsuit control and targeting board (Data 8, Combat 7)<br/>
+- CIRC + KEEP: Telepad board<br/>
+<i>I told you we'd replace it!</i><br/>
+</p><p>Total without mining (🏆 indicates all items unlocked)<br/>
+Materials 6 (pico-manipulator)<br/>
+Engineering 6 (large tesla power relay)<br/>
+Phoron 4 (advanced radioisotope thermoelectric generator board)<br/>
+🏆 Power 7 (large power transmission circuit)<br/>
+🏆 Bluespace 5 (telepad board)<br/>
+🏆 Biotech 6 (metabolic siphon)<br/>
+🏆 Combat 7 (combat hardsuit control and targeting board)<br/>
+🏆 Electromagnetic 6 (large power transmission circuit)<br/>
+🏆  Data 8 (combat hardsuit control and targeting board)<br/>
+</p><p>Got mining? Want to go even further beyond?<br/>
+- DECON: Diamond (Mats 8, REQ: Diamond)<br/>
+<i>Unlocks incision management system at Mats 7.</i><br/>
+- LATHE: Planet core KA power converter (Phoron 5, REQ: Gold, Uranium, Diamond)<br/>
+<i>Unlocks phoron capacitor, gatling rotator, and various KA upgrades at Phoron 5.</i><br/>
+- LATHE: Recoil reloader KA cell (Engineering 7, Phoron 6, REQ: Silver, Gold, Uranium)<br/>
+<i>Unlocks bluespace capacitor at Phoron 6, Engineering 7.</i><br/>
+</p><p>Total with mining:<br/>
+🏆 Materials 8 (diamond)<br/>
+🏆 Engineering 7 (recoil reloader KA cell)<br/>
+🏆 Phoron 6 (recoil reloader KA cell)<br/>
+</p><p><i>Illegal tech requirements cap at 4 (energy glaive, energy shield). You can get all the other illegal stuff at 3, though.<br/></i>
 Arcane research does nothing... and also only comes from cult bloodpikes.<i></i>
-</p><p>Total cost:<br>
-36,120 steel (19 sheets)<br>
-<i>Mostly the RPED and integrated circuit printer, which you're keeping.</i><br>
-16,000 glass (8 sheets)<br>
-With mining:<br>
-10,000 steel (5 sheets)<br>
-6,000 glass (3 sheets)<br>
-8,000 uranium (4 sheets)<br>
-4,000 gold (2 sheets)<br>
-3,000 silver (2 sheets)<br>
-3,000 diamond (2 sheets)<br>
+</p><p>Total cost:<br/>
+36,120 steel (19 sheets)<br/>
+<i>Mostly the RPED and integrated circuit printer, which you're keeping.</i><br/>
+16,000 glass (8 sheets)<br/>
+With mining:<br/>
+10,000 steel (5 sheets)<br/>
+6,000 glass (3 sheets)<br/>
+8,000 uranium (4 sheets)<br/>
+4,000 gold (2 sheets)<br/>
+3,000 silver (2 sheets)<br/>
+3,000 diamond (2 sheets)<br/>
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Deconstruction">Deconstruction</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Deconstruction">Deconstruction</h2></div><div data-guides-section="Deconstruction" data-section-label="Deconstruction">
 <p>Deconstruction is easy. Simply stick items into the destructive analyzer and turn it on. Remember, you'll only advance one level at a time per item, and only if the tech level is equal or greater than your current research level. It is possible to eject items from the deconstructive analyzer if, say, security notices their missing laser guns. As always, experiment! Some technology on the ship is just so basic that the analyzer won't even bother with it, but things like bruise packs, flashbangs, and some of the odds and ends in your very lab will all work.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Protolathe">Protolathe</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Protolathe">Protolathe</h2></div><div data-guides-section="Protolathe" data-section-label="Protolathe">
 <p>This is how you create the advanced technologies you (read: the computers) have discovered by increasing tech trees. You will have nothing too exciting at first, but soon you will get increasingly more esoteric devices as you advance the various fields of research. Higher research levels produce items that malfunction once in a while, but putting your broken toys back in the analyzer will allow the computer to see what went wrong and fix the problem. With every broken device, a more efficient device is just around the corner.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Circuit_Imprinter">Circuit Imprinter</h2></div>
-<p>This industrial printer requires glass, sulfuric acid, and occasionally gold and diamond. Each board requires different levels of data theory and materials research, and some require specific field advancement, such as biological or blue-space. With gold, you can make AI law modules, or AI related circuit boards. Machine boards can also be built in the Circuit Constructor, including <a class="mw-redirect" href="../pages/machinist-57c1cdb9d5e8.html" title="Roboticist" rel="noopener noreferrer">mech suits</a> and power generators.
+</div><div class="mw-heading mw-heading2"><h2 id="Circuit_Imprinter">Circuit Imprinter</h2></div><div data-guides-section="Circuit_Imprinter" data-section-label="Circuit Imprinter">
+<p>This industrial printer requires glass, sulfuric acid, and occasionally gold and diamond. Each board requires different levels of data theory and materials research, and some require specific field advancement, such as biological or blue-space. With gold, you can make AI law modules, or AI related circuit boards. Machine boards can also be built in the Circuit Constructor, including <a class="mw-redirect" href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Roboticist">mech suits</a> and power generators.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Server_Saving">Server Saving</h2></div>
-<p>Make sure to head into setting and sync with database periodically. This will update the server on the ship, making a back-up. The <a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer">Research Director</a> can access the R&amp;D server management computer and either transfer or delete research blueprints to other computers on ship. If no one else has, you should probably allow <a class="mw-redirect" href="../pages/machinist-57c1cdb9d5e8.html" title="Roboticist" rel="noopener noreferrer">robotics</a> to access your research findings by that computer. It is usually applicable to their research, too!
+</div><div class="mw-heading mw-heading2"><h2 id="Server_Saving">Server Saving</h2></div><div data-guides-section="Server_Saving" data-section-label="Server Saving">
+<p>Make sure to head into setting and sync with database periodically. This will update the server on the ship, making a back-up. The <a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director">Research Director</a> can access the R&amp;D server management computer and either transfer or delete research blueprints to other computers on ship. If no one else has, you should probably allow <a class="mw-redirect" href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Roboticist">robotics</a> to access your research findings by that computer. It is usually applicable to their research, too!
 </p>
-<div class="mw-heading mw-heading1"><h1 id="Research_and_Development_Weapons">Research and Development Weapons</h1></div>
+</div><div class="mw-heading mw-heading1"><h1 id="Research_and_Development_Weapons">Research and Development Weapons</h1></div><div data-guides-section="Server_Saving--2" data-section-label="Server Saving (2)">
 <p>If a weapon was created in Research and Development, it is advised not to leave Research and Development department with the weapon without proper paperwork from Command Department. If you are found with a fabricated research weapon outside of your department, you are subject to be arrested at any given time and weapon likely turned over to Security.
 </p><p>You will require firing pins. There are several different categories of firing pins.
 </p>
@@ -110,7 +148,7 @@ With mining:<br>
 <li>Laser Tag Firing Pin: You could make it so you could only shoot a gun while wearing a laser tag vest.</li>
 <li>Testing Range Firing Pin: Which only allows firing in specific areas - of which are mapped in currently.</li>
 <li>DNA Locked Firing Pin: Fires if you have the same DNA imprinted. Includes subtype which will explode if someone else tries to use it.</li></ul>
-<center>
+</div><center>
 <div class="table-scroll"><table>
 <tbody><tr>
 <td colspan="2"><div><b>Research Department</b></div>
@@ -118,17 +156,17 @@ With mining:<br>
 <tr>
 <td><b>Head of department</b>
 </td>
-<td><a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer">Research Director</a>
+<td><a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director">Research Director</a>
 </td></tr>
 <tr>
 <td><b>Personnel</b>
 </td>
-<td><a href="../pages/scientist-1532e258d9c4.html" title="Scientist" rel="noopener noreferrer">Scientist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" title="Xenobiologist" rel="noopener noreferrer">Xenobiologist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" title="Xenoarcheologist" rel="noopener noreferrer">Xenoarcheologist</a> - <a class="mw-redirect" href="../pages/machinist-57c1cdb9d5e8.html" title="Roboticist" rel="noopener noreferrer">Roboticist</a>
+<td><a href="../pages/scientist-1532e258d9c4.html" rel="noopener noreferrer" title="Scientist">Scientist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Xenobiologist">Xenobiologist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Xenoarcheologist">Xenoarcheologist</a> - <a class="mw-redirect" href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Roboticist">Roboticist</a>
 </td></tr>
 <tr>
 <td><b>Useful guides</b>
 </td>
-<td><a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> - <a href="../pages/integrated-electronics-74964710d6db.html" title="Integrated Electronics" rel="noopener noreferrer">Integrated Electronics</a> - <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a> - <a href="../pages/guide-to-modular-weaponry-bc5b8ce30cf1.html" title="Guide to Modular Weaponry" rel="noopener noreferrer">Guide to Modular Weaponry</a>
+<td><a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> - <a href="../pages/integrated-electronics-74964710d6db.html" rel="noopener noreferrer" title="Integrated Electronics">Integrated Electronics</a> - <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a> - <a href="../pages/guide-to-modular-weaponry-bc5b8ce30cf1.html" rel="noopener noreferrer" title="Guide to Modular Weaponry">Guide to Modular Weaponry</a>
 </td></tr></tbody></table></div>
 </center>
 <center>
@@ -139,57 +177,54 @@ With mining:<br>
 <tr>
 <td><b>General</b>
 </td>
-<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" rel="noopener noreferrer" title="Getting Started">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" rel="noopener noreferrer" title="Combat">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Guide to Communication</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>
 </td></tr>
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Guide to Standard Procedure" rel="noopener noreferrer">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" rel="noopener noreferrer" title="Guide to Command">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" rel="noopener noreferrer" title="Guide to Paperwork">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Guide to Standard Procedure">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" rel="noopener noreferrer" title="Guide to Faxes">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Construction">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Advanced Construction">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" rel="noopener noreferrer" title="Hacking">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" rel="noopener noreferrer" title="Solars">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" rel="noopener noreferrer" title="Guide to Shields">Shields</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" title="Guide to Chemistry" rel="noopener noreferrer">Guide to Chemistry</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" rel="noopener noreferrer" title="Guide to Chemistry">Guide to Chemistry</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a>
+<td><a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/guide-to-mining-738263bb8077.html" title="Guide to Mining" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a>
+<td><a href="../pages/guide-to-mining-738263bb8077.html" rel="noopener noreferrer" title="Guide to Mining">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a>
 </td></tr>
 <tr>
 <td><b>Civilian</b>
 </td>
-<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" rel="noopener noreferrer" title="Guide to Food">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" rel="noopener noreferrer" title="Guide to Drinks">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" rel="noopener noreferrer" title="Psionics">Guide to Psionics</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Ninja">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" rel="noopener noreferrer" title="Improvised Weapons">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>
 </td></tr></tbody></table></div>
 </center>
-
-
-
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Research_and_Development">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

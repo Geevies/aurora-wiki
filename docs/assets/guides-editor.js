@@ -6,6 +6,7 @@ const sections = new Map(
 );
 const selector = get("section");
 const revision = editor.dataset.guidesRevision;
+const guide = editor.dataset.guidesPage;
 const message = get("message");
 const request = get("request");
 let active;
@@ -14,7 +15,7 @@ let previewing = false;
 let lastSelection;
 
 for (const [id, block] of sections) {
-  selector.add(new Option(block.previousElementSibling.textContent, id));
+  selector.add(new Option(block.dataset.sectionLabel, id));
 }
 
 function setEditable(editable) {
@@ -57,6 +58,7 @@ function openSection() {
 
 get("edit").addEventListener("click", () => {
   const opening = controls.hidden;
+  editor.hidden = !opening;
   controls.hidden = !opening;
   get("edit").setAttribute("aria-expanded", String(opening));
   if (opening) {
@@ -125,7 +127,7 @@ for (const block of sections.values()) {
 }
 
 function prepare(payload, status) {
-  request.value = JSON.stringify({ base: revision, ...payload });
+  request.value = JSON.stringify({ page: guide, base: revision, ...payload });
   get("publish").hidden = false;
   get("request-label").hidden = true;
   message.textContent = status;
@@ -169,10 +171,12 @@ get("history").addEventListener("click", async () => {
   panel.hidden = !panel.hidden;
   if (panel.hidden) return;
   const options = get("revisions");
-  options.replaceChildren(new Option("Original imported Guides page", "original"));
+  options.replaceChildren(new Option("Original imported guide", "original"));
   message.textContent = "Loading recent revisions…";
   try {
-    const response = await fetch("https://api.github.com/repos/Geevies/aurora-wiki/commits?path=edits%2Fguides.json&per_page=20");
+    const url = new URL("https://api.github.com/repos/Geevies/aurora-wiki/commits");
+    url.search = new URLSearchParams({ path: editor.dataset.guidesState, per_page: 20 });
+    const response = await fetch(url);
     if (!response.ok) throw new Error("History unavailable");
     for (const entry of await response.json()) {
       const date = new Date(entry.commit.committer.date).toLocaleString();

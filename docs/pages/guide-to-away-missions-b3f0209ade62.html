@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Away Missions · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,24 +30,60 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Guide to Away Missions</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Away_Missions">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2026-07-16">2026-07-16</time>.</p></div>
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Guide to Away Missions</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Away_Missions">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2026-07-16">2026-07-16</time>.</p></div>
+    <section class="guides-editor" data-guides-page="guide-to-away-missions-b3f0209ade62" data-guides-state="edits/guide-to-away-missions-b3f0209ade62.json" data-guides-revision="2face2533275ff7ec1f5853df975b910d0fd96e0f3c82297d65a1cff74606e64" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
     <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Preparing_an_Expedition">Preparing an Expedition</a></li><li><a href="#Knowing_your_mission">Knowing your mission</a></li><li><a href="#Choosing_an_adequate_crew">Choosing an adequate crew</a></li><li><a href="#The_right_gear_for_the_right_job">The right gear for the right job</a></li><li><a href="#The_Intrepid">The Intrepid</a></li><li><a href="#Using_the_Spark_for_expeditions">Using the Spark for expeditions</a></li><li><a href="#On_the_field">On the field</a></li><li><a href="#Accomplishing_the_mission">Accomplishing the mission</a></li><li><a href="#Surviving_an_expedition">Surviving an expedition</a></li><li><a href="#When_to_return">When to return</a></li><li><a href="#Aftermath">Aftermath</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div>
-</div>
+</div><div data-guides-section="intro" data-section-label="Introduction">
 <p>While certainly not new, expeditions became much more common on the Horizon than on most other corporate installations. Expeditions are missions that are set up and executed during a shift, involving a small crew, and are generally aimed toward exploration, scavenging, or reconnaissance for future, long-term missions such as the colonization of recently discovered worlds. Expeditions can be some of the greatest experiences the more adventurous crewmembers could get, but it could also be a terrible deathtrap, or even simply a massive waste of time and resources... Such a thing depends on how prepared the Expedition crew is, and if they know what they are doing. The goal of this guide is to make sure that the crew knows the basics of expeditions in order to prepare properly for such missions, as well as what to know in the face of the unknown.
 </p><p>Remember that outside of events or other special circumstances, away sites are tentatively canon, while your character may recall going to an away site, you haven't seen the same Solarian military outpost in every sector.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Preparing_an_Expedition">Preparing an Expedition</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Preparing_an_Expedition">Preparing an Expedition</h2></div><div data-guides-section="Preparing_an_Expedition" data-section-label="Preparing an Expedition">
 <p>Preparation is key. Without proper preparation, an expedition can be doomed from the start, thus this part has to be taken very seriously. Along with this guide, using the "Intrepid Check-list" form from any request console on the Horizon will ensure that your expedition is prepared as correctly as possible.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Knowing_your_mission">Knowing your mission</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Knowing_your_mission">Knowing your mission</h3></div><div data-guides-section="Knowing_your_mission" data-section-label="Knowing your mission">
 <p>First, why are you setting up an expedition? What is it that you're seeking? Missions can be varied, and objectives besides "exploring" or "scavenging" have to be given to the crew. Is it a derelict corporate station that is being investigated? Then perhaps the objective might be to look for materials (Phoron maybe?), investigate the reasons behind its crew leaving it, or perhaps fix and reclaim the place. You can, and should get a preliminary scan from the Horizon's sensors to get a good idea of where to go and what you will throw your expedition into, and thus, choose what the objective will be.
-</p><p><b>It's also important to verify if you are even permitted to conduct such a mission in the territory you are in. Regional permissions can be found <a href="../pages/sccv-horizon-7a74578ecf91.html#Regional_Operational_Considerations" title="SCCV Horizon" rel="noopener noreferrer">here</a>!</b>
+</p><p><b>It's also important to verify if you are even permitted to conduct such a mission in the territory you are in. Regional permissions can be found <a href="../pages/sccv-horizon-7a74578ecf91.html#Regional_Operational_Considerations" rel="noopener noreferrer" title="SCCV Horizon">here</a>!</b>
 </p><p>Of course, missions can change, which is why the Horizon should be ready to listen to the reports from the Intrepid and adapt the mission parameters to the finds on the ground. In the absence of the Horizon, or if a command member or another "Expedition Leader" can, the Intrepid and its crew can adapt to the situation by itself, naturally. In any case, having a clear objective for the expedition, and being aware of it, is paramount to properly gearing up for the expedition, as well as working on the field efficiently and safely.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Choosing_an_adequate_crew">Choosing an adequate crew</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Choosing_an_adequate_crew">Choosing an adequate crew</h3></div><div data-guides-section="Choosing_an_adequate_crew" data-section-label="Choosing an adequate crew">
 <p>It takes a good crew to make make a success out of an expedition. <b>There are no hard rules, a two-man crew can do miracles if they are talented and experienced enough, and a ten-man can lead to massive failures. The only requirement is to just have a willing team who can exercise a bit of common sense.</b> What matters is what the crew, no matter their numbers, can do.  In a perfect world where all crewmembers are willing to go on an expedition, the best crews include:
 </p>
-<ul><li>At least one crewmember trained in piloting the Intrepid. Do note that <a href="../pages/bridge-crewman-a8a16d2c960f.html" title="Bridge Crewman" rel="noopener noreferrer">Bridge Crewmen</a> and <a href="../pages/scientist-1532e258d9c4.html" title="Scientist" rel="noopener noreferrer">Scientists</a> have access to the cockpit and can open the expedition shotguns' locker, other crewmembers will need to be let in. This person is also nominally the leader of the expedition, and should have authority granted by Command Staff.</li>
+<ul><li>At least one crewmember trained in piloting the Intrepid. Do note that <a href="../pages/bridge-crewman-a8a16d2c960f.html" rel="noopener noreferrer" title="Bridge Crewman">Bridge Crewmen</a> and <a href="../pages/scientist-1532e258d9c4.html" rel="noopener noreferrer" title="Scientist">Scientists</a> have access to the cockpit and can open the expedition shotguns' locker, other crewmembers will need to be let in. This person is also nominally the leader of the expedition, and should have authority granted by Command Staff.</li>
 <li>At least one crewmember trained in engineering, both in the structural, electrical, and atmospheric domains.</li>
 <li>At least one crewmember trained in the medical field, something better than first aid if possible.</li>
 <li>At least one crewmember trained or able to deal with hostility, may it be xenofauna, automated defenses, or other kinds of direct threats.</li></ul>
@@ -53,7 +91,7 @@
 </p><p>Of course, some missions might require extra skills. If the goal is to find and recover anomalies, then a Xenoarcheologist or an Anomalist will be required, for instance. Sometimes, the limitations of Horizon's crew itself might limit your options as far as setting up an expedition crew. Sometimes, the best medical services that an expedition might be limited to first aid, for example. This should not stop the expedition from proceeding, but the expedition crew should be aware of any gaps in their crew.
 </p><p>Any expedition presents risks, the real question is how many risks the crew is willing to take, and how prepared it is for them.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="The_right_gear_for_the_right_job">The right gear for the right job</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="The_right_gear_for_the_right_job">The right gear for the right job</h3></div><div data-guides-section="The_right_gear_for_the_right_job" data-section-label="The right gear for the right job">
 <p>While the Intrepid, or even the Spark comes with some gear that might help, an expedition crew will almost ALWAYS need to bring extra gear. Depending on the site, you might need to adapt as well, however, there are things that you should always bring, no matter where you're headed:
 </p>
 <ul><li><b>A GPS for each member of the expedition, and an extra one to leave on the Intrepid</b>, so that expedition members can find their way back to the shuttle.</li>
@@ -66,8 +104,8 @@
 <li><b>Extra weaponry</b> if there are signs of a more intense threat. Having a couple of shotguns is certainly enough to deal with a few hostile creatures, but not enough to deal with a whole nest of up to forty carps and sharks. If preliminary scans indicate that hostilities with whatever forces are to be expected, arm up, and preferably get people who can handle these weapons too. Naturally, bring <b>extra medical gear</b> as well if you expect that level hostility.</li>
 <li><b>Tether Devices</b>. Located in the Research Director's locker, these can be linked and allow crewmembers holding these devices to see a visual indicator of where and (roughly) of far other devices are. Expedition members should rarely if ever split up without a good reason, but if they do, tether devices might provide a little more safety.</li>
 <li><b>Food, drinks, and other types of rations</b>. Hungry and thirsty characters will face quite a few issues, such as their Stamina not regenerating, something that makes the difference between life and death in some situations. If this expedition is to last quite a while, do bring rations, food, and drinks (and make sure that these fit the diet of any non-human crewmember!)</li></ul>
-<div class="mw-heading mw-heading2"><h2 id="The_Intrepid">The Intrepid</h2></div>
-<figure class="mw-default-size mw-halign-right"><a href="https://wiki.aurorastation.org/images/e/e8/Intrepidmarked.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="394" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/7/74/Intrepidmarkeddesc.png/300px-Intrepidmarkeddesc.png" width="300"></a><figcaption>The Intrepid, your trusty shuttle to bring you to whatever strange and possibly deadly site you're headed to.</figcaption></figure>
+</div><div class="mw-heading mw-heading2"><h2 id="The_Intrepid">The Intrepid</h2></div>
+<figure class="mw-default-size mw-halign-right"><a href="https://wiki.aurorastation.org/images/e/e8/Intrepidmarked.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="394" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/7/74/Intrepidmarkeddesc.png/300px-Intrepidmarkeddesc.png" width="300"/></a><figcaption>The Intrepid, your trusty shuttle to bring you to whatever strange and possibly deadly site you're headed to.</figcaption></figure><div data-guides-section="The_Intrepid" data-section-label="The Intrepid">
 <p>The Intrepid is a large shuttle meant for exploration and expeditions. Along with the Spark it is one of the two auxiliary crafts of the Horizon. Another use of the Intrepid can be to take crewmembers to various planets and stations, as the Horizon itself is not fit for flight in atmosphere and landings, and is too big to dock with most stations. Most if not all of your expeditions will be done thanks to the Intrepid, as it will be your main means of transport.
 </p><p>Just like with your mission, and gear, knowing your shuttle can make the difference between life and death, between a successful expedition, and a failure. Firstly, the Intrepid comes with its own little departmental areas:
 </p>
@@ -91,18 +129,18 @@
 <li><b>A suit storage that comes with a standard softsuit</b>. Crewmembers should still come with their own spaceproof suits, as this one is generally reserved for individuals found and/or rescued during the expedition, or if someone loses their suit during the mission. Just below, right next to the floodlight, is the <b>teleportation spot</b>. While not equipped with a teleporter itself, the Intrepid is linked to the Horizon's science department's long range teleporter, meaning that, in case of emergencies, the Horizon can send extra crewmembers, gear, and resources over the teleporter, and it will land at this point.</li>
 <li><b>This crate is filled with flares and a handful of station-bounced radios</b>. Most sites in which expeditions will take place will prevent long range communication through standard means, meaning that headsets will not work. An alternative to setting up an entire communication relay, station-bounced radios will still allow a crew to communicate over long distances, especially useful in sites lacking in atmosphere, where communication done through other means than radio is nearly impossible.</li>
 <li>Finally, <b>the long range holopad</b> can be used to communicate with any craft also built with one. Generally, it will be used to maintain a line of communication with the Horizon. If no one is staying in the Intrepid during the expedition, it's advised that the expedition crew link their PDAs to the holopad to be notified when the holopad registers an incoming call (to do so, take your PDA in your active hand, and click the long range holopad.)</li></ol>
-<div class="mw-heading mw-heading3"><h3 id="Using_the_Spark_for_expeditions">Using the Spark for expeditions</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Using_the_Spark_for_expeditions">Using the Spark for expeditions</h3></div><div data-guides-section="Using_the_Spark_for_expeditions" data-section-label="Using the Spark for expeditions">
 <p>While not forbidden, <i>using the Spark for expeditions is not encouraged</i>. If for some reason, an expedition is to be done with the Spark, remember that it will lack several advantages that the Intrepid has, such as a medbay, weaponry, and overall, space for storage and the crew.
 </p><p>Not only that, but remember that miners are autonomous, and are free to leave with the Spark and do their work as they wish. While one can ask them for assistance, needing to set up an expedition is not an excuse to prevent miners from doing their work and taking the Spark from them, <i>this is why the Intrepid is here</i>.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="On_the_field">On the field</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="On_the_field">On the field</h2></div><div data-guides-section="On_the_field" data-section-label="On the field">
 <p>As stated previously, preparation is key, and can decide the fate of an expedition before it even starts. However, no matter the preparation, if you do not know how to act once on the field, no amount of preparation will save you, naturally. Experience is the best teacher, but this section will give you some basics
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Accomplishing_the_mission">Accomplishing the mission</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Accomplishing_the_mission">Accomplishing the mission</h3></div><div data-guides-section="Accomplishing_the_mission" data-section-label="Accomplishing the mission">
 <p>As stated earlier, you need a mission, you cannot roam around a derelict or a whole exoplanet without any goal. Remember your mission, seek what you must first and foremost. As you go, remain open minded however, things can come up, either the Horizon can contact you with updated objectives, or, you yourself might discover something that changes everything, a secret phoron stockpile, strange gear from people that shouldn't have been there, surprisingly high resistance from local fauna or automated defenses, etc.
 </p><p>If needed, you can move back to the Horizon swiftly and grab some more gear there only to go back, now fully prepared for this new objective. You can also ask the Horizon to send this gear through the long range Teleporter straight to the Horizon. In any case, never roam a site or a stellar object without a proper idea of what you're doing, and/or where you're going.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Surviving_an_expedition">Surviving an expedition</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Surviving_an_expedition">Surviving an expedition</h3></div><div data-guides-section="Surviving_an_expedition" data-section-label="Surviving an expedition">
 <p>Besides accomplishing your mission, your main objective should also be to survive, and bring every member of your expedition back in one piece. These tips may help you avoid incidents and trouble.
 </p>
 <ul><li><b>You are typically out of range of most radio channels during your mission.</b> You should account for this and consider bringing a handheld radio, or using the provided expeditionary frequency (<b>148.7</b>) to keep in contact with your colleagues.</li>
@@ -112,22 +150,22 @@
 <li><b>Do not be silent</b>. Communicate, ensure that your colleagues are still alive and well by asking them over the radio, and answer them when they ask. Silence can mean the worst, and there is nothing more annoying than panicking and organizing a search party for a crewmember who, it turns out, just didn't feel like communicating.</li>
 <li><b>Do not overestimate yourself</b>. In the face of odds that are not on your side, avoid confrontation with hostile elements. You are far from the Horizon and its medbay, the wrong kind of wound may be the end of you. Assess your options, your capabilities, and be smart.</li>
 <li><b>Link your PDA to the Intrepid's long range holopad</b>, and be ready to answer hails from the Horizon, or any other spacecraft. Do not hesitate to contact the Horizon for help if you need to. Communication is key.</li></ul>
-<div class="mw-heading mw-heading3"><h3 id="When_to_return">When to return</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="When_to_return">When to return</h3></div><div data-guides-section="When_to_return" data-section-label="When to return">
 <p>Eventually, you should consider returning to the Horizon of course, may your mission be a success or a failure. But when to? Generally, it's your role to judge, however, there are situations that call for a quick return home.
 </p>
 <ul><li><b>Mission accomplished</b>. Yes, if you have nothing else to do on the field, then perhaps you should return to the Horizon.</li>
 <li><b>Casualties</b>. A dead crewmember? Too many hurt? Or perhaps one is gravely wounded and requires surgery on the Horizon? Then it is probably time to head back to the Horizon and quick!</li>
 <li><b>Unplanned situations</b>. Generally in the form of unexpected hostility, with large amounts of hostile Xenofauna, or automated defenses. Then, it's most likely time to come back home, re-assess the situation, and bring extra firepower, and possibly, crewmembers.</li>
 <li><b>End of shifts</b>. Yes, you probably don't want to be left in there when the Horizon jumps away. While the game will tell you, however, there's no way in-character, to properly be told. Instead, call back the Expedition under the excuse of "jump schedules" in the like, to remain in roleplay, or call the Horizon (if they haven't already) and ask them about it. The Intrepid does not come with drives as powerful as the Horizon, naturally, if they leave without you, it's going to take a while (and probably some extra-costly work) to bring the Intrepid and its crew back, and the SCC will most likely not enjoy.</li></ul>
-<div class="mw-heading mw-heading2"><h2 id="Aftermath">Aftermath</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Aftermath">Aftermath</h2></div><div data-guides-section="Aftermath" data-section-label="Aftermath">
 <p>Once the Intrepid is back, your job is not over yet. While these are not obligatory, it's highly advised that you do (at least some) of these things, not only for the crew's comfort, but also as proper roleplay moves, if you have time.
 </p>
 <ul><li><b>Tend to the wounded, handle the bodies</b>. Yes, it most likely sounds obvious, but some actually forget about such things. Crew in need of help should be handled first, as soon as you land. During Bluespace transit, or even before with the long-range holopad, warn the Horizon, tell the Medical Department to be on standby. Bodies, if they cannot be resuscitated, should be sent to the Morgue.</li>
 <li><b>Bring the loaded gear back to where they were prior to the expedition</b>. Anomaly containers and field generators, unused resources, and the like may be needed later on the Horizon.</li>
-<li><b>Write a report</b>. Simply communicating with Command, and the crew, is generally enough. However, if you are interested in doing more, you might do some <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">paperwork</a>! Not only does it look better and can convey more informations, but it's generally a very good way to improve the roleplay.</li></ul>
+<li><b>Write a report</b>. Simply communicating with Command, and the crew, is generally enough. However, if you are interested in doing more, you might do some <a href="../pages/guide-to-paperwork-0907b5777bff.html" rel="noopener noreferrer" title="Guide to Paperwork">paperwork</a>! Not only does it look better and can convey more informations, but it's generally a very good way to improve the roleplay.</li></ul>
 <p>Remember, experience is the best teacher. Whatever you went through, remember it, and learn from any mistakes you might have made... And most importantly share this knowledge with your fellow crewmembers! The better prepared an entire crew is, the less likely the Horizon's crewmembers to suffer the consequences of a botched expedition in the future.
 </p>
-<center>
+</div><center>
 <div class="table-scroll"><table>
 <tbody><tr>
 <td colspan="2"><div><b>Research Department</b></div>
@@ -135,17 +173,17 @@
 <tr>
 <td><b>Head of department</b>
 </td>
-<td><a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer">Research Director</a>
+<td><a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director">Research Director</a>
 </td></tr>
 <tr>
 <td><b>Personnel</b>
 </td>
-<td><a href="../pages/scientist-1532e258d9c4.html" title="Scientist" rel="noopener noreferrer">Scientist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" title="Xenobiologist" rel="noopener noreferrer">Xenobiologist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" title="Xenoarcheologist" rel="noopener noreferrer">Xenoarcheologist</a> - <a class="mw-redirect" href="../pages/machinist-57c1cdb9d5e8.html" title="Roboticist" rel="noopener noreferrer">Roboticist</a>
+<td><a href="../pages/scientist-1532e258d9c4.html" rel="noopener noreferrer" title="Scientist">Scientist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Xenobiologist">Xenobiologist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Xenoarcheologist">Xenoarcheologist</a> - <a class="mw-redirect" href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Roboticist">Roboticist</a>
 </td></tr>
 <tr>
 <td><b>Useful guides</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> - <a href="../pages/integrated-electronics-74964710d6db.html" title="Integrated Electronics" rel="noopener noreferrer">Integrated Electronics</a> - <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a> - <a href="../pages/guide-to-modular-weaponry-bc5b8ce30cf1.html" title="Guide to Modular Weaponry" rel="noopener noreferrer">Guide to Modular Weaponry</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> - <a href="../pages/integrated-electronics-74964710d6db.html" rel="noopener noreferrer" title="Integrated Electronics">Integrated Electronics</a> - <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a> - <a href="../pages/guide-to-modular-weaponry-bc5b8ce30cf1.html" rel="noopener noreferrer" title="Guide to Modular Weaponry">Guide to Modular Weaponry</a>
 </td></tr></tbody></table></div>
 </center>
 <center>
@@ -156,57 +194,54 @@
 <tr>
 <td><b>General</b>
 </td>
-<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" rel="noopener noreferrer" title="Getting Started">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" rel="noopener noreferrer" title="Combat">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">Guide to EVA</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Guide to Communication</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>
 </td></tr>
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">Guide to Paperwork</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" rel="noopener noreferrer" title="Guide to Command">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" rel="noopener noreferrer" title="Guide to Paperwork">Guide to Paperwork</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" rel="noopener noreferrer" title="Guide to Faxes">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Construction">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Advanced Construction">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" rel="noopener noreferrer" title="Hacking">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" rel="noopener noreferrer" title="Solars">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" rel="noopener noreferrer" title="Guide to Shields">Shields</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" title="Guide to Chemistry" rel="noopener noreferrer">Guide to Chemistry</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" rel="noopener noreferrer" title="Guide to Chemistry">Guide to Chemistry</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/guide-to-mining-738263bb8077.html" title="Guide to Mining" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html#Shuttle_Maintenance" title="Guide to Piloting" rel="noopener noreferrer">Guide to Shuttle Maintenance</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html#Operations" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a>
+<td><a href="../pages/guide-to-mining-738263bb8077.html" rel="noopener noreferrer" title="Guide to Mining">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html#Shuttle_Maintenance" rel="noopener noreferrer" title="Guide to Piloting">Guide to Shuttle Maintenance</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html#Operations" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a>
 </td></tr>
 <tr>
 <td><b>Civilian</b>
 </td>
-<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" rel="noopener noreferrer" title="Guide to Food">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" rel="noopener noreferrer" title="Guide to Drinks">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">Cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">Cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" rel="noopener noreferrer" title="Psionics">Guide to Psionics</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Ninja">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" rel="noopener noreferrer" title="Improvised Weapons">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>
 </td></tr></tbody></table></div>
 </center>
-
-
-
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Away_Missions">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

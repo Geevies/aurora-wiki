@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Xenobiologist · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,21 +30,56 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Xenobiologist</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Xenobiology">View on original wiki ↗</a></div>
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Xenobiologist</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Xenobiology">View on original wiki ↗</a></div>
+    <section class="guides-editor" data-guides-page="xenobiologist-ad6f81e338d6" data-guides-state="edits/xenobiologist-ad6f81e338d6.json" data-guides-revision="101fa06395f43c6975b5d7200a4344bbba6beb4ed86e72c889b54a0e0472e63d" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
     <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Familiarize_Yourself">Familiarize Yourself</a></li><li><a href="#Get_equipped">Get equipped</a></li><li><a href="#Gotta_catch_em&#x27;_all!">Gotta catch em&#x27; all!</a></li><li><a href="#Expeditions">Expeditions</a></li><li><a href="#Recommended_Slimes">Recommended Slimes</a></li><li><a href="#Population_Control">Population Control</a></li><li><a href="#1-6_Baby_Slimes">1-6 Baby Slimes</a></li><li><a href="#Adult_Slimes_Have_Split">Adult Slimes Have Split</a></li><li><a href="#A_Slime_Wants_to_be_Your_Special_Friend">A Slime Wants to be Your Special Friend</a></li><li><a href="#Extract_Harvesting">Extract Harvesting</a></li><li><a href="#Slime_Extracts">Slime Extracts</a></li><li><a href="#Golems">Golems</a></li><li><a href="#How_to_make_an_efficient_slime_farm">How to make an efficient slime farm</a></li><li><a href="#Interacting_with_Other_Departments">Interacting with Other Departments</a></li><li><a href="#So_You&#x27;re_a_Traitor">So You&#x27;re a Traitor</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div class="table-scroll"><table>
 <tbody><tr>
 <td colspan="2"><b>RESEARCH STAFF</b>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Scientist-nbt.png" title="Xenobiologist" rel="noopener noreferrer"><img alt="Xenobiologist" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/ba/Scientist-nbt.png" width="64"></a></span> <br> <b>Xenobiologist</b>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Scientist-nbt.png" rel="noopener noreferrer" title="Xenobiologist"><img alt="Xenobiologist" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/ba/Scientist-nbt.png" width="64"/></a></span> <br/> <b>Xenobiologist</b>
 </td>
-<td><b>Access:</b> Xenobiology, Xenobotany<br><b>Qualifications:</b> At least 30 years of age, PhD in Biology or Xenobiology, and meets the <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>.<br><b>Employers:</b> <a href="../pages/zeng-hu-pharmaceuticals-0ffe584e064c.html" title="Zeng-Hu Pharmaceuticals" rel="noopener noreferrer">Zeng-Hu Pharmaceuticals</a>, <a class="mw-redirect" href="../pages/nanotrasen-corporation-028a8f6420d1.html" title="Nanotrasen" rel="noopener noreferrer">Nanotrasen</a>, <a href="../pages/zavodskoi-interstellar-26bdd84288bd.html" title="Zavodskoi Interstellar" rel="noopener noreferrer">Zavodskoi Interstellar</a><br><b>Supervisors:</b> <a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer">Research Director</a><br><b>Duties:</b> Breed and extract the cores out of slimes, and ensure their containment.<br><b>Guides:</b> This is the guide, <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>, <a href="../pages/guide-to-away-missions-b3f0209ade62.html" title="Guide to Away Missions" rel="noopener noreferrer">Guide to Away Missions</a>
-</td></tr></tbody></table></div>
+<td><b>Access:</b> Xenobiology, Xenobotany<br/><b>Qualifications:</b> At least 30 years of age, PhD in Biology or Xenobiology, and meets the <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>.<br/><b>Employers:</b> <a href="../pages/zeng-hu-pharmaceuticals-0ffe584e064c.html" rel="noopener noreferrer" title="Zeng-Hu Pharmaceuticals">Zeng-Hu Pharmaceuticals</a>, <a class="mw-redirect" href="../pages/nanotrasen-corporation-028a8f6420d1.html" rel="noopener noreferrer" title="Nanotrasen">Nanotrasen</a>, <a href="../pages/zavodskoi-interstellar-26bdd84288bd.html" rel="noopener noreferrer" title="Zavodskoi Interstellar">Zavodskoi Interstellar</a><br/><b>Supervisors:</b> <a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director">Research Director</a><br/><b>Duties:</b> Breed and extract the cores out of slimes, and ensure their containment.<br/><b>Guides:</b> This is the guide, <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>, <a href="../pages/guide-to-away-missions-b3f0209ade62.html" rel="noopener noreferrer" title="Guide to Away Missions">Guide to Away Missions</a>
+</td></tr></tbody></table></div><div data-guides-section="intro" data-section-label="Introduction">
 <p>Xenobiology is the study of alien lifeforms, and on the Horizon this usually takes the form of breeding and harvesting slimes for their extracts, or 'cores.' In the xenobiology lab, scientists use these cores to further the cause of research - but the job is a dangerous one.
-</p><p><br>
+</p><p><br/>
 </p>
-
-<div class="mw-heading mw-heading2"><h2 id="Familiarize_Yourself">Familiarize Yourself</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Familiarize_Yourself">Familiarize Yourself</h2></div><div data-guides-section="Familiarize_Yourself" data-section-label="Familiarize Yourself">
 <p>First, get familiar with your new home.
 </p>
 <ul><li>In the airlock to the lab, you can find biosuits inside of level 3 biohazard lockers. There are also showers and a sink, for decontamination.</li></ul>
@@ -51,68 +88,68 @@
 <ul><li>In the main lab, between the slime pens, is a table with a grinder for phoron, some phoron sheets, slime scanners, and boxes of syringes. A rack with monkey cubes can be found in one corner of the room; in the other corner are xenoblasters and slime batons, for protecting yourself from slimes.</li></ul>
 <ul><li>The extracting area is a small room to the northeast. It has an operating table for extracting cores from slimes, a scalpel and circular saw to do the procedure, and a crematorium for disposing of <strike>anything</strike> dead monkeys or slimes.</li></ul>
 <ul><li>Around the edge of the lab there are six holding pens. Any of these pens can locked down with blast doors by pressing the button on the table near the pen. At the start of the round, four pens will be occupied by baby grey slimes, which a xenobiologist uses to start slime breeding. Each slime pen is equipped with a delivery chute and a disposals outlet for safely delivering monkeys to your slimes.</li></ul>
-<div class="mw-heading mw-heading2"><h2 id="Get_equipped">Get equipped</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Get_equipped">Get equipped</h2></div><div data-guides-section="Get_equipped" data-section-label="Get equipped">
 <p>Before you start breeding slimes, make sure you have a xeno-blaster, filled with water. Since water is your best option for killing a slime, you should always have some nearby.
 </p><p>In addition, you will need a supply of monkeys, available from the boxes of monkey cubes on the rack in the main room. Simply unwrap one and run it under water in the sink for an instant primate.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Gotta_catch_em'_all!"><span id="Gotta_catch_em.27_all.21"></span>Gotta catch em' all!</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Gotta_catch_em'_all!"><span id="Gotta_catch_em.27_all.21"></span>Gotta catch em' all!</h2></div><div data-guides-section="Gotta_catch_em&#x27;_all!" data-section-label="Gotta catch em&#x27; all!">
 <p>Get to know your test subjects! Slimes evolved uniquely from the first primordial life, and have several unique properties that vary from type to type.
 </p><p>You begin with four 'grey slimes' which can split into multiple new colors once fully grown. Each color of slime has its own powers that can be harvested via its extract.
 </p><p>When well fed, an adult slime will split into four baby slimes, each with a 14-35% chance of mutating (the exact chance can be read with the Slime Analyzer). In theory, this means a 45%-82% chance of at least one mutation (depending on the particular slime's genetic mutability), but this is not something you should count on. This flowchart shows the results of each slime's mutations when splitting.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Expeditions">Expeditions</h3></div>
-<p>Not all of your work is just slimes! There exist numerous xenofauna on away sites that can be captures and studied for data. To achieve this, you are granted access to the shuttles for expeditions, although you might want to coordinate with the <a href="../pages/xenoarcheologist-bbcadb46233e.html" title="Xenoarcheologist" rel="noopener noreferrer">Xenoarcheologist</a> and <a href="../pages/xenobotanist-5a22bf3f4b89.html" title="Xenobotanist" rel="noopener noreferrer">Xenobotanist</a> to form one large expedition.
+</div><div class="mw-heading mw-heading3"><h3 id="Expeditions">Expeditions</h3></div><div data-guides-section="Expeditions" data-section-label="Expeditions">
+<p>Not all of your work is just slimes! There exist numerous xenofauna on away sites that can be captures and studied for data. To achieve this, you are granted access to the shuttles for expeditions, although you might want to coordinate with the <a href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Xenoarcheologist">Xenoarcheologist</a> and <a href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Xenobotanist">Xenobotanist</a> to form one large expedition.
 </p><p>Note, xenofauna study will not result in mechanical advantages.
 </p>
-<div class="mw-heading mw-heading4"><h4 id="Preparing_the_Quark">Preparing the Quark</h4></div>
-<p><i>See also: <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a></i>
+</div><div class="mw-heading mw-heading4"><h4 id="Preparing_the_Quark">Preparing the Quark</h4></div><div data-guides-section="Preparing_the_Quark" data-section-label="Preparing the Quark">
+<p><i>See also: <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a></i>
 The Quark is the science department's shuttle, and as such is equipped with anything you might need to have a safe, productive expedition. Sometimes the Quark might not be the best option or is out of action for a variety of reasons. In these cases, you may also use the Intrepid.
 </p><p>Naturally, your equipment is going to need to go on the Quark in its cargo bay, before anything else. Thankfully, a hallway leads from your storage space by EVA right to the hangars. Some extra equipment may be in the Intrepid Hangar as well, so always make sure you double check you have everything!
 </p><p>After everything is stowed in the cargo bay, head into the main compartment and turn on the yellow-marked pump by the large, red-striped tank. Set the pressure to 5,000 kPa (you can max the pump out, but you don't need more than 5,000kPa). Now, set the pump leading from the CO2 canister nearby to the same value. Congrats, you're filling the Quark's thrusters! It's recommended, if you're going on a long voyage, to fill up the CO2 canister a bit more at Fuel Storage, next to the Intrepid Hangar, so you don't randomly run out of thrust. You can always ask for a Hangar Technician to do this if you're busy with other preparations.
 </p><p>When you're taking off, make sure to turn on your thrusters at the <b>engine console</b>. A good value for the thruster limiters is 50-60%. You can also boost your <b>acceleration limiter</b> at the <b>helm control console</b>, which allows you to move faster than the speed of nothing.
-</p><p>If you lack confidence in your ability to drive, you can also ask a <a href="../pages/bridge-crewman-a8a16d2c960f.html" title="Bridge Crewman" rel="noopener noreferrer">Bridge Crewman</a> to pilot the Quark for you. Chances are they'll be happy to help!
+</p><p>If you lack confidence in your ability to drive, you can also ask a <a href="../pages/bridge-crewman-a8a16d2c960f.html" rel="noopener noreferrer" title="Bridge Crewman">Bridge Crewman</a> to pilot the Quark for you. Chances are they'll be happy to help!
 </p>
-<div class="mw-heading mw-heading4"><h4 id="Where_do_I_go_again?"><span id="Where_do_I_go_again.3F"></span>Where do I go again?</h4></div>
+</div><div class="mw-heading mw-heading4"><h4 id="Where_do_I_go_again?"><span id="Where_do_I_go_again.3F"></span>Where do I go again?</h4></div><div data-guides-section="Where_do_I_go_again?" data-section-label="Where do I go again?">
 <p>Sometimes, Command or Engineering is lazy and either doesn't move the Horizon, or doesn't set up thrusters. In either case, it's your job to head to the away site of your choice and start spelunking!
 </p><p>By default, the Quark doesn't come equipped with the coordinates for every away site in the sector. However, at the start of every round, a <b>sensors readout</b> will be printed at every command console on the Horizon. This sensor readout tells you the bearing, in angular degrees, of where the away sites are from the original location of the Horizon. If a mysterious asteroid is bearing 90 degrees, the Horizon moving to the right means the bearing will be different. Make sure to mark down the location of the Horizon at the start of the shift!
-</p><p>You can get a sensor readout from the Pilot Room, which is to the right of the Intrepid Hangar. Walk right in and pick up the paper. If you are lazy, the <a href="../pages/bridge-crewman-a8a16d2c960f.html" title="Bridge Crewman" rel="noopener noreferrer">Bridge Crewman</a> can also fax you one.
-</p><p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Slime_genealogy.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="319" loading="lazy" src="https://wiki.aurorastation.org/images/9/9a/Slime_genealogy.png" width="318"></a></span>
+</p><p>You can get a sensor readout from the Pilot Room, which is to the right of the Intrepid Hangar. Walk right in and pick up the paper. If you are lazy, the <a href="../pages/bridge-crewman-a8a16d2c960f.html" rel="noopener noreferrer" title="Bridge Crewman">Bridge Crewman</a> can also fax you one.
+</p><p><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Slime_genealogy.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="319" loading="lazy" src="https://wiki.aurorastation.org/images/9/9a/Slime_genealogy.png" width="318"/></a></span>
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Recommended_Slimes">Recommended Slimes</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Recommended_Slimes">Recommended Slimes</h3></div><div data-guides-section="Recommended_Slimes" data-section-label="Recommended Slimes">
 <p>Keeping at least one pen producing <b>grey</b> slimes is a very good idea in order to have a sustainable monkey supply.
 </p><p><b>Purple</b> slimes produce slime steroids. These steroids, when fed to slimes before they are killed, will result in that slime producing three cores instead of one. Using them on grey slimes will therefore yield three times as many monkey cubes, and using one of a dark purple slime will yield three times as many rare metals, et cetera. Try harvesting a purple slime and then using the steroids from it on a second purple slime for even more steroid.
 </p><p><b>Cerulean</b> slimes produce extract enhancers. Apply an extract enhancer to a slime extract to give it three uses. It is possible to use a slime steroid on a slime, then use extract enhancers on the resulting extracts.
 </p><p><b>Silver</b> slimes produce food. Although some of the food will be inedible or poisonous, odds are you'll get something edible, saving you the trouble of going to the vending machines and preventing the usual situation of well-fed slimes and a hungry xenobiologist.
 </p><p><b>Sepia</b>, <b>Dark Purple</b>, and <b>Metal</b> slimes produce construction resources. Most useful if Mining is not active.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Population_Control">Population Control</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Population_Control">Population Control</h2></div><div data-guides-section="Population_Control" data-section-label="Population Control">
 <p>You should aim to have 1-6 slimes, depending on how many pens you wish to use. Trying to breed too many slimes will make them difficult to control, and if you run out (and have no grey slime extract to start over) your job for the shift is over.
 </p><p>Decide on how many slimes you think you can handle at once, keeping in mind that the adults split into four when sated.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="1-6_Baby_Slimes">1-6 Baby Slimes</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="1-6_Baby_Slimes">1-6 Baby Slimes</h3></div><div data-guides-section="1-6_Baby_Slimes" data-section-label="1-6 Baby Slimes">
 <p>If you need more extracts, put one monkey in the disposal and wait for the slime(s) to grow, then another and wait for the slime(s) to split.
 </p><p>As tempting as it may be, do not send in two monkeys at once. The slime might decide the second is a friend and refuse to eat it!
 </p><p>Stay in sight of the slimes to keep an eye on when they grow and split.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Adult_Slimes_Have_Split">Adult Slimes Have Split</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Adult_Slimes_Have_Split">Adult Slimes Have Split</h3></div><div data-guides-section="Adult_Slimes_Have_Split" data-section-label="Adult Slimes Have Split">
 <p>Time to kill one or more of the offspring! <b>Warning:</b> This is the part of the job that's most likely to get you killed.
 </p><p>Ideally, you want to do this the EXACT moment after the slime in the pen (You ARE keeping only one adult slime per pen, right?) has split.
 </p><p>Select which slime(s) you want to breed (If there is more than one, put each in its own empty pen or make room in a occupied one) and kill the rest with water.
 </p><p>Once you have them there, simply spray with water. Once the ones you don't want are dead, feed the remaining slimes, harvesting extracts as needed.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="A_Slime_Wants_to_be_Your_Special_Friend">A Slime Wants to be Your Special Friend</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="A_Slime_Wants_to_be_Your_Special_Friend">A Slime Wants to be Your Special Friend</h3></div><div data-guides-section="A_Slime_Wants_to_be_Your_Special_Friend" data-section-label="A Slime Wants to be Your Special Friend">
 <p>So you managed to piss it off, eh? With no water nearby, your safest bet is to push it off (click with an empty hand and disarm intent on the slime) and leg it. Hide in a locker and yell for help if they've broken loose and you can't get out of the lab, but it would be a good idea to let your rescuers know what is waiting for them once they arrive!
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Extract_Harvesting">Extract Harvesting</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Extract_Harvesting">Extract Harvesting</h2></div><div data-guides-section="Extract_Harvesting" data-section-label="Extract Harvesting">
 <p>To extract slime cores with the slime core extractor, click and drag a slime onto the extractor. The extractor will process the slime and eject two cores either onto its tile or into an adjacent slime core bag.
 </p><p>To extract slime cores on the operating table, drag the dead slime over to the operating table and set your intent to grab and click on the table to lay it down. Then use a scalpel on the slime twice. Use your circular saw to remove extracts until the slime is out of extracts. (Unless you used a slime steroid on the slime before killing it, there should be only one.)
 </p>
-<div class="mw-heading mw-heading2"><h2 id="Slime_Extracts">Slime Extracts</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Slime_Extracts">Slime Extracts</h2></div><div data-guides-section="Slime_Extracts" data-section-label="Slime Extracts">
 <p>Each slime extract contains 30u of slime jelly, a highly toxic substance, which can be drawn from it with a syringe or extracted by grinding the extract in a grinder. When using extracts to create other reagents, it is important to separate the slime jelly from the desired reagent. Slime Jelly is identical in appearance to Cherry Jelly, and can be used in many recipes that are normally made with Cherry Jelly; this will poison the resulting food.
 </p><p>When using slime extracts to create portals that will eject objects, be aware that the portal throws objects in a 3x3 radius around itself; the objects can hit anyone standing in the area and cause injury equivalent to a thrown object or an object ejected from a malfunctioning vending machine. Standing on the portal itself is safe.
 </p><p>When injecting extracts with phoron, remember that you have a limited quantity--five sheets--and cannot easily make more.
 </p><p><b>Grey Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Greybabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/b/b7/Greybabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Greybabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/b/b7/Greybabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>1u Blood: Creates a portal that ejects 4 total monkey cubes, then collapses. The cubes can hit you and cause bruises. Standing on the portal itself is safe.</li>
@@ -120,7 +157,7 @@ The Quark is the science department's shuttle, and as such is equipped with anyt
 <li>Potential Children: Grey, Orange, Purple, Blue, Metal.</li>
 <li>Potential Parents: Grey.</li></ul>
 <p><b>Orange Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Orangebabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/1/15/Orangebabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Orangebabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/1/15/Orangebabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>1u Blood: Creates 10u capsaicin inside the extract.</li>
@@ -128,7 +165,7 @@ The Quark is the science department's shuttle, and as such is equipped with anyt
 <li>Potential Children: Orange, Dark Purple, Yellow, Red</li>
 <li>Potential Parents: Grey, Orange, Yellow, Dark Purple, Red</li></ul>
 <p><b>Purple Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Purplebabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/8/8c/Purplebabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Purplebabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/8/8c/Purplebabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>1u Phoron:  Extract creates a bottle of slime steroid when injected with phoron. Slime steroid is a potent chemical mix that will cause a slime to generate more extract. Useful when used on grey slimes for monkeys, dark purple slimes for resources, or just about any slime you want to research thoroughly. Apply it to a baby slime before killing it, and it will have three cores when harvested manually, or four when harvested with the slime extractor.</li>
@@ -136,60 +173,60 @@ The Quark is the science department's shuttle, and as such is equipped with anyt
 <li>Potential Children: Purple, Dark Purple, Dark Blue, Green</li>
 <li>Potential Parents: Grey, Purple, Dark Purple, Dark Blue</li></ul>
 <p><b>Blue Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Bluebabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/0/0e/Bluebabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Bluebabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/0/0e/Bluebabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>1u Water: Creates 10u frost oil inside the extract.</li></ul></li>
 <li>Potential Children: Blue, Dark Blue, Silver, Pink</li>
 <li>Potential Parents: Grey, Blue, Dark Blue, Silver</li></ul>
 <p><b>Metal Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Metalbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/9a/Metalbabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Metalbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/9a/Metalbabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>1u Phoron: Creates a portal which ejects 30 sheets of metal and 15 sheets of plasteel. Expect the roboticist to want the products.</li></ul></li>
 <li>Potential Children: Metal, Yellow, Silver, Gold</li>
 <li>Potential Parents: Grey, Metal, Silver, Yellow</li></ul>
 <p><b>Dark Purple Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Darkpurplebabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/0/03/Darkpurplebabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Darkpurplebabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/0/03/Darkpurplebabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>1u Phoron: Creates a portal which ejects 8 sheets of gold, silver, and uranium, and 4 sheets of diamond.</li></ul></li>
 <li>Potential Children: Dark Purple, Orange, Purple, Sepia</li>
 <li>Potential Parents: Dark Purple, Orange, Purple</li></ul>
 <p><b>Dark Blue Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Darkbluebabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/0/0b/Darkbluebabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Darkbluebabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/0/0b/Darkbluebabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>1u Water: Creates a burst of cold after a short delay. This is useful for killing slimes in an area around you. The burst is not guaranteed to kill all slimes in the area, but will thin them out considerably. Useful as a failsafe, in case your slimes try to eat you or any visitors you may have in your lab.</li></ul></li>
 <li>Potential Children: Dark Blue, Purple, Blue, Cerulean</li>
 <li>Potential Parents: Dark Blue, Purple, Blue</li></ul>
 <p><b>Silver Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Silverbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/e/ee/Silverbabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Silverbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/e/ee/Silverbabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>1u Phoron: Creates a small number of random food items which can be literally anything edible, from the mundane to the exotic--including everything from perfectly edible dishes regularly seen in the kitchen to exotic meat and poisoned food. If you plan to eat slime-created food, it is recommended to scan each item with a reagent scanner beforehand, or else to know enough about food to determine which items may be poisonous.</li></ul></li>
 <li>Potential Children: Silver, Blue, Metal, Pyrite.</li>
 <li>Potential Parents: Silver, Blue, Metal</li></ul>
 <p><b>Yellow Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Yellowbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/2b/Yellowbabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Yellowbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/2b/Yellowbabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
-<ul><li>1u Blood: Extract creates an EMP after a short delay. It's a quite big blast as well, useful if that AI is onto your <a href="../pages/traitor-f2feacce5bb6.html" title="Traitor" rel="noopener noreferrer">tricks</a>.</li>
+<ul><li>1u Blood: Extract creates an EMP after a short delay. It's a quite big blast as well, useful if that AI is onto your <a href="../pages/traitor-f2feacce5bb6.html" rel="noopener noreferrer" title="Traitor">tricks</a>.</li>
 <li>1u Phoron: Extracts become self-recharging slime cores, equivalent to low grade power cells.</li>
 <li>1u Water: Extract glows, emitting light like a flashlight.</li></ul></li>
 <li>Potential Children: Yellow, Orange, Metal</li>
 <li>Potential Parents: Yellow, Orange, Metal</li></ul>
 <p><b>Red Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Redbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/1/1f/Redbabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Redbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/1/1f/Redbabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
-<ul><li>1u Blood: Makes nearby slimes rabid. Has some <a href="../pages/traitor-f2feacce5bb6.html" title="Traitor" rel="noopener noreferrer">fun</a> uses. Slimes will still pay attention to "friend" designations, and will not attack you if they consider you one.</li>
+<ul><li>1u Blood: Makes nearby slimes rabid. Has some <a href="../pages/traitor-f2feacce5bb6.html" rel="noopener noreferrer" title="Traitor">fun</a> uses. Slimes will still pay attention to "friend" designations, and will not attack you if they consider you one.</li>
 <li>10u Phoron: Creates 1u Red Nightshade in the extract.</li>
 <li>1u Sugar: Creates 8u Glycerol in the extract.</li></ul></li>
 <li>Potential Children: Red, Oil</li>
 <li>Potential Parents: Red, Orange</li></ul>
 <p><b>Green Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Greenbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/e/ef/Greenbabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Greenbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/e/ef/Greenbabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>10u Carbon and 10u Silver: Creates a bluespace crystal.</li>
@@ -197,7 +234,7 @@ The Quark is the science department's shuttle, and as such is equipped with anyt
 <li>Potential Children: Green, Black</li>
 <li>Potential Parents: Green, Purple</li></ul>
 <p><b>Pink Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pinkbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/8/80/Pinkbabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pinkbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/8/80/Pinkbabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>1u Phoron: Creates a bottle of docility potion, a potent chemical mix that will nullify a baby slime's powers, causing it to become docile and tame and letting you name it. You too can have your own pet, just like the HoP!</li>
@@ -205,14 +242,14 @@ The Quark is the science department's shuttle, and as such is equipped with anyt
 <li>Potential Children: Pink, Light Pink</li>
 <li>Potential Parents: Blue, Pink</li></ul>
 <p><b>Gold Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Goldbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/90/Goldbabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Goldbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/90/Goldbabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>10u Phoron: Creates a small number of hostile mobs.</li></ul></li>
 <li>Potential Children: Gold, Adamantine</li>
 <li>Potential Parents: Metal, Gold</li></ul>
 <p><b>Oil Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Oilbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/a/a7/Oilbabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Oilbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/a/a7/Oilbabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>1u Phoron: Creates an explosion after a short delay.</li>
@@ -220,28 +257,28 @@ The Quark is the science department's shuttle, and as such is equipped with anyt
 <li>Potential Children: Oil</li>
 <li>Potential parents: Oil, Red</li></ul>
 <p><b>Black Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Blackbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d6/Blackbabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Blackbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/d/d6/Blackbabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
-<ul><li>5u Phoron: Creates 1u Advanced Mutation Toxin within the extract. When injected, the toxin turns you into <a href="../pages/skrell-9ad7a2eabe6c.html#Slimes" title="Skrell" rel="noopener noreferrer">a baby slime</a>.</li></ul></li>
+<ul><li>5u Phoron: Creates 1u Advanced Mutation Toxin within the extract. When injected, the toxin turns you into <a href="../pages/skrell-9ad7a2eabe6c.html#Slimes" rel="noopener noreferrer" title="Skrell">a baby slime</a>.</li></ul></li>
 <li>Potential Children: Black</li>
 <li>Potential Parents: Black, Green</li></ul>
 <p><b>Light Pink Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Lightpinkbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/5/59/Lightpinkbabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Lightpinkbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/5/59/Lightpinkbabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>5u Phoron: Creates a bottle of advanced docility serum, a potent chemical mix that will nullify an adult slime's powers, causing it to become docile and tame. Now you can have a pet that is bigger than the HoP's!</li></ul></li>
 <li>Potential Children: Light Pink</li>
 <li>Potential Parents: Light Pink, Pink</li></ul>
 <p><b>Adamantine Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Adamantinebabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/26/Adamantinebabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Adamantinebabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/2/26/Adamantinebabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>5u Phoron: Creates a rune that can summon an adamantine golem, a player-controlled construct that will follow its creator's orders. If no player is available for the golem, the rune will fizzle, but can be re-used.</li></ul></li>
 <li>Potential Children: Adamantine</li>
 <li>Potential Parents: Adamantine, Gold</li></ul>
 <p><b>Sepia Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sepiababyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/5/5c/Sepiababyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Sepiababyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/5/5c/Sepiababyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>1u Blood: Creates a portal that ejects three pieces of Hide and three pieces of Leather.</li>
@@ -249,14 +286,14 @@ The Quark is the science department's shuttle, and as such is equipped with anyt
 <li>Potential Children: Sepia</li>
 <li>Potential Parents: Dark Purple</li></ul>
 <p><b>Cerulean Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ceruleanbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/96/Ceruleanbabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Ceruleanbabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/9/96/Ceruleanbabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>1u Phoron: Creates an Extract Enhancer, which can be applied to an extract to give it three uses instead of one.</li></ul></li>
 <li>Potential Children: Cerulean</li>
 <li>Potential Parents: Dark Blue</li></ul>
 <p><b>Pyrite Slime</b>
-<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pyritebabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/a/ab/Pyritebabyslime.png" width="32"></a></span>
+<span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pyritebabyslime.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/a/ab/Pyritebabyslime.png" width="32"/></a></span>
 </p>
 <ul><li>Inject the extract with:
 <ul><li>5u Bicaridine: Creates 10u Butazoline</li>
@@ -270,12 +307,12 @@ The Quark is the science department's shuttle, and as such is equipped with anyt
 <li>5u Sugar: Creates 10u Hyperzine</li></ul></li>
 <li>Potential Children: Pyrite</li>
 <li>Potential Parents: Silver</li></ul>
-<div class="mw-heading mw-heading2"><h2 id="Golems">Golems</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Golems">Golems</h2></div><div data-guides-section="Golems" data-section-label="Golems">
 <p>There are many types of golems, including metal, bronze or phoron, created by putting ten units of the material in question on top of the rune before summoning your golem. All have different stats, so experiment! Use various minerals to your advantage! Experiment: Which minerals can become a golem, and which cannot?
 </p>
-<pre><b>WARNING:</b> Phoron golems are extremely flammable; create phoron golems at your own risk!
+</div><pre><b>WARNING:</b> Phoron golems are extremely flammable; create phoron golems at your own risk!
 </pre>
-<div class="mw-heading mw-heading2"><h2 id="How_to_make_an_efficient_slime_farm">How to make an efficient slime farm</h2></div>
+<div class="mw-heading mw-heading2"><h2 id="How_to_make_an_efficient_slime_farm">How to make an efficient slime farm</h2></div><div data-guides-section="How_to_make_an_efficient_slime_farm" data-section-label="How to make an efficient slime farm">
 <ul><li>First of all: Get some water and kill/harvest one or two of your starting baby grey slimes. If the rest of your slimes die after that, or if they mutate into colors you don't like, you can use this extract to start over.</li></ul>
 <ul><li>Soak a monkey cube in water and feed it to the slime by dragging it to the disposal and putting it in. Engage the disposal and maintain line of sight to the slime while it eats the monkey. This helps ensure that the slime will not try to eat you, as you will be considered a friend. This sentiment is also passed to the new baby slimes when this one splits.</li></ul>
 <ul><li>Keep your slimes well-fed. If they are large and hungry enough, they will start trying to destroy the windows of their pens and may even escape. Next to your surgery room is a switch that activates blast doors that can be closed if your slimes get cranky.</li></ul>
@@ -283,7 +320,7 @@ The Quark is the science department's shuttle, and as such is equipped with anyt
 <ul><li>Don't run out of monkey cubes. For long-term experiments, this means maintaining a line of grey slimes in addition to whatever experimental breeding you are doing.</li></ul>
 <ul><li>Be prepared for injuries. Even slimes that see you as a "friend" may still glomp you, causing brute damage and potentially even breaking bones. If they are hungry enough or don't see you as a friend at all, they will also attempt to eat you, causing genetic damage. It's advisable to keep your suit sensors on full (tracking beacon included) so that medical personnel can find you if you are badly hurt. Genetic damage is not visible on the sensors, but if medical is paying attention they will see your heart rate spike when you are in pain. If you cannot get to Medical on your own and need to call for help, try to get past your blast doors and to the hallway. If you are too hurt to do this, it will take rescue a while to get to you since Xenobiology is behind several locked doors.</li></ul>
 <ul><li>Xenobiology includes a basic NanoMed vendor by the operating area which may help you treat minor injuries, or stay alive longer after major ones.</li></ul>
-<div class="mw-heading mw-heading2"><h2 id="Interacting_with_Other_Departments">Interacting with Other Departments</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="Interacting_with_Other_Departments">Interacting with Other Departments</h2></div><div data-guides-section="Interacting_with_Other_Departments" data-section-label="Interacting with Other Departments">
 <p>As a xenobiologist, you'll spend most of your time behind your blast doors, dealing with your dangerous subjects. However, you too are a useful member of the crew.
 </p><p><b>Research</b> will appreciate rare metals from dark purple slimes, bluespace crystals from green slimes, and a few extra slime cores to scan in their destructive analyzer. If there are no miners on duty, prioritize Research and the mechanist's workshop. You will also want to work with Research to analyze the more exotic properties of your slimes--especially since they have access to Research's chemistry lab, and you do not.
 </p><p><b>Command</b> is useful for getting chemistry lab access; and of course, you are responsible for reporting experimental results to the research director.
@@ -294,16 +331,16 @@ The Quark is the science department's shuttle, and as such is equipped with anyt
 </p><p><b>Service</b> may (or may not) appreciate delivery of capsaicin, frost oil, or slime-created foods and food ingredients. Be careful to deliver only edible, non-toxic food (unless delivering poison is your intent, of course).
 </p><p><b>Emergency responders</b>--usually medics, security teams, and firefighters from Engineering--may be needed to fight enraged slimes, rampaging summoned monsters, or phoron fires, or to rescue you from your own slimes or their toxins. To maintain good relationships with Medical, remember to keep your suit sensors maximized whenever your job gets dangerous (unless you prioritize privacy over safety, that is). Always warn emergency responders of any dangers they may encounter. If you are contaminated with phoron, remove contaminated clothes (no one cares about modesty in an emergency) and warn responders that you are contaminated. If you have started a fire or created a breach to vacuum, warn responders about the fire or the breach.
 </p><p>You will also, occasionally, become an emergency responder yourself. Slimes may emerge in a completely random location on the ship, and the ship's announcement system will alert the crew of this. The slimes will initially be relatively docile, but they become hungry quickly and must be dealt with. Remember that not everyone knows how to kill slimes, and advise any responders that they should use fire extinguishers or buckets of water; or just take care of the problem yourself.
-</p><p>The ship may also encounter other varieties of xenofauna, and since you're the closest thing to an expert on exotic critters, you may be drafted to examine, contain, analyze, or consult with the rest of the crew on everything from relatively ordinary Greimorians and Space Carp to <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">things</a> <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">you've</a> <a href="../pages/borer-d557365cabe1.html" title="Borer" rel="noopener noreferrer">never</a> <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">heard of</a>, or heard only rumors and theories about.
+</p><p>The ship may also encounter other varieties of xenofauna, and since you're the closest thing to an expert on exotic critters, you may be drafted to examine, contain, analyze, or consult with the rest of the crew on everything from relatively ordinary Greimorians and Space Carp to <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">things</a> <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">you've</a> <a href="../pages/borer-d557365cabe1.html" rel="noopener noreferrer" title="Borer">never</a> <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">heard of</a>, or heard only rumors and theories about.
 </p>
-<div class="mw-heading mw-heading2"><h2 id="So_You're_a_Traitor"><span id="So_You.27re_a_Traitor"></span>So You're a Traitor</h2></div>
+</div><div class="mw-heading mw-heading2"><h2 id="So_You're_a_Traitor"><span id="So_You.27re_a_Traitor"></span>So You're a Traitor</h2></div><div data-guides-section="So_You&#x27;re_a_Traitor" data-section-label="So You&#x27;re a Traitor">
 <p>Xenobiology gives you access to a few unique resources, including hostile animals (including a few very deadly ones), unfailingly loyal golems, teleportation, and instant EMPs, fires, or explosions. Releasing the slimes is somewhat viable, but you will likely get caught doing so and baby slimes are rather tame (unless you have red slime essence to make them rabid).
 </p><p>You do have access to some of the science wing, and can probably talk your way into other parts. You also have access to a crematorium--pretty handy for disposing of evidence, and also for throwing in anyone who has been stuck with a parapen. Xenobiology is also pretty isolated, and you may be able to get away with, say, abducting assistants as test subjects. As a traitor, your xenobiologist makes a great mad scientist.
 </p><p>Your slime cores give you access to fire, explosions, EMPs, rare minerals to bribe people with, and slime jelly to kill people with, as well as some unusual effects like the silver slime's random food generation. If the chef is also a traitor, or if you can frame the chef, you may be able to do some damage by sneaking slime jelly into the crew's food supply.
 </p><p>Pyrite slime cores can give you access to dextrotoxin to paralyze others and hyperzine to speed you up.
-</p><p>If all else fails, your traitor xenobiologist may decide they're tired of being human and decide to become a <a href="../pages/skrell-9ad7a2eabe6c.html#Slimes" title="Skrell" rel="noopener noreferrer">slime</a> instead... and if people get eaten along the way, well, they shouldn't have looked so delicious!
+</p><p>If all else fails, your traitor xenobiologist may decide they're tired of being human and decide to become a <a href="../pages/skrell-9ad7a2eabe6c.html#Slimes" rel="noopener noreferrer" title="Skrell">slime</a> instead... and if people get eaten along the way, well, they shouldn't have looked so delicious!
 </p>
-<center>
+</div><center>
 <div class="table-scroll"><table class="mw-collapsible mw-collapsed wikitable">
 <tbody><tr>
 <td colspan="2"><div><b>Guides of the Horizon</b></div>
@@ -311,52 +348,52 @@ The Quark is the science department's shuttle, and as such is equipped with anyt
 <tr>
 <td><b>General</b>
 </td>
-<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" rel="noopener noreferrer" title="Getting Started">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" rel="noopener noreferrer" title="Combat">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">Guide to EVA</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Guide to Communication</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>
 </td></tr>
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">Guide to Paperwork</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" rel="noopener noreferrer" title="Guide to Command">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" rel="noopener noreferrer" title="Guide to Paperwork">Guide to Paperwork</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" rel="noopener noreferrer" title="Guide to Faxes">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Construction">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Advanced Construction">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" rel="noopener noreferrer" title="Hacking">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" rel="noopener noreferrer" title="Solars">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" rel="noopener noreferrer" title="Guide to Shields">Shields</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" title="Guide to Chemistry" rel="noopener noreferrer">Guide to Chemistry</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" rel="noopener noreferrer" title="Guide to Chemistry">Guide to Chemistry</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/guide-to-mining-738263bb8077.html" title="Guide to Mining" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html#Shuttle_Maintenance" title="Guide to Piloting" rel="noopener noreferrer">Guide to Shuttle Maintenance</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html#Operations" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a>
+<td><a href="../pages/guide-to-mining-738263bb8077.html" rel="noopener noreferrer" title="Guide to Mining">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html#Shuttle_Maintenance" rel="noopener noreferrer" title="Guide to Piloting">Guide to Shuttle Maintenance</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html#Operations" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a>
 </td></tr>
 <tr>
 <td><b>Civilian</b>
 </td>
-<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" rel="noopener noreferrer" title="Guide to Food">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" rel="noopener noreferrer" title="Guide to Drinks">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">Cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">Cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" rel="noopener noreferrer" title="Psionics">Guide to Psionics</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Ninja">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" rel="noopener noreferrer" title="Improvised Weapons">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>
 </td></tr></tbody></table></div>
 </center>
 <center>
@@ -367,58 +404,54 @@ The Quark is the science department's shuttle, and as such is equipped with anyt
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/captain-2e786c488b83.html" title="Captain" rel="noopener noreferrer">Captain</a> - <a href="../pages/executive-officer-7fcb105b1fb6.html" title="Executive Officer" rel="noopener noreferrer">Executive Officer</a> - <a href="../pages/head-of-security-9e02d887355f.html" title="Head of Security" rel="noopener noreferrer">Head of Security</a> - <a href="../pages/chief-engineer-9fc064ed0285.html" title="Chief Engineer" rel="noopener noreferrer">Chief Engineer</a> - <a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer">Research Director</a> - <a href="../pages/chief-medical-officer-46d61938acec.html" title="Chief Medical Officer" rel="noopener noreferrer">Chief Medical Officer</a> - <a href="../pages/operations-manager-0466b3895491.html" title="Operations Manager" rel="noopener noreferrer">Operations Manager</a>
+<td><a href="../pages/captain-2e786c488b83.html" rel="noopener noreferrer" title="Captain">Captain</a> - <a href="../pages/executive-officer-7fcb105b1fb6.html" rel="noopener noreferrer" title="Executive Officer">Executive Officer</a> - <a href="../pages/head-of-security-9e02d887355f.html" rel="noopener noreferrer" title="Head of Security">Head of Security</a> - <a href="../pages/chief-engineer-9fc064ed0285.html" rel="noopener noreferrer" title="Chief Engineer">Chief Engineer</a> - <a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director">Research Director</a> - <a href="../pages/chief-medical-officer-46d61938acec.html" rel="noopener noreferrer" title="Chief Medical Officer">Chief Medical Officer</a> - <a href="../pages/operations-manager-0466b3895491.html" rel="noopener noreferrer" title="Operations Manager">Operations Manager</a>
 </td></tr>
 <tr>
 <td><b>Command  Support</b>
 </td>
-<td><a href="../pages/corporate-liaison-8bfc345fd318.html" title="Corporate Liaison" rel="noopener noreferrer">Corporate Liaison</a> - <a href="../pages/consular-officer-391cf3bfd42c.html" title="Consular Officer" rel="noopener noreferrer">Consular Officer</a> - <a href="../pages/bridge-crewman-a8a16d2c960f.html" title="Bridge Crewman" rel="noopener noreferrer">Bridge Crewman</a>
+<td><a href="../pages/corporate-liaison-8bfc345fd318.html" rel="noopener noreferrer" title="Corporate Liaison">Corporate Liaison</a> - <a href="../pages/consular-officer-391cf3bfd42c.html" rel="noopener noreferrer" title="Consular Officer">Consular Officer</a> - <a href="../pages/bridge-crewman-a8a16d2c960f.html" rel="noopener noreferrer" title="Bridge Crewman">Bridge Crewman</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Security Officer</a> - <a href="../pages/warden-81258b7c45d5.html" title="Warden" rel="noopener noreferrer">Warden</a> - <a href="../pages/investigator-d8c079186055.html" title="Investigator" rel="noopener noreferrer">Investigator</a> - <a href="../pages/security-officer-0f25834dcaf7.html#Security_Cadet" title="Security Officer" rel="noopener noreferrer">Security Cadet</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Security Officer</a> - <a href="../pages/warden-81258b7c45d5.html" rel="noopener noreferrer" title="Warden">Warden</a> - <a href="../pages/investigator-d8c079186055.html" rel="noopener noreferrer" title="Investigator">Investigator</a> - <a href="../pages/security-officer-0f25834dcaf7.html#Security_Cadet" rel="noopener noreferrer" title="Security Officer">Security Cadet</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/engineer-d93352a70395.html" title="Engineer" rel="noopener noreferrer">Engineer</a> - <a href="../pages/atmospheric-technician-b52fd0da3891.html" title="Atmospheric Technician" rel="noopener noreferrer">Atmospheric Technician</a> - <a class="mw-redirect" href="../pages/engineer-d93352a70395.html#Engineering_Apprentice" title="Station Engineer" rel="noopener noreferrer">Engineering Apprentice</a>
+<td><a href="../pages/engineer-d93352a70395.html" rel="noopener noreferrer" title="Engineer">Engineer</a> - <a href="../pages/atmospheric-technician-b52fd0da3891.html" rel="noopener noreferrer" title="Atmospheric Technician">Atmospheric Technician</a> - <a class="mw-redirect" href="../pages/engineer-d93352a70395.html#Engineering_Apprentice" rel="noopener noreferrer" title="Station Engineer">Engineering Apprentice</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/surgeon-6593566902f3.html" title="Surgeon" rel="noopener noreferrer">Surgeon</a> - <a href="../pages/physician-a8540cd63ed0.html" title="Physician" rel="noopener noreferrer">Physician</a> - <a href="../pages/paramedic-2c7261dd24da.html" title="Paramedic" rel="noopener noreferrer">Paramedic</a> - <a href="../pages/psychologist-f62c3b20cdde.html" title="Psychologist" rel="noopener noreferrer">Psychologist</a> - <a href="../pages/pharmacist-8bef5e3f6a15.html" title="Pharmacist" rel="noopener noreferrer">Pharmacist</a> - <a href="../pages/medical-intern-405044b785a4.html" title="Medical Intern" rel="noopener noreferrer">Medical Intern</a>
+<td><a href="../pages/surgeon-6593566902f3.html" rel="noopener noreferrer" title="Surgeon">Surgeon</a> - <a href="../pages/physician-a8540cd63ed0.html" rel="noopener noreferrer" title="Physician">Physician</a> - <a href="../pages/paramedic-2c7261dd24da.html" rel="noopener noreferrer" title="Paramedic">Paramedic</a> - <a href="../pages/psychologist-f62c3b20cdde.html" rel="noopener noreferrer" title="Psychologist">Psychologist</a> - <a href="../pages/pharmacist-8bef5e3f6a15.html" rel="noopener noreferrer" title="Pharmacist">Pharmacist</a> - <a href="../pages/medical-intern-405044b785a4.html" rel="noopener noreferrer" title="Medical Intern">Medical Intern</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/scientist-1532e258d9c4.html" title="Scientist" rel="noopener noreferrer">Scientist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" title="Xenoarcheologist" rel="noopener noreferrer">Xenoarcheologist</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Xenobiologist</a> - <a href="../pages/xenobotanist-5a22bf3f4b89.html" title="Xenobotanist" rel="noopener noreferrer">Xenobotanist</a> - <a href="../pages/scientist-1532e258d9c4.html#Research_Intern" title="Scientist" rel="noopener noreferrer">Research Intern</a>
+<td><a href="../pages/scientist-1532e258d9c4.html" rel="noopener noreferrer" title="Scientist">Scientist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Xenoarcheologist">Xenoarcheologist</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Xenobiologist</a> - <a href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Xenobotanist">Xenobotanist</a> - <a href="../pages/scientist-1532e258d9c4.html#Research_Intern" rel="noopener noreferrer" title="Scientist">Research Intern</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/hangar-technician-248d26500b7a.html" title="Hangar Technician" rel="noopener noreferrer">Hangar Technician</a> - <a href="../pages/shaft-miner-7d47998b1e71.html" title="Shaft Miner" rel="noopener noreferrer">Shaft Miner</a> - <a href="../pages/machinist-57c1cdb9d5e8.html" title="Machinist" rel="noopener noreferrer">Machinist</a>
+<td><a href="../pages/hangar-technician-248d26500b7a.html" rel="noopener noreferrer" title="Hangar Technician">Hangar Technician</a> - <a href="../pages/shaft-miner-7d47998b1e71.html" rel="noopener noreferrer" title="Shaft Miner">Shaft Miner</a> - <a href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Machinist">Machinist</a>
 </td></tr>
 <tr>
 <td><b>Service</b>
 </td>
-<td><a href="../pages/assistant-391e40515277.html" title="Assistant" rel="noopener noreferrer">Assistant</a> - <a href="../pages/off-duty-crewman-033c9028508a.html" title="Off-Duty Crewman" rel="noopener noreferrer">Off-Duty Crewman</a> - <a href="../pages/passenger-e16c206f617c.html" title="Passenger" rel="noopener noreferrer">Passenger</a> - <a href="../pages/bartender-3e627e8349af.html" title="Bartender" rel="noopener noreferrer">Bartender</a> - <a href="../pages/chef-a9464b40959d.html" title="Chef" rel="noopener noreferrer">Chef</a> - <a href="../pages/chaplain-6792613fe668.html" title="Chaplain" rel="noopener noreferrer">Chaplain</a> - <a href="../pages/librarian-24f57581408a.html" title="Librarian" rel="noopener noreferrer">Librarian</a> - <a href="../pages/janitor-944cbfb2604e.html" title="Janitor" rel="noopener noreferrer">Janitor</a> - <a href="../pages/botanist-8919a27248eb.html" title="Botanist" rel="noopener noreferrer">Botanist</a> - <a href="../pages/corporate-reporter-666965cfb72a.html" title="Corporate Reporter" rel="noopener noreferrer">Corporate Reporter</a>
+<td><a href="../pages/assistant-391e40515277.html" rel="noopener noreferrer" title="Assistant">Assistant</a> - <a href="../pages/off-duty-crewman-033c9028508a.html" rel="noopener noreferrer" title="Off-Duty Crewman">Off-Duty Crewman</a> - <a href="../pages/passenger-e16c206f617c.html" rel="noopener noreferrer" title="Passenger">Passenger</a> - <a href="../pages/bartender-3e627e8349af.html" rel="noopener noreferrer" title="Bartender">Bartender</a> - <a href="../pages/chef-a9464b40959d.html" rel="noopener noreferrer" title="Chef">Chef</a> - <a href="../pages/chaplain-6792613fe668.html" rel="noopener noreferrer" title="Chaplain">Chaplain</a> - <a href="../pages/librarian-24f57581408a.html" rel="noopener noreferrer" title="Librarian">Librarian</a> - <a href="../pages/janitor-944cbfb2604e.html" rel="noopener noreferrer" title="Janitor">Janitor</a> - <a href="../pages/botanist-8919a27248eb.html" rel="noopener noreferrer" title="Botanist">Botanist</a> - <a href="../pages/corporate-reporter-666965cfb72a.html" rel="noopener noreferrer" title="Corporate Reporter">Corporate Reporter</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">Cyborg</a> - <a href="../pages/personal-ai-f7001737203e.html" title="Personal AI" rel="noopener noreferrer">Personal AI</a>
+<td><a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">Cyborg</a> - <a href="../pages/personal-ai-f7001737203e.html" rel="noopener noreferrer" title="Personal AI">Personal AI</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/merchant-1da9a0427225.html" title="Merchant" rel="noopener noreferrer">Merchant</a> - <a href="../pages/guide-to-ghost-roles-7ab6b6e7c44f.html" title="Guide to Ghost Roles" rel="noopener noreferrer">Ghost Roles</a>
+<td><a href="../pages/merchant-1da9a0427225.html" rel="noopener noreferrer" title="Merchant">Merchant</a> - <a href="../pages/guide-to-ghost-roles-7ab6b6e7c44f.html" rel="noopener noreferrer" title="Guide to Ghost Roles">Ghost Roles</a>
 </td></tr></tbody></table></div>
 </center>
-
-
-
-
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Xenobiology">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

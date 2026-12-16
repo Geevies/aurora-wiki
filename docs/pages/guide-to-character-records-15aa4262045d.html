@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Character Records · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,20 +30,55 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Guide to Character Records</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Character_Records">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
-    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Aurora_Record_Generator">Aurora Record Generator</a></li><li><a href="#Medical_Records">Medical Records</a></li><li><a href="#Employment_Records">Employment Records</a></li><li><a href="#Security_Records">Security Records</a></li><li><a href="#Employment_Record">Employment Record</a></li><li><a href="#Medical_Record_Example">Medical Record Example</a></li><li><a href="#Security_Records_Example">Security Records Example</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><p>When creating a character, you may want to fill out their Medical Records, Employment Records, and Security Records.
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Guide to Character Records</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Character_Records">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
+    <section class="guides-editor" data-guides-page="guide-to-character-records-15aa4262045d" data-guides-state="edits/guide-to-character-records-15aa4262045d.json" data-guides-revision="3d4941254f393326cb88b1cfbcee6425f30584ce154c240c2a091fdd0f425428" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Aurora_Record_Generator">Aurora Record Generator</a></li><li><a href="#Medical_Records">Medical Records</a></li><li><a href="#Employment_Records">Employment Records</a></li><li><a href="#Security_Records">Security Records</a></li><li><a href="#Employment_Record">Employment Record</a></li><li><a href="#Medical_Record_Example">Medical Record Example</a></li><li><a href="#Security_Records_Example">Security Records Example</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div data-guides-section="intro" data-section-label="Introduction"><p>When creating a character, you may want to fill out their Medical Records, Employment Records, and Security Records.
 These are found on the bottom right of the General tab.
 </p><p>Some tips:
 </p>
 <ol><li>Cross Reference. Make sure that all your dates line up with both each other, and a reasonable level of realism.</li>
 <li>Keep it simple. Abbreviate, cut short, and even just refer to non-existent external files if you need to. If you don't, you may find you run out of space, as the records do have a limit, remember.</li>
 <li>Make it believable, even if it seems silly. This mainly applies for the previous jobs, arrest history and education. Make up some places and such, even if the names are basic or somewhat silly, use them! Mostly for schools I stick to just the city they're in (Say, Olympia) and then take the level of education (Say, University) and then clump them together (Olympia University). You can add variety, like saying Olympia University of Medicine/Law/Robotics/Science, etc., but just make it semi-believable.</li></ol>
-
-<h3><span class="mw-headline" id="Aurora_Record_Generator">Aurora Record Generator</span></h3>
+</div><h3><span class="mw-headline" id="Aurora_Record_Generator">Aurora Record Generator</span></h3><div data-guides-section="Aurora_Record_Generator" data-section-label="Aurora Record Generator">
 <p><b>One developer has created a very comprehensive records generator. You are under no obligation to use it, however, it can make setting up records a lot more speedy, a lot more simple, and a lot less tedious. <a class="external text" href="https://github.com/Aurorastation/character-records-generator/releases" rel="noopener noreferrer">Use at your leisure</a>.</b>
 </p><p>To download, click the ARGv-##.zip file link. It will automatically begin downloading.
 </p>
-<div class="toccolours mw-collapsible mw-collapsed">
+</div><div class="toccolours mw-collapsible mw-collapsed">
 <p>Records examples - Click to reveal.
 </p>
 <div class="mw-collapsible-content">==Alternative Records formats==
@@ -115,7 +152,7 @@ EMPLOYMENT HISTORY - Listed below in chronological order, where possible:
 
 HIRING AGENT NOTES: [Name a random personnel officer from CC and then notes. See example record for more info]
 </pre>
-<ul><li>To pick a relevant education, refer to your <a href="../pages/job-guides-1c4d25e3ea6e.html" title="Job Guides" rel="noopener noreferrer">job guide</a>.</li></ul>
+<ul><li>To pick a relevant education, refer to your <a href="../pages/job-guides-1c4d25e3ea6e.html" rel="noopener noreferrer" title="Job Guides">job guide</a>.</li></ul>
 <h3><span class="mw-headline" id="Security_Records">Security Records</span></h3>
 <pre>FULL NAME: [surname, forename middlename]
 BIRTHDATE: [DD/MM/YYYY]

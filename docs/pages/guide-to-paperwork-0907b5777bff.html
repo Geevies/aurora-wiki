@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Paperwork · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,74 +30,109 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Guide to Paperwork</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Paperwork">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
-    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Writing">Writing</a></li><li><a href="#Formatting_Paper">Formatting Paper</a></li><li><a href="#Signature">Signature</a></li><li><a href="#Field">Field</a></li><li><a href="#New_Lines">New Lines</a></li><li><a href="#Bold">Bold</a></li><li><a href="#Italics">Italics</a></li><li><a href="#Underlining">Underlining</a></li><li><a href="#Centering">Centering</a></li><li><a href="#Lists">Lists</a></li><li><a href="#Large_Text">Large Text</a></li><li><a href="#Small_Text">Small Text</a></li><li><a href="#Horizontal_rules">Horizontal rules</a></li><li><a href="#Major_Corporate_Logos">Major Corporate Logos</a></li><li><a href="#Major_Political_Flags">Major Political Flags</a></li><li><a href="#Different_Languages">Different Languages</a></li><li><a href="#Request_Consoles">Request Consoles</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><p>Writing is an integral part to paperwork and writing books! If you want to write an official department memo, or a good looking book, you're gonna have to know how to write it.
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Guide to Paperwork</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Paperwork">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
+    <section class="guides-editor" data-guides-page="guide-to-paperwork-0907b5777bff" data-guides-state="edits/guide-to-paperwork-0907b5777bff.json" data-guides-revision="a0cddd6ba1eb4e3fb132474c6d5335815bb665f72838ae941c91e34119c969bf" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Writing">Writing</a></li><li><a href="#Formatting_Paper">Formatting Paper</a></li><li><a href="#Signature">Signature</a></li><li><a href="#Field">Field</a></li><li><a href="#New_Lines">New Lines</a></li><li><a href="#Bold">Bold</a></li><li><a href="#Italics">Italics</a></li><li><a href="#Underlining">Underlining</a></li><li><a href="#Centering">Centering</a></li><li><a href="#Lists">Lists</a></li><li><a href="#Large_Text">Large Text</a></li><li><a href="#Small_Text">Small Text</a></li><li><a href="#Horizontal_rules">Horizontal rules</a></li><li><a href="#Major_Corporate_Logos">Major Corporate Logos</a></li><li><a href="#Major_Political_Flags">Major Political Flags</a></li><li><a href="#Different_Languages">Different Languages</a></li><li><a href="#Request_Consoles">Request Consoles</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div data-guides-section="intro" data-section-label="Introduction"><p>Writing is an integral part to paperwork and writing books! If you want to write an official department memo, or a good looking book, you're gonna have to know how to write it.
 </p><p>All official forms can be found and printed in request consoles on ship.
 </p><p>To properly understand this, you need a basic grasp of BBCode or HTML. But don't worry, even if you don't know either, just try copy pasting the examples and replacing the text with your own! Once you're comfortable with that, try experimenting with what works together and how.
 </p>
-
-<h2><span class="mw-headline" id="Writing">Writing</span></h2>
+</div><h2><span class="mw-headline" id="Writing">Writing</span></h2><div data-guides-section="Writing" data-section-label="Writing">
 <p>Writing is performed on paper using any standard writing utensil.
 </p>
 <ul><li><b>Pens</b> come in a few different colors, black or blue by default, and some departments are provided with red pens. Pens have a variety of functions!</li>
 <li><b>Crayons</b> work much like pens, except that they are always bold, and lack the list, horizontal rule, and small tags.</li></ul>
-<h2><span class="mw-headline" id="Formatting_Paper">Formatting Paper</span></h2>
-<h3><span class="mw-headline" id="Signature">Signature</span></h3>
+</div><h2><span class="mw-headline" id="Formatting_Paper">Formatting Paper</span></h2>
+<h3><span class="mw-headline" id="Signature">Signature</span></h3><div data-guides-section="Signature" data-section-label="Signature">
 <p>To sign your name, use the [sign] tag. Remember that <b>if you use the [sign] tag, your signature is unique and cannot be forged in most cases.</b>
 </p>
-<pre>Your signature: [sign]</pre>
-<h3><span class="mw-headline" id="Field">Field</span></h3>
+</div><pre>Your signature: [sign]</pre>
+<h3><span class="mw-headline" id="Field">Field</span></h3><div data-guides-section="Field" data-section-label="Field">
 <p>To insert a field from which you can start writing (instead of just using the bottom of the paper), use the [field] tag.
 </p>
-<pre>Reason for Request: [field]</pre>
-<h3><span class="mw-headline" id="New_Lines">New Lines</span></h3>
+</div><pre>Reason for Request: [field]</pre>
+<h3><span class="mw-headline" id="New_Lines">New Lines</span></h3><div data-guides-section="New_Lines" data-section-label="New Lines">
 <p>New lines can be created by using the [br] tag. Without this, anything you write will continue on the same line until it reaches the end of the page.
 </p>
-<pre>text above
+</div><pre>text above
 [br]
 text below</pre>
-<h3><span class="mw-headline" id="Bold">Bold</span></h3>
+<h3><span class="mw-headline" id="Bold">Bold</span></h3><div data-guides-section="Bold" data-section-label="Bold">
 <p>To make text bold, enclose it within the [b] and [/b] tags.
 </p>
-<pre>[b]This text is going to be bold.[/b] This text is not.</pre>
-<h3><span class="mw-headline" id="Italics">Italics</span></h3>
+</div><pre>[b]This text is going to be bold.[/b] This text is not.</pre>
+<h3><span class="mw-headline" id="Italics">Italics</span></h3><div data-guides-section="Italics" data-section-label="Italics">
 <p>To italicize text, enclose it within the [i] and [/i] tags.
 </p>
-<pre>[i]This text is italicized.[/i] This text is not.</pre>
-<h3><span class="mw-headline" id="Underlining">Underlining</span></h3>
+</div><pre>[i]This text is italicized.[/i] This text is not.</pre>
+<h3><span class="mw-headline" id="Underlining">Underlining</span></h3><div data-guides-section="Underlining" data-section-label="Underlining">
 <p>To underline text, enclose it within the [u] and [/u] tags.
 </p>
-<pre>[u]This text is underlined.[/u] This text is not.</pre>
-<h3><span class="mw-headline" id="Centering">Centering</span></h3>
+</div><pre>[u]This text is underlined.[/u] This text is not.</pre>
+<h3><span class="mw-headline" id="Centering">Centering</span></h3><div data-guides-section="Centering" data-section-label="Centering">
 <p>To center text, enclose it with the [center] and [/center] tags.
 </p>
-<pre>[center]Type the center tags onto the paper like this![/center]
+</div><pre>[center]Type the center tags onto the paper like this![/center]
 </pre>
-<h3><span class="mw-headline" id="Lists">Lists</span></h3>
+<h3><span class="mw-headline" id="Lists">Lists</span></h3><div data-guides-section="Lists" data-section-label="Lists">
 <p>Create a list by using the [list] and [/list] tags. For every entry in your list, add a [*] in front of your entry.
 For example;
 </p>
-<pre>[list][*]Bullet one.[*]Bullet two.[/list]
+</div><pre>[list][*]Bullet one.[*]Bullet two.[/list]
 </pre>
-<h3><span class="mw-headline" id="Large_Text">Large Text</span></h3>
+<h3><span class="mw-headline" id="Large_Text">Large Text</span></h3><div data-guides-section="Large_Text" data-section-label="Large Text">
 <p>Make text larger, enclose it within the [large] and [/large] tags. Large text like this can be used for emphasis or for titles.
 </p>
-<pre>[large]This text is much larger[/large] than this text.</pre>
-<h3><span class="mw-headline" id="Small_Text">Small Text</span></h3>
+</div><pre>[large]This text is much larger[/large] than this text.</pre>
+<h3><span class="mw-headline" id="Small_Text">Small Text</span></h3><div data-guides-section="Small_Text" data-section-label="Small Text">
 <p>To shrink text, enclose it with the [small] and [/small] tags.
 Shrunken text can be used to fit more information onto your paper.
 </p>
-<pre>[small]This text is very small![/small] This text is normal-sized.</pre>
-<h3><span class="mw-headline" id="Horizontal_rules">Horizontal rules</span></h3>
+</div><pre>[small]This text is very small![/small] This text is normal-sized.</pre>
+<h3><span class="mw-headline" id="Horizontal_rules">Horizontal rules</span></h3><div data-guides-section="Horizontal_rules" data-section-label="Horizontal rules">
 <p>To add a horizontal rule, use the [hr] tag.
 </p>
-<pre>text above
+</div><pre>text above
 [hr]
 text below</pre>
-<h3><span class="mw-headline" id="Major_Corporate_Logos">Major Corporate Logos</span></h3>
+<h3><span class="mw-headline" id="Major_Corporate_Logos">Major Corporate Logos</span></h3><div data-guides-section="Major_Corporate_Logos" data-section-label="Major Corporate Logos">
 <p>To add the logo of some of the major entities, use the [logo] tag as a root, then add the appropriate suffix. <b>All corporate logos have small versions, which can be used by adding "_small" after the company name.</b>  Example: [logo_scc_small]
 </p>
-<pre>NanoTrasen Logo: [logo_nt]
+</div><pre>NanoTrasen Logo: [logo_nt]
 SCC Logo: [logo_scc]
 Zeng-Hu Logo: [logo_zh]
 Idris Incorporated Logo: [logo_idris]
@@ -105,10 +142,10 @@ Hephaestus Industries Logo: [logo_hp]
 Orion Express Logo: [logo_orion]
 PMCG Logo: [logo_pmcg]
 Golden Deep Logo: [logo_golden]</pre>
-<h3><span class="mw-headline" id="Major_Political_Flags">Major Political Flags</span></h3>
+<h3><span class="mw-headline" id="Major_Political_Flags">Major Political Flags</span></h3><div data-guides-section="Major_Political_Flags" data-section-label="Major Political Flags">
 <p>To add the flag of some of the major entities, use the [flag] tag as a root, then add the appropriate suffix. <b>All national flags listed here have small versions, which can be used by adding "_small" after the national identifier.</b> Example: [flag_be_small]
 </p>
-<pre>Republic of Biesel Flag: [flag_be]
+</div><pre>Republic of Biesel Flag: [flag_be]
 Sol Alliance Flag: [flag_sol]
 Coalition of Colonies Flag: [flag_coc]
 Republic of Elyra Flag: [flag_elyra]
@@ -118,15 +155,15 @@ Izweski Nation Flag: [flag_izweski]
 People's Republic of Adhomai Flag: [flag_pra]
 Democratic People's Republic of Adhomai Flag: [flag_dpra]
 New Kingdom of Adhomai Flag: [flag_nka]</pre>
-<h3><span class="mw-headline" id="Different_Languages">Different Languages</span></h3>
+<h3><span class="mw-headline" id="Different_Languages">Different Languages</span></h3><div data-guides-section="Different_Languages" data-section-label="Different Languages">
 <p>To write in a different language, enclose the text within the [lang=x], and [/lang] tags, with x being the variable for the language when speaking. For example, [lang=1] will write in Solarian Common.
 </p>
-<pre>[lang=x] text [/lang]</pre>
-<h2><span class="mw-headline" id="Request_Consoles"><a href="https://wiki.aurorastation.org/index.php/File:Req_comp-idle.gif" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Req_comp-idle.gif"></a> Request Consoles</span></h2>
+</div><pre>[lang=x] text [/lang]</pre>
+<h2><span class="mw-headline" id="Request_Consoles"><a href="https://wiki.aurorastation.org/index.php/File:Req_comp-idle.gif" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Req_comp-idle.gif"/></a> Request Consoles</span></h2><div data-guides-section="Request_Consoles" data-section-label="Request Consoles">
 <p>There are many pre-made forms available for use on the Request Consoles. These consoles can be found in nearly every workplace and contain a multitude of other functions. To print a form, open the Request Console menu and navigate to the forms menu. From there, you can select a certain department to look exclusively at that department's forms, click on the question mark to see a summary of the form, or click on the print button to print out the form.
 </p><p>The Request Console has other useful functions beyond just printing forms or sending departmental requests. Each console is able to fax a document, or stack of documents, to other consoles. To do this, make sure the console is set to it's main menu, then click on the console with the paper you wish to send in your active hand. A prompt will open where you can select which console to send the fax to. An exact copy will be printed at the receiving console.
 </p>
-<center>
+</div><center>
 <div class="table-scroll"><table class="mw-collapsible mw-collapsed wikitable">
 <tbody><tr>
 <td colspan="2"><div><b>Guides of the Horizon</b></div>
@@ -134,52 +171,52 @@ New Kingdom of Adhomai Flag: [flag_nka]</pre>
 <tr>
 <td><b>General</b>
 </td>
-<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" rel="noopener noreferrer" title="Getting Started">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" rel="noopener noreferrer" title="Combat">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Guide to Communication</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>
 </td></tr>
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Guide to Standard Procedure" rel="noopener noreferrer">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" rel="noopener noreferrer" title="Guide to Command">Guide to Command</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Guide to Standard Procedure">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" rel="noopener noreferrer" title="Guide to Faxes">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Construction">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Advanced Construction">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" rel="noopener noreferrer" title="Hacking">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" rel="noopener noreferrer" title="Solars">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" rel="noopener noreferrer" title="Guide to Shields">Shields</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" title="Guide to Chemistry" rel="noopener noreferrer">Guide to Chemistry</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" rel="noopener noreferrer" title="Guide to Chemistry">Guide to Chemistry</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/guide-to-mining-738263bb8077.html" title="Guide to Mining" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a>
+<td><a href="../pages/guide-to-mining-738263bb8077.html" rel="noopener noreferrer" title="Guide to Mining">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a>
 </td></tr>
 <tr>
 <td><b>Civilian</b>
 </td>
-<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" rel="noopener noreferrer" title="Guide to Food">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" rel="noopener noreferrer" title="Guide to Drinks">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" rel="noopener noreferrer" title="Psionics">Guide to Psionics</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Ninja">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" rel="noopener noreferrer" title="Improvised Weapons">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>
 </td></tr></tbody></table></div>
 </center> </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>

@@ -2,7 +2,9 @@
   margin-block: 0 1.4rem;
 }
 
-.guides-editor > button {
+#guides-edit {
+  float: right;
+  margin: .2rem 0 .45rem .8rem;
   font: inherit;
 }
 

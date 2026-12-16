@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Skills · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,17 +30,52 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Guide to Skills</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Skills">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2026-08-12">2026-08-12</time>.</p></div>
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Guide to Skills</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_Skills">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2026-08-12">2026-08-12</time>.</p></div>
+    <section class="guides-editor" data-guides-page="guide-to-skills-d9c6e2d5405c" data-guides-state="edits/guide-to-skills-d9c6e2d5405c.json" data-guides-revision="50e55ed53e73f23066de5e7bd1ddf33b4e5aab82c3784e1bf10ed80e62ddc745" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
     <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Skills_Overview">Skills Overview</a></li><li><a href="#Service_Skills">Service Skills</a></li><li><a href="#Occupational_Skills(Engineering)">Occupational Skills(Engineering)</a></li><li><a href="#Occupational_Skills(Medical)">Occupational Skills(Medical)</a></li><li><a href="#Occupational_Skills(Operations)">Occupational Skills(Operations)</a></li><li><a href="#Occupational_Skills(Science)">Occupational Skills(Science)</a></li><li><a href="#Combat_Skills">Combat Skills</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div>
-<p><b>This section or article is a Work in Progress.</b><br>
-<b>Assigned to:</b> <a href="https://wiki.aurorastation.org/index.php/User:None" title="User:None" rel="noopener noreferrer">None</a></p>
+<p><b>This section or article is a Work in Progress.</b><br/>
+<b>Assigned to:</b> <a href="https://wiki.aurorastation.org/index.php/User:None" rel="noopener noreferrer" title="User:None">None</a></p>
 <p>Please discuss changes with assigned users. If no one is assigned, or if the user is inactive, feel free to complain on the <a class="external text" href="https://forums.aurorastation.org" rel="noopener noreferrer">forums</a> or try summoning another staff member.</p>
 </div>
-
-<div class="mw-heading mw-heading2"><h2 id="Skills_Overview">Skills Overview</h2></div>
+<div class="mw-heading mw-heading2"><h2 id="Skills_Overview">Skills Overview</h2></div><div data-guides-section="Skills_Overview" data-section-label="Skills Overview">
 <p>Skills are divided into four ranks, <b>Unfamiliar</b>, <b>Familiar</b>, <b>Trained</b>, <b>Professional</b> with an increasing cost associated with the skill as you buy into higher ranks. You are given eight skill points in each category, Service, Occupational, and Combat. Occupational Skills have been divided here for easier reference, and are reflected as a single group in the skill selection screen.
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Service_Skills">Service Skills</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Service_Skills">Service Skills</h3></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading4"><h4 id="Bartending">Bartending</h4></div>
 <div class="mw-collapsible-content">
@@ -95,10 +132,10 @@ This skill does nothing for any species which does not interact with Morale.
 </p><p><b>TRAINED</b>: You gain the \"Offer Blessing\" ability, which provides a modest morale bonus to a recipient.
 </p><p><b>PROFESSIONAL</b>: You gain the "Offer Blessing" ability, which provides a moderate morale bonus to a recipient.
 </p>
-</div></div>
-<p><br>
+</div></div><div data-guides-section="Service_Skills" data-section-label="Service Skills">
+<p><br/>
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Occupational_Skills(Engineering)"><span id="Occupational_Skills.28Engineering.29"></span>Occupational Skills(Engineering)</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Occupational_Skills(Engineering)"><span id="Occupational_Skills.28Engineering.29"></span>Occupational Skills(Engineering)</h3></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading4"><h4 id="Electrical_Engineering">Electrical Engineering</h4></div>
 <div class="mw-collapsible-content">
@@ -116,17 +153,17 @@ This skill does nothing for any species which does not interact with Morale.
 </p><p>- You take twice as long to craft anything.
 </p><p>- You cannot craft any object that requires this skill.
 </p><p>- You cannot interact with most Engineering machinery.
-</p><p><br>
+</p><p><br/>
 <b>FAMILIAR</b>: You have some experience working with physical machinery, though are not formally trained.
 </p><p>- Items you craft will be of slightly lower than average quality.
 </p><p>- You take 50% longer to craft anything.
 </p><p>- You can interact with some Engineering-related machinery.
-</p><p><br>
+</p><p><br/>
 <b>TRAINED</b>: You have formal training in general Engineering concepts, equivalent to a Bachelor's Degree.
 </p><p>- You can craft items at the standard speed.
 </p><p>- Items you craft are generally at average quality.
 </p><p>- You can interact with most if not all Engineering equipment.
-</p><p><br>
+</p><p><br/>
 <b>PROFESSIONAL</b>: You have many years of training in general Engineering concepts, equivalent to a Master's Degree or better.
 </p><p>- You can craft items significantly faster.
 </p><p>- Items you craft are of much higher quality on average.
@@ -144,20 +181,20 @@ This skill does nothing for any species which does not interact with Morale.
 <p>Reactor systems envelops anything used for reactors, such as the computers and gyrotrons for the INDRA. It is also necessary to correctly interpret information from reactor monitoring programs.
 </p><p><b>UNFAMILIAR</b>: You have little to no experience working with Reactor systems.
 </p><p>- You cannot interact with Reactor computers such as the INDRA controllers.
-</p><p><br>
+</p><p><br/>
 <b>FAMILIAR</b>: You have some experience working with physical machinery, though are not formally trained.
 </p><p>- You cannot interact with Reactor computers such as the INDRA controller.
-</p><p><br>
+</p><p><br/>
 <b>TRAINED</b>: You have formal training in general Engineering concepts, equivalent to a Bachelor's Degree.
 </p><p>- This is the minimum skill level required to operate the INDRA.
-</p><p><br>
+</p><p><br/>
 <b>PROFESSIONAL</b>: You have many years of training in general Engineering concepts, equivalent to a Master's Degree or better.
 </p><p>- Not currently implemented differently from Trained.
 </p>
-</div></div>
-<p><br>
+</div></div><div data-guides-section="Occupational_Skills(Engineering)" data-section-label="Occupational Skills(Engineering)">
+<p><br/>
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Occupational_Skills(Medical)"><span id="Occupational_Skills.28Medical.29"></span>Occupational Skills(Medical)</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Occupational_Skills(Medical)"><span id="Occupational_Skills.28Medical.29"></span>Occupational Skills(Medical)</h3></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading4"><h4 id="Medicine">Medicine</h4></div>
 <div class="mw-collapsible-content">
@@ -194,7 +231,7 @@ This skill does nothing for any species which does not interact with Morale.
 </p><p>			+ - Remove or Insert implants.
 </p><p>			+ - Re-attach (organic) limbs. Robotic limbs require the Robotics skill instead.
 </p><p>			+ - Repair non-necrotic organs other than the brain, or mechanical prosthetics.
-</p><p><br>
+</p><p><br/>
 <b>PROFESSIONAL</b>: You are a world class surgeon with decades worth of training and experience.
 </p><p>			+ You can perform surgeries moderately faster.
 </p><p>+ You can perform the following procedures without any penalties:
@@ -224,13 +261,13 @@ This skill does nothing for any species which does not interact with Morale.
 <p>Governs the speed at which you can check yourself for injuries, as well as the quality of the information obtained when doing so.
 </p><p><b>UNFAMILIAR</b>: You have zero training or knowledge of anatomy.
 			+ - You can only distinguish visible damage like cuts and burns.
-</p><p><br>
+</p><p><br/>
 <b>FAMILIAR</b>: You have minimal training on the basics of anatomy.
 </p><p>			+ You can diagnose the following conditions:
 </p><p>			+ - External injuries.
 </p><p>			+ - Limb dislocation.
 </p><p>			+ - Simple bleeds.
-</p><p><br>
+</p><p><br/>
 <b>TRAINED</b>: You have years of formal training and experience with anatomy.
 </p><p>			+ You can diagnose the following conditions:
 </p><p>			+ - External injuries at a high level of detail.
@@ -254,23 +291,23 @@ This skill does nothing for any species which does not interact with Morale.
 <div class="mw-collapsible-content">
 <p>Governs your knowledge of evidence gathering and analyzing.
 </p><p><b>UNFAMILIAR</b>: You have zero training or knowledge of forensic principles.
-</p><p><br>
+</p><p><br/>
 <b>FAMILIAR</b>: You have minimal training on the basics of forensics and evidence preservation.
 </p><p>		+You can do the following:
 </p><p>			+ - Automatically record time, place and gathering person on evidence bags and photos.
-</p><p><br>
+</p><p><br/>
 <b>TRAINED</b>: You have years of formal training and experience with forensic principles.
 </p><p>			+ You can do the following:
 </p><p>			+ - Automatically record time, place and gathering person on evidence bags and photos.
-</p><p><br>
+</p><p><br/>
 <b>PROFESSIONAL</b>: You have extensive training and experience with forensics.
 </p><p>			+ You can do the following:
 </p><p>			+ - Automatically record time, place and gathering person on evidence bags and photos.
 </p>
-</div></div>
-<p><br>
+</div></div><div data-guides-section="Occupational_Skills(Medical)" data-section-label="Occupational Skills(Medical)">
+<p><br/>
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Occupational_Skills(Operations)"><span id="Occupational_Skills.28Operations.29"></span>Occupational Skills(Operations)</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Occupational_Skills(Operations)"><span id="Occupational_Skills.28Operations.29"></span>Occupational Skills(Operations)</h3></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading4"><h4 id="Robotics">Robotics</h4></div>
 <div class="mw-collapsible-content">
@@ -279,17 +316,17 @@ This skill does nothing for any species which does not interact with Morale.
 </p><p>		+ The more advanced a surgery is, the greater the penalties will be from attempting it unskilled.
 </p><p>		+ Having high ranks in this skill can also help offset the penalties from using non-ideal tools in surgery.
 		+ This does not affect "surgeries" performed on organics.
-</p><p><br>
+</p><p><br/>
 <b>UNFAMILIAR</b>: You have zero training or experience with synthetics.
 </p><p>			+ - You suffer a large penalty to the chances of successfully performing any surgery on synthetics.
-</p><p><br>
+</p><p><br/>
 <b>FAMILIAR</b>: You have minimal training on the basics of synthetic repair and maintenance. This could be the level of a hobbyist, or someone currently pursuing a degree in robotics.
 </p><p>			+ You can perform the following procedures without penalties:
 </p><p>			+ - Opening or closing external maintenance panels to make superficial repairs.
 </p><p>			+ - Repairing basic damage with a welder or cables.
 			+ - Repairing external damage to mechanical limbs.
 			+ - Cutting someone out of a hardsuit.
-</p><p><br>
+</p><p><br/>
 <b>TRAINED</b>: You have years of formal training or experience on repairing and maintaining synthetics equivalent to a Bachelor's degree in Robotics.
 </p><p>			+ You can perform the following procedures without penalties:
 </p><p>			+ - Opening or closing external maintenance panels to make superficial repairs.
@@ -303,7 +340,7 @@ This skill does nothing for any species which does not interact with Morale.
 </p><p>			+ - Re-attach (organic) limbs. Robotic limbs require the Robotics skill instead.
 </p><p>			+ - Perform all forms of internal repairs to IPCs.
 			+ - Prepare an MMI for cyborgification.
-</p><p><br>
+</p><p><br/>
 <b>PROFESSIONAL</b>: Not currently implemented, functions exactly as per Trained.
 </p><p>			+ You can perform the following procedures without penalties:
 </p><p>			+ - Opening or closing external maintenance panels to make superficial repairs.
@@ -338,7 +375,7 @@ This skill does nothing for any species which does not interact with Morale.
 <div class="mw-heading mw-heading4"><h4 id="Conditioning">Conditioning</h4></div>
 <div class="mw-collapsible-content">
 <p><b>NOT CURRENTLY IMPLEMENTED</b>
-</p><p><br>
+</p><p><br/>
 Governs a character's ability to pick up, drag, and throw heavy objects, particularly crates and people. By default, most characters can comfortably lift or drag 1.25x their body weight without penalty. This includes determining how heavy a character you can fireman carry, and with how much slowdown. Without the relevant education, you may only reach the <b>Professional</b> level.
 </p><p><b>Human Lift Breakpoints</b>:
 <b>Rank 1</b>: 90kg (lift a Skrell, Human, Offworlder, M'sai, KA, or ZA)
@@ -351,7 +388,7 @@ Governs a character's ability to pick up, drag, and throw heavy objects, particu
 </p><p><b>Rank 2</b>: 145kg (Non-Industrial IPC, Unathi)
 </p><p><b>Rank 3</b>: 174kg (No new breakpoints, though you get less penalties from the above)
 </p><p><b>Rank 4</b>: 203kg (Juuuust barely lift an Industrial or Diona with heavy slowdown)
-</p><p><br>
+</p><p><br/>
 </p>
 </div></div>
 <div class="mw-heading mw-heading3"><h3 id="Occupational_Skills(Science)"><span id="Occupational_Skills.28Science.29"></span>Occupational Skills(Science)</h3></div>
@@ -384,10 +421,10 @@ Governs a character's ability to pick up, drag, and throw heavy objects, particu
 </p><p>0%/+10%/+15%/+20% bonus melee damage When attacking any Xenofauna,
 </p><p>0/+1/+2/+3 butchering products when butchering any Xenofauna
 </p>
-</div></div>
-<p><br>
+</div></div><div data-guides-section="Occupational_Skills(Science)" data-section-label="Occupational Skills(Science)">
+<p><br/>
 </p>
-<div class="mw-heading mw-heading3"><h3 id="Combat_Skills">Combat Skills</h3></div>
+</div><div class="mw-heading mw-heading3"><h3 id="Combat_Skills">Combat Skills</h3></div>
 <div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading4"><h4 id="Unarmed_Combat">Unarmed Combat</h4></div>
 <div class="mw-collapsible-content">
@@ -396,16 +433,16 @@ Governs a character's ability to pick up, drag, and throw heavy objects, particu
 </p><p>			+ - You are more likely to miss when attempting to punch anywhere not the torso.
 </p><p>			+ - You are less likely to block unarmed attacks that you are aware of.
 </p><p>			+ - Enemies are more likely to block your unarmed attacks.
-</p><p><br>
+</p><p><br/>
 <b>FAMILIAR</b>: You have some experience throwing punches. You are no stranger to a close-quarters fight, though anyone with real training is likely to overwhelm you.
 </p><p>			+ - You are slightly more likely to miss when attempting to punch anywhere not the torso.
 </p><p>			+ - You are slightly less likely to block unarmed attacks that you are aware of.
 </p><p>			+ - Enemies are slightly more likely to block your unarmed attacks.
-</p><p><br>
+</p><p><br/>
 <b>TRAINED</b>: You have been trained, whether by being in the military, taking close-quarters-combat classes or simply through experience, to both keep calm in a close-quarters fight and also fight well.
 </p><p>			+ - You suffer no maluses to your close-quarters combat.
 </p><p>			+ - You have no bonuses to unarmed fighting either.
-</p><p><br>
+</p><p><br/>
 <b>PROFESSIONAL</b>: You have had many years of martial arts experience. Probably having a Black Belt equivalent in one or more martial arts.
 </p><p>			+ - You are slightly less likely to miss when attempting to punch anywhere not the torso.
 </p><p>			+ - You are slightly more likely to block unarmed attacks that you are aware of.
@@ -426,14 +463,14 @@ Governs a character's ability to pick up, drag, and throw heavy objects, particu
 </p><p><b>UNFAMILIAR</b>: You have no knowledge of how firearms work at all.
 </p><p>+ - Firearms you shoot have a 60 degree spread-angle increase, making them very inaccurate.
 </p><p>+ - You have a decent chance of failing to find the safety when attempting to switch it on or off.
-</p><p><br>
+</p><p><br/>
 <b>FAMILIAR</b>: You have fired a gun once or twice in your life, but are by no means fully trained. At least you know how to not shoot yourself in the foot or get scope-eye.
 </p><p>+ - Firearms you shoot have a 30 degree spread-angle increase, making them somewhat less accurate.
-</p><p><br>
+</p><p><br/>
 <b>TRAINED</b>: You have both training and actual experience with firearms. Equivalent to a few years of experience in roles such as military, police, or armed security.
 </p><p>			+ - You suffer no maluses to firearms use.
 </p><p>			+ - You have no bonuses to firearms use either.
-</p><p><br>
+</p><p><br/>
 <b>PROFESSIONAL</b>: You have many years of experience with firearms, potentially even in actual combat. Retired special forces, police marksmen, and hardened mercenaries fall under this category.
 </p><p>			+ - Firearms you shoot have a 30 degree spread-angle decrease, making them somewhat more accurate. This generally doesn't apply to weapons fired in semi-auto, but will make burst and automatic fire more manageable.
 </p>
@@ -458,9 +495,6 @@ Governs a character's ability to pick up, drag, and throw heavy objects, particu
 </p><p>0/+0.0375/+0.075/+0.1125 Bonus Arterial resist
 </p>
 </div></div>
-
-
-
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Skills">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

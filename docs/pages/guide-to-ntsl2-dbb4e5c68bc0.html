@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to NTSL2++ · Aurora Information Uplink</title>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=2893f007c4f8">
+  <script type="module" src="../assets/guides-editor.js?v=c500f46dddf4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,33 +30,68 @@
   <main id="main" class="frame article-page" tabindex="-1">
     <p class="breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span>
       <a href="../articles.html">Articles</a></p>
-    <div class="article-heading"><h1>Guide to NTSL2++</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_NTSL2%2B%2B">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
+    <div class="article-heading"><button type="button" class="button secondary" id="guides-edit" hidden>Edit</button><h1>Guide to NTSL2++</h1><a href="https://wiki.aurorastation.org/index.php/Guide_to_NTSL2%2B%2B">View on original wiki ↗</a><p class="snapshot-note">Archived copy from <time datetime="2025-09-21">2025-09-21</time>.</p></div>
+    <section class="guides-editor" data-guides-page="guide-to-ntsl2-dbb4e5c68bc0" data-guides-state="edits/guide-to-ntsl2-dbb4e5c68bc0.json" data-guides-revision="55f328a14b44c4d931b17c4af7fba65dce25a4c056ff661e05dc4bcea35beeba" aria-label="Guide editor" hidden>
+      <div id="guides-editor-controls" hidden>
+        <div class="guides-editor-row">
+          <label for="guides-section">Section</label>
+          <select id="guides-section"></select>
+          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
+          <button type="button" id="guides-history">Version history</button>
+        </div>
+        <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
+          <button type="button" data-command="bold">Bold</button>
+          <button type="button" data-command="italic">Italic</button>
+          <button type="button" data-command="insertUnorderedList">Bullets</button>
+          <button type="button" data-command="insertOrderedList">Numbered list</button>
+          <button type="button" data-command="createLink">Link</button>
+        </div>
+        <div class="guides-editor-row">
+          <button type="button" id="guides-preview">Preview</button>
+          <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-discard">Discard draft</button>
+        </div>
+        <div id="guides-history-panel" hidden>
+          <label for="guides-revisions">Restore revision</label>
+          <select id="guides-revisions"></select>
+          <button type="button" id="guides-restore">Prepare rollback</button>
+        </div>
+        <div id="guides-publish" hidden>
+          <p>Copy the request, then open GitHub. Choose <strong>Run workflow</strong> on <strong>main</strong>, paste into <strong>Publish request</strong>, and run it. GitHub requires write access to publish.</p>
+          <div class="guides-editor-row">
+            <button type="button" id="guides-copy">Copy request</button>
+            <a href="https://github.com/Geevies/aurora-wiki/actions/workflows/wiki-pages.yml" target="_blank" rel="noopener">Open GitHub to publish</a>
+          </div>
+          <label id="guides-request-label" hidden>Publish request <textarea id="guides-request" readonly rows="3"></textarea></label>
+        </div>
+        <p id="guides-message" role="status"></p>
+      </div>
+    </section>
     <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Basic_Syntax">Basic Syntax</a></li><li><a href="#Comments">Comments</a></li><li><a href="#Variable_Types">Variable Types</a></li><li><a href="#Values_and_Their_Types">Values and Their Types</a></li><li><a href="#Arrays_and_Objects">Arrays and Objects</a></li><li><a href="#Functions">Functions</a></li><li><a href="#Sample_scripts">Sample scripts</a></li><li><a href="#Runtime_reference">Runtime reference</a></li><li><a href="#Term_library">Term library</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div> <center>
 <p><b>This section or article is outdated.</b></p>
 <p><b>Additional information:</b> NTSL2++ is currently nonfunctional.
 </p>
 <p>This article or section is outdated and the information contained in it should not be relied upon, but the page is being preserved.</p>
 </center></div>
-
 <h2><span class="mw-headline" id="Basic_Syntax">Basic Syntax</span></h2>
-<h3><span class="mw-headline" id="Comments">Comments</span></h3>
+<h3><span class="mw-headline" id="Comments">Comments</span></h3><div data-guides-section="Comments" data-section-label="Comments">
 <p>First, let's acknowledge how to comment our code. Comments are lines of text that are for humans to read and aren't executed. You can comment out a line or a block of lines.
 </p>
-<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>// This is a single comment line.
+</div><div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>// This is a single comment line.
 /* While this is start of a comment block
 Comment block content
 And end of comment block
 */</pre></div>
-<h3><span class="mw-headline" id="Variable_Types">Variable Types</span></h3>
+<h3><span class="mw-headline" id="Variable_Types">Variable Types</span></h3><div data-guides-section="Variable_Types" data-section-label="Variable Types">
 <p>NTSL2++ is a loosely typed language. This means that when defining a variable, you don't have to assign its type in advance. There are a few ways to define a variable.
 </p>
-<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>var varX // A function scoped variable
+</div><div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>var varX // A function scoped variable
 let varY // A block scoped variable. Recommended type.
 const varZ = ... // A constant variable, it's contents can't be reassigned.</pre></div>
-<h3><span class="mw-headline" id="Values_and_Their_Types">Values and Their Types</span></h3>
+<h3><span class="mw-headline" id="Values_and_Their_Types">Values and Their Types</span></h3><div data-guides-section="Values_and_Their_Types" data-section-label="Values and Their Types">
 <p>When we have variables, we then can assign different values to them.
 </p>
-<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>// Numbers
+</div><div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>// Numbers
 varX = 5 // Just 5
 varX = 3.14 // Number with decimal point
 varX = 1e6 // 1000000 - Exponetial
@@ -87,19 +124,19 @@ typeof('Hello') // "string"
 typeof(true) // "boolean"
 typeof([1]) // "object"
 typeof({moo: 'oh'}) // "object"</pre></div>
-<h3><span class="mw-headline" id="Arrays_and_Objects">Arrays and Objects</span></h3>
+<h3><span class="mw-headline" id="Arrays_and_Objects">Arrays and Objects</span></h3><div data-guides-section="Arrays_and_Objects" data-section-label="Arrays and Objects">
 <p>Let's explore in depth arrays and objects.
 Arrays are simple lists containing ordered items. They indexed by whole numbers, starting from zero assigned to first element.
 </p>
-<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>let arr = [1, 'Hi', 5] // Defining array
+</div><div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>let arr = [1, 'Hi', 5] // Defining array
 arr.length // 3
 arr[0] // 1
 arr[0] = 'Welcome' // This sets first item to "Welcome"
 arr.pop() // Returns last item from array and removes it.
-arr.push('op') // Adds item to the end of array.</pre></div>
+arr.push('op') // Adds item to the end of array.</pre></div><div data-guides-section="Arrays_and_Objects--2" data-section-label="Arrays and Objects (2)">
 <p>Objects are like arrays, but they have keys instead of indexes to reference items.
 </p>
-<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>let obj = {} // Defining empty object
+</div><div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>let obj = {} // Defining empty object
 // Keys can be only strings.
 obj['first'] = 1 // Sets 'first' item to one.
 // You can also access object values with dot.
@@ -111,11 +148,11 @@ obj = {
   'my-key': 3 // To use special characters you must enclose key in qoutes.
 }
 obj['my-key'] // And only access using quotes.</pre></div>
-<h3><span class="mw-headline" id="Functions">Functions</span></h3>
+<h3><span class="mw-headline" id="Functions">Functions</span></h3><div data-guides-section="Functions" data-section-label="Functions">
 <p>Functions are little segments of code meant to be executed independently from other functions.
 To define a function you can do it in multiple of ways:
 </p>
-<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>function myFunction(/* arguments */) { // Defines named function
+</div><div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>function myFunction(/* arguments */) { // Defines named function
   // code...
   return 5
 }
@@ -139,12 +176,12 @@ let obj = {
 }
 
 obj.func() // Calls previously defined function</pre></div>
-<h2><span class="mw-headline" id="Sample_scripts">Sample scripts</span></h2>
+<h2><span class="mw-headline" id="Sample_scripts">Sample scripts</span></h2><div data-guides-section="Sample_scripts" data-section-label="Sample scripts">
 <ul><li><a class="external text" href="https://gist.github.com/Karolis2011/8eb557386a75778af823b1180e71984c" rel="noopener noreferrer">Very basic calculator</a></li></ul>
-<h2><span class="mw-headline" id="Runtime_reference">Runtime reference</span></h2>
+</div><h2><span class="mw-headline" id="Runtime_reference">Runtime reference</span></h2><div data-guides-section="Runtime_reference" data-section-label="Runtime reference">
 <p>NTSL2++ is based on ancient language called Javascript. Reference to all its functionalities can be obtained from <a class="external text" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects" rel="noopener noreferrer">here</a>
 </p>
-<h3><span class="mw-headline" id="Term_library">Term library</span></h3>
+</div><h3><span class="mw-headline" id="Term_library">Term library</span></h3>
 <div class="table-scroll"><table class="wikitable sortable">
 <tbody><tr>
 <th>Function</th>
