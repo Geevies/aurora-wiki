@@ -16,6 +16,8 @@ from uuid import uuid4
 import nh3
 from bs4 import BeautifulSoup, Tag
 
+from navboxes import load_templates, render_site, shared_navboxes
+
 
 GUIDES_INDEX = "guides-572cd72feb9a"
 GUIDE_ID = re.compile(r"[a-z0-9][a-z0-9-]*-[a-f0-9]{12}")
@@ -44,6 +46,7 @@ EDITOR = """    <section class="guides-editor" data-guides-page="{guide}" data-g
           <button type="button" id="guides-image-apply">Apply image</button>
           <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
+        <p id="guides-template-panel" hidden>Shared navigation template. <a id="guides-template-link" target="_blank" rel="noopener">Edit template on GitHub</a></p>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
           <button type="button" id="guides-resume" hidden>Keep editing</button>
@@ -82,6 +85,7 @@ ARTICLE_CLEANER = dict(
     attributes={
         "*": {"id", "class", "title", "lang", "dir"},
         "a": {"href"},
+        "div": {"data-wiki-navbox"},
         "img": {"src", "alt", "width", "height", "loading"},
         "ol": {"start", "type"},
         "td": {"colspan", "rowspan", "headers"},
@@ -230,12 +234,13 @@ def section_blocks(nodes):
     return parts
 
 
-def render(docs, guide, state, imported):
+def render(docs, guide, state, imported, templates):
     if "article" in state:
         edit = state["article"]
         if edit["import"] != digest(imported):
             raise ValueError("The imported guide changed. Reconcile its saved article before publishing.")
-        article, outline = layout_article(nh3.clean(edit["html"], **ARTICLE_CLEANER), add_ids=True)
+        article = nh3.clean(edit["html"], **ARTICLE_CLEANER)
+        article, outline = layout_article(article, add_ids=True)
     else:
         edits = state.get("sections", state)
         parts = article_sections(imported)
@@ -247,6 +252,7 @@ def render(docs, guide, state, imported):
                 raise ValueError(f"Saved section {section_id} does not contain approved HTML.")
         article = "".join(edits.get(section_id, {}).get("html", html) for section_id, _, html in parts) if edits else imported
         article, outline = layout_article(article)
+    article, _ = shared_navboxes(article, templates)
     revision = digest(encode([imported, state]))
     page = docs / page_path(guide)
     source = page.read_text(encoding="utf-8")
@@ -300,13 +306,20 @@ def publish(docs, request):
     state_path = edits_path(guide)
     imported = read_json(baseline)
     state = read_json(state_path) if state_path.is_file() else {}
+    templates = load_templates(Path("."), ARTICLE_CLEANER)
     if request.get("base") != digest(encode([imported, state])):
         raise ValueError("This guide changed since you opened the editor. Reload before publishing.")
     if set(request) == {"base", "restore"}:
         updated = rollback(request["restore"], state_path)
     elif set(request) == {"base", "article_gzip"}:
         html = unpack_article(request["article_gzip"])
-        updated = {"article": {"import": digest(imported), "html": nh3.clean(html, **ARTICLE_CLEANER)}}
+        original = ARTICLE.search(page.read_text(encoding="utf-8"))[2]
+        _, expected = shared_navboxes(original, templates)
+        html, submitted = shared_navboxes(html, templates, references=True)
+        html = nh3.clean(html, **ARTICLE_CLEANER)
+        if submitted != expected or shared_navboxes(html, templates)[1] != expected:
+            raise ValueError("Shared navigation templates cannot be added, removed, or reordered in a guide draft.")
+        updated = {"article": {"import": digest(imported), "html": html}}
     elif set(request) in ({"base", "section", "html"}, {"base", "sections"}):
         if "article" in state:
             raise ValueError("Open the current editor to update the full article.")
@@ -331,7 +344,7 @@ def publish(docs, request):
     # Restoring content still creates a new revision. A draft prepared before
     # a publish and rollback must be reviewed again before it can overwrite it.
     state = {"revision": uuid4().hex, **updated}
-    render(docs, guide, state, imported)
+    render(docs, guide, state, imported, templates)
     state_path.parent.mkdir(exist_ok=True)
     state_path.write_text(encode(state), encoding="utf-8", newline="\n")
 
@@ -348,6 +361,7 @@ def initialize(docs, root=Path("."), refresh=False):
             raise ValueError("Could not find the Guides index article.")
         manifest.write_text(encode(article[2]), encoding="utf-8", newline="\n")
     index_html = read_json(manifest)
+    templates = load_templates(root, ARTICLE_CLEANER)
     saved_edits = {
         path.stem for path in (root / "edits").glob("*.json")
         if GUIDE_ID.fullmatch(path.stem)
@@ -389,19 +403,22 @@ def initialize(docs, root=Path("."), refresh=False):
         imported = read_json(target) if target.is_file() and not refresh else article[2]
         if not any(key for key, _, _ in article_sections(imported)) and not state:
             continue
-        render(docs, guide, state, imported)
+        render(docs, guide, state, imported, templates)
         target.parent.mkdir(exist_ok=True)
         target.write_text(encode(imported), encoding="utf-8", newline="\n")
+    render_site(docs, templates, ARTICLE)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("operation", choices=("initialize", "publish"))
+    parser.add_argument("operation", choices=("initialize", "publish", "navboxes"))
     parser.add_argument("--docs", type=Path, default=Path("docs"))
     parser.add_argument("--request", type=Path)
     args = parser.parse_args()
     if args.operation == "initialize":
         initialize(args.docs)
+    elif args.operation == "navboxes":
+        render_site(args.docs, load_templates(Path("."), ARTICLE_CLEANER), ARTICLE)
     elif args.request:
         publish(args.docs, read_json(args.request))
     else:

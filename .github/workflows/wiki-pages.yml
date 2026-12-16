@@ -26,9 +26,9 @@ jobs:
           ref: main
           fetch-depth: 0
       - uses: actions/setup-python@v5
-        if: inputs.publish_request != ''
         with:
           python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
       - name: Apply guide request
         if: inputs.publish_request != ''
         env:
@@ -36,7 +36,6 @@ jobs:
           EDITOR_LOGIN: ${{ github.actor }}
         run: |
           set -euo pipefail
-          python -m pip install -r requirements.txt
           printf '%s' "$PUBLISH_REQUEST" > "$RUNNER_TEMP/guides-request.json"
           python guides_editor.py publish --request "$RUNNER_TEMP/guides-request.json"
           operation=$(python -c 'import json, sys; print("Restore" if "restore" in json.load(open(sys.argv[1])) else "Publish")' "$RUNNER_TEMP/guides-request.json")
@@ -47,6 +46,8 @@ jobs:
             git commit -m "$operation guide revision by $EDITOR_LOGIN"
             git push origin HEAD:main
           fi
+      - name: Render shared navigation templates
+        run: python guides_editor.py navboxes
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs

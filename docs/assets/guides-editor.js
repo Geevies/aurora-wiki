@@ -2,6 +2,9 @@ const editor = document.querySelector(".guides-editor");
 const get = (id) => document.getElementById(`guides-${id}`);
 const article = document.querySelector(".article-layout > .wiki-content");
 const original = article.innerHTML;
+const templateSelector = "[data-wiki-navbox]";
+const templateKeys = () => [...article.querySelectorAll(templateSelector)].map((box) => box.dataset.wikiNavbox);
+const originalTemplates = JSON.stringify(templateKeys());
 const message = get("message");
 const request = get("request");
 let selectionRange;
@@ -25,6 +28,7 @@ function setMode(mode) {
     }
     selectImage(null);
     get("image-panel").hidden = true;
+    get("template-panel").hidden = true;
     selectionRange = null;
   }
   editor.hidden = !open;
@@ -35,11 +39,26 @@ function setMode(mode) {
   get("resume").hidden = mode !== "preview";
 }
 
-function draftHTML() {
-  if (!selectedImage) return article.innerHTML;
+function draftHTML(referencesOnly = false) {
+  if (!referencesOnly && !selectedImage) return article.innerHTML;
   const clone = article.cloneNode(true);
   clone.querySelector("[data-guide-image-selected]")?.removeAttribute("data-guide-image-selected");
+  if (referencesOnly) {
+    for (const box of clone.querySelectorAll(templateSelector)) box.replaceChildren();
+  }
   return clone.innerHTML;
+}
+
+function touchesTemplate(range) {
+  return [...article.querySelectorAll(templateSelector)].some((box) => range.intersectsNode(box));
+}
+
+function showTemplate(box) {
+  const file = encodeURIComponent(box.dataset.wikiNavbox);
+  get("template-link").href = `https://github.com/Geevies/aurora-wiki/edit/main/navboxes/${file}.html`;
+  get("template-panel").hidden = false;
+  get("image-panel").hidden = true;
+  selectImage(null);
 }
 
 function refreshContents(addAnchors = false) {
@@ -47,6 +66,7 @@ function refreshContents(addAnchors = false) {
   const items = document.createElement("ul");
   const ids = new Set([...article.querySelectorAll("[id]")].map((node) => node.id));
   for (const heading of article.querySelectorAll("h2, h3, h4, h5, h6")) {
+    if (heading.closest(templateSelector)) continue;
     const label = heading.textContent.trim();
     if (!label) continue;
     let anchor = heading.id || heading.querySelector("[id]")?.id;
@@ -90,6 +110,7 @@ function clearRequest() {
 function resetDraft() {
   selectImage(null);
   get("image-panel").hidden = true;
+  get("template-panel").hidden = true;
   if (article.innerHTML !== original) article.innerHTML = original;
   refreshContents();
   selectionRange = null;
@@ -121,12 +142,14 @@ document.addEventListener("selectionchange", () => {
   const selection = getSelection();
   if (article.isContentEditable && selection?.rangeCount &&
       article.contains(selection.anchorNode) && article.contains(selection.focusNode)) {
-    selectionRange = selection.getRangeAt(0).cloneRange();
+    const range = selection.getRangeAt(0);
+    selectionRange = touchesTemplate(range) ? null : range.cloneRange();
   }
 });
 
 function restoreSelection() {
-  if (!selectionRange || !article.contains(selectionRange.commonAncestorContainer)) return false;
+  if (!selectionRange || !article.contains(selectionRange.commonAncestorContainer) ||
+      touchesTemplate(selectionRange)) return false;
   const range = selectionRange;
   article.focus({ preventScroll: true });
   const selection = getSelection();
@@ -220,9 +243,24 @@ get("image-remove").addEventListener("click", () => {
   message.textContent = "Image removed.";
 });
 
+article.addEventListener("beforeinput", (event) => {
+  if (!article.isContentEditable) return;
+  for (const target of event.getTargetRanges()) {
+    const range = document.createRange();
+    range.setStart(target.startContainer, target.startOffset);
+    range.setEnd(target.endContainer, target.endOffset);
+    if (touchesTemplate(range)) {
+      event.preventDefault();
+      message.textContent = "Shared navigation is edited in its template.";
+      return;
+    }
+  }
+});
 article.addEventListener("paste", (event) => {
   if (!article.isContentEditable) return;
   event.preventDefault();
+  const selection = getSelection();
+  if (selection.rangeCount && touchesTemplate(selection.getRangeAt(0))) return;
   document.execCommand("insertText", false, event.clipboardData.getData("text/plain"));
 });
 article.addEventListener("drop", (event) => {
@@ -231,6 +269,12 @@ article.addEventListener("drop", (event) => {
 article.addEventListener("click", (event) => {
   if (!article.isContentEditable) return;
   if (event.target.closest("a")) event.preventDefault();
+  const box = event.target.closest(templateSelector);
+  if (box) {
+    showTemplate(box);
+    return;
+  }
+  get("template-panel").hidden = true;
   const image = event.target.closest("img");
   selectImage(image);
   if (image) openImagePanel();
@@ -260,12 +304,16 @@ get("preview").addEventListener("click", async () => {
     message.textContent = "Make an edit before previewing.";
     return;
   }
+  if (JSON.stringify(templateKeys()) !== originalTemplates) {
+    message.textContent = "Undo the change to shared navigation before previewing.";
+    return;
+  }
   const button = get("preview");
   button.disabled = true;
   refreshContents(true);
   const html = draftHTML();
   try {
-    const compressed = await packArticle(html);
+    const compressed = await packArticle(draftHTML(true));
     if (!article.isContentEditable || draftHTML() !== html) return;
     setMode("preview");
     prepare({ article_gzip: compressed }, "Previewing the updated guide.");

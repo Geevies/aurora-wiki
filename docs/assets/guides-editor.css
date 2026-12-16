@@ -78,6 +78,11 @@ body:has(.guides-editor:not([hidden])) {
   outline-offset: 3px;
 }
 
+.wiki-content[contenteditable] .wiki-navbox {
+  outline: 1px dashed var(--muted);
+  outline-offset: 2px;
+}
+
 #guides-image-panel label {
   display: inline-flex;
   align-items: center;

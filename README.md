@@ -28,6 +28,8 @@ The crawler uses the public MediaWiki article list when it responds, then follow
 
 Each guide stores its edits and history separately under `edits/`. The build reapplies those edits to that guide. Publication checks that its live revision still matches the copy the editor opened. A new crawl that changes an edited source section stops the build so the local edit can be reconciled with the upstream copy.
 
+Shared navigation boxes are configured in `navboxes/`. In guide edit mode, click a navigation box and choose **Edit template on GitHub**. Publishing a template change updates every page that uses it. Run `python guides_editor.py navboxes` to apply the templates to a local copy of the generated site.
+
 ## Coverage and attribution
 
 The source wiki's API, page directory, and many articles returned HTTP 500. The snapshot combines live pages with the [September 2025 WikiTeam export](https://archive.org/details/wiki-wiki.aurorastation.org-20250921) and newer [Common Crawl](https://commoncrawl.org/) captures. Archived pages show their capture dates. Uncaptured links still point to the source wiki.
