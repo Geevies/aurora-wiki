@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Corporate Regulations · Aurora Information Uplink</title>
-  <link rel="stylesheet" href="../assets/guides-editor.css?v=ebe19e52e990">
-  <script type="module" src="../assets/guides-editor.js?v=b2ce41c73d72"></script>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=9de05de85db8">
+  <script type="module" src="../assets/guides-editor.js?v=71824fc0b92d"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,19 @@
           <button type="button" data-command="insertUnorderedList">Bullets</button>
           <button type="button" data-command="insertOrderedList">Numbered list</button>
           <button type="button" data-command="createLink">Link</button>
+          <label>Heading <select id="guides-heading">
+            <option value="">Style</option><option value="p">Paragraph</option>
+            <option value="h2">Heading 2</option><option value="h3">Heading 3</option>
+            <option value="h4">Heading 4</option><option value="h5">Heading 5</option>
+            <option value="h6">Heading 6</option>
+          </select></label>
+          <button type="button" id="guides-image">Image</button>
+        </div>
+        <div id="guides-image-panel" hidden>
+          <label>Image URL <input type="text" id="guides-image-url" inputmode="url"></label>
+          <label>Alt text <input type="text" id="guides-image-alt"></label>
+          <button type="button" id="guides-image-apply">Apply image</button>
+          <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
@@ -62,13 +75,13 @@
         <p id="guides-message" role="status"></p>
       </div>
     </section>
-    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Interpretation_of_the_Regulations">Interpretation of the Regulations</a></li><li><a href="#Additional">Additional</a></li><li><a href="#Low_Level_Infractions_(Yellow_Violations;_i100&#x27;s)">Low Level Infractions (Yellow Violations; i100&#x27;s)</a></li><li><a href="#Medium_Level_Infractions_(Amber_Violations;_i200&#x27;s)">Medium Level Infractions (Amber Violations; i200&#x27;s)</a></li><li><a href="#High_Severity_Infractions_(Red_Violations;_i300&#x27;s)">High Severity Infractions (Red Violations; i300&#x27;s)</a></li><li><a href="#Modifiers_&amp;_Special_Situations">Modifiers &amp; Special Situations</a></li><li><a href="#Terminology_and_Clarifications">Terminology and Clarifications</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div class="table-scroll"><table>
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Interpretation_of_the_Regulations">Interpretation of the Regulations</a></li><li><a href="#Additional">Additional</a></li><li><a href="#Captains_and_Authority">Captains and Authority</a></li><li><a href="#Injunctions">Injunctions</a></li><li><a href="#Misc">Misc</a></li><li><a href="#Low_Level_Infractions_(Yellow_Violations;_i100&#x27;s)">Low Level Infractions (Yellow Violations; i100&#x27;s)</a></li><li><a href="#Regarding_warnings">Regarding warnings</a></li><li><a href="#Medium_Level_Infractions_(Amber_Violations;_i200&#x27;s)">Medium Level Infractions (Amber Violations; i200&#x27;s)</a></li><li><a href="#High_Severity_Infractions_(Red_Violations;_i300&#x27;s)">High Severity Infractions (Red Violations; i300&#x27;s)</a></li><li><a href="#Regarding_cyborgification">Regarding cyborgification</a></li><li><a href="#Modifiers_&amp;_Special_Situations">Modifiers &amp; Special Situations</a></li><li><a href="#Parole">Parole</a></li><li><a href="#Marooning">Marooning</a></li><li><a href="#Terminology_and_Clarifications">Terminology and Clarifications</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div class="table-scroll"><table>
 <tbody><tr>
-<td><b>Note:</b> This page or section is <a href="../pages/category-moderated-pages-2f7bedea5bd9.html" rel="noopener noreferrer" title="Category:Moderated Pages">moderated</a> and can be used as a reference. This page or section should not be edited without good reason.
+<td><b>Note:</b> This page or section is <a href="../pages/category-moderated-pages-2f7bedea5bd9.html" title="Category:Moderated Pages" rel="noopener noreferrer">moderated</a> and can be used as a reference. This page or section should not be edited without good reason.
 </td></tr></tbody></table></div>
 <div class="table-scroll"><table>
 <tbody><tr>
-<td><b>Note:</b> This page or section of it is following Mechanics. <b>Do not</b> edit this page unless the changes are reflected in the code as well. <a href="https://wiki.aurorastation.org/index.php/Template:TrailingMechanics" rel="noopener noreferrer" title="Template:TrailingMechanics">Click here for Details</a>
+<td><b>Note:</b> This page or section of it is following Mechanics. <b>Do not</b> edit this page unless the changes are reflected in the code as well. <a href="https://wiki.aurorastation.org/index.php/Template:TrailingMechanics" title="Template:TrailingMechanics" rel="noopener noreferrer">Click here for Details</a>
 </td></tr></tbody></table></div>
 <div class="table-scroll"><table class="wikitable">
 <tbody><tr>
@@ -77,11 +90,12 @@
 <tr>
 <td><a class="mw-selflink selflink" rel="noopener noreferrer">Corporate Regulations</a>
 </td>
-<td><a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a>
+<td><a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a>
 </td>
-<td><a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a>
+<td><a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a>
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading1"><h1 id="Corporate_Regulations">Corporate Regulations</h1></div><div data-guides-section="intro" data-section-label="Introduction">
+
+<div class="mw-heading mw-heading1"><h1 id="Corporate_Regulations">Corporate Regulations</h1></div>
 <p>Corporate Regulations are penned regulations that all SCC employees have agreed to abide by in the signing of their employment contract. These regulations apply across the board on any SCC owned property, be it station, ship, or outpost.
 </p><p>Onboard each facility there will be a dedicated Security department in charge of making sure that all SCC employees follow these regulations.
 </p>
@@ -89,41 +103,41 @@
 <ul><li><b>Executions are not allowed by regulations.</b> Ship security nor command should be doing any executions. The maximum possible penalty for major infractions is marooning or cyborgification.</li></ul>
 <ul><li><b>The brig timer of a prisoner begins after processing.</b> All prisoner processing is expected to be completed in a timely manner. Should a detainee's processing take an unreasonably long time, the personnel responsible for that processing may be liable for illegal detention.</li></ul>
 <ul><li>Any instances of sexually related incidents <b>should be ahelped</b>. These are explicitly against the rules and have no mechanical regulations for this reason.</li></ul>
-</div><div class="mw-heading mw-heading3"><h3 id="Interpretation_of_the_Regulations">Interpretation of the Regulations</h3></div><div data-guides-section="Interpretation_of_the_Regulations" data-section-label="Interpretation of the Regulations">
-<p>Every person on the ship should have a good knowledge of Corporate Regulations. Following them could mean the difference between having a peaceful day or paying 1000 credits for multiple infractions. Extensive knowledge of Corporate Regulations is required for such positions as the <a href="../pages/warden-81258b7c45d5.html" rel="noopener noreferrer" title="Warden">Warden</a>, <a href="../pages/executive-officer-7fcb105b1fb6.html" rel="noopener noreferrer" title="Executive Officer">Executive Officer</a>, <a href="../pages/captain-2e786c488b83.html" rel="noopener noreferrer" title="Captain">Captain</a>, and the <a href="../pages/head-of-security-9e02d887355f.html" rel="noopener noreferrer" title="Head of Security">Head of Security</a>.
+<div class="mw-heading mw-heading3"><h3 id="Interpretation_of_the_Regulations">Interpretation of the Regulations</h3></div>
+<p>Every person on the ship should have a good knowledge of Corporate Regulations. Following them could mean the difference between having a peaceful day or paying 1000 credits for multiple infractions. Extensive knowledge of Corporate Regulations is required for such positions as the <a href="../pages/warden-81258b7c45d5.html" title="Warden" rel="noopener noreferrer">Warden</a>, <a href="../pages/executive-officer-7fcb105b1fb6.html" title="Executive Officer" rel="noopener noreferrer">Executive Officer</a>, <a href="../pages/captain-2e786c488b83.html" title="Captain" rel="noopener noreferrer">Captain</a>, and the <a href="../pages/head-of-security-9e02d887355f.html" title="Head of Security" rel="noopener noreferrer">Head of Security</a>.
 </p><p>For all incidents, the <b>suspect's intent</b> is very important. Some incidents are mutually exclusive.
 </p><p>A single incident has a single sentence, so if, for instance, the prisoner took 3 items off someone, this is a single count of pickpocketing.
 </p><p>Aiding and abetting a criminal makes you an accomplice; <b>you can be charged with the same crime as the person you aided and abetted.</b>
-</p><p>The charges “Battery”, “Attempted murder” and “Murder” do not apply to crimes committed against <a href="../pages/ipc-331b8ee48fd1.html" rel="noopener noreferrer" title="IPC">IPCs</a>, whether they are free intelligences or owned by a person or company. Consult employment/security records to determine whether an IPC is owned or not. Positronic intelligences are not protected by capital punishment laws. Those charged with red level infractions may be at risk of being dismantled or destroyed.
-</p><p>The charges “Battery”, “Attempted murder” and “Murder” do not apply to crimes committed against <a href="../pages/dionae-f804e5904d5c.html" rel="noopener noreferrer" title="Dionae">Dionae</a>, instead the respective charges are as follows: "Animal cruelty", "Assault" and "Fytocide". <a href="../pages/dionae-forms-e93dbfa7ee92.html" rel="noopener noreferrer" title="Dionae Forms">Dionae Nymphs</a> acting as pests will not be protected by these regulations.
+</p><p>The charges “Battery”, “Attempted murder” and “Murder” do not apply to crimes committed against <a href="../pages/ipc-331b8ee48fd1.html" title="IPC" rel="noopener noreferrer">IPCs</a>, whether they are free intelligences or owned by a person or company. Consult employment/security records to determine whether an IPC is owned or not. Positronic intelligences are not protected by capital punishment laws. Those charged with red level infractions may be at risk of being dismantled or destroyed.
+</p><p>The charges “Battery”, “Attempted murder” and “Murder” do not apply to crimes committed against <a href="../pages/dionae-f804e5904d5c.html" title="Dionae" rel="noopener noreferrer">Dionae</a>, instead the respective charges are as follows: "Animal cruelty", "Assault" and "Fytocide". <a href="../pages/dionae-forms-e93dbfa7ee92.html" title="Dionae Forms" rel="noopener noreferrer">Dionae Nymphs</a> acting as pests will not be protected by these regulations.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Additional">Additional</h3></div>
-<div class="mw-heading mw-heading4"><h4 id="Captains_and_Authority">Captains and Authority</h4></div><div data-guides-section="Captains_and_Authority" data-section-label="Captains and Authority">
+<div class="mw-heading mw-heading3"><h3 id="Additional">Additional</h3></div>
+<div class="mw-heading mw-heading4"><h4 id="Captains_and_Authority">Captains and Authority</h4></div>
 <p>Captains are not above Corporate Regulations and can be arrested by Security for breaking them. However, this should only happen if active Heads of Staff agree in a unanimous decision to approve the arrest, or the arrest is ordered by Central Command. <b>Captains should not be removed from their position in this way for anything but violations that would normally require holding until transfer.</b> Lesser violations can and should be reported to Central Command, but are not generally severe enough to warrant this drastic action. If a Captain is arrested in this manner, an Acting Captain should be appointed immediately, and Central Command should be informed.
 </p><p>The vessel's assigned Captain has full and final authority over the operation of the vessel. They are authorized to issue direct orders to entire departments or specific crew members. They may take any actions or issue orders that violate regulations during non-standard situations. Generally, these orders must be carried out. Even if you feel an order from the Captain to be against regulation, your moral code, or generally detestable, you still have to follow it. You are entitled to begin a vote within Command (if you're part of Command) to have the Captain arrested if the order breaks a serious regulation, or fax Central Command (if you have access to a fax machine) to have them weigh in, but disobeying the order (if given to you) or obstructing it (if not given to you directly) is Failure to Execute an Order. This is upgraded to Sedition if you start encouraging others to refuse the Captain's orders.
 </p><p>If a crew member breaks regulations while following a direct order from the Captain, when there are other legal ways to carry it out, that crew member is generally considered at fault for the violation.
 </p><p>Pardons are only legitimate if they come from Central Command. Not even the Captain can deliver pardons, but they can grant parole with or without a tracking implant.
 </p>
-</div><div class="mw-heading mw-heading4"><h4 id="Injunctions">Injunctions</h4></div><div data-guides-section="Injunctions" data-section-label="Injunctions">
+<div class="mw-heading mw-heading4"><h4 id="Injunctions">Injunctions</h4></div>
 <p>The Captain, Head of Security, and Corporate Representative may issue injunctions to the crew if deemed necessary.
 </p><p>An injunction is a restriction on a crew member, meant to prohibit disruptive behavior that may not otherwise explicitly break regulations. Violating the terms of these injunctions <b>is</b> breaking regulations however, covered by <b>i108 Violation of Injunction</b> below. Examples of valid uses of injunctions include things like preventing two belligerent crew members from interacting with one another, or stopping someone from abusing alcohol at the bar. They are not meant to circumvent the chain of command, however, and efforts to resolve problems within that structure should be made first.
 </p><p>The Head of Security and Corporate Representatives may issue injunctions to any non-Command member of the crew. The Captain's orders may override these injunctions.
 </p><p>Only the Captain, Central Command itself, or every other member of Command acting as the Captain in a unanimous decision, may issue injunctions to a member of Command Staff.
 </p>
-</div><div class="mw-heading mw-heading4"><h4 id="Misc">Misc</h4></div><div data-guides-section="Misc" data-section-label="Misc">
+<div class="mw-heading mw-heading4"><h4 id="Misc">Misc</h4></div>
 <p>Do <b>NOT</b> demand a tribunal for anything. You'll just be laughed at.
 </p><p>A <b>Warrant</b> must be provided for almost any search or arrest conducted under code green. Exceptions to this rule exist if an officer is a direct witness to a crime, or may reasonably conclude that failure to act will pose an immediate danger to the crew and/or vessel. Search warrants may also be circumvented if the Head of Staff over the employee being searched has given their direct consent.
 </p><p><b>Suspensions</b> are used to temporarily suspend an employee from active duty, restricting them from holding any ship rank. They are typically used in situations where an employee can no longer be trusted to continue their work.
 </p><p><b>Demotions</b> are used to temporarily demote an employee to a rank below their previous occupation, allowing them to continue active duty under a position of less authority. They are typically reserved for situations in which the employee is still trusted to continue work, but may require additional training or oversight.
-</p><p><b>Drugs</b> such as alcohol, tobacco, Ambrosia Deus, Ambrosia Vulgaris, etcetera are not covered by the <b>Contraband</b> regulation as these are legal under Tau Ceti law. A full list of legalized recreational drugs can be found <a href="../pages/drug-law-6fd0c3a2d071.html" rel="noopener noreferrer" title="Drug Law">here</a>.
+</p><p><b>Drugs</b> such as alcohol, tobacco, Ambrosia Deus, Ambrosia Vulgaris, etcetera are not covered by the <b>Contraband</b> regulation as these are legal under Tau Ceti law. A full list of legalized recreational drugs can be found <a href="../pages/drug-law-6fd0c3a2d071.html" title="Drug Law" rel="noopener noreferrer">here</a>.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Low_Level_Infractions_(Yellow_Violations;_i100's)"><span id="Low_Level_Infractions_.28Yellow_Violations.3B_i100.27s.29"></span>Low Level Infractions (Yellow Violations; i100's)</h3></div>
-<div class="mw-heading mw-heading4"><h4 id="Regarding_warnings">Regarding warnings</h4></div><div data-guides-section="Regarding_warnings" data-section-label="Regarding warnings">
+<div class="mw-heading mw-heading3"><h3 id="Low_Level_Infractions_(Yellow_Violations;_i100's)"><span id="Low_Level_Infractions_.28Yellow_Violations.3B_i100.27s.29"></span>Low Level Infractions (Yellow Violations; i100's)</h3></div>
+<div class="mw-heading mw-heading4"><h4 id="Regarding_warnings">Regarding warnings</h4></div>
 <p>Officers are allowed to give out official warnings for first-time low level infractions. Any repeat offenders are to be sentenced.
 </p><p>Officers are not obligated to first issue out an official warning, but are encouraged to do so if the situation allows it.
-</p><p><br/>
+</p><p><br>
 </p>
-</div><div class="table-scroll"><table>
+<div class="table-scroll"><table>
 <tbody><tr>
 <th>No.
 </th>
@@ -574,7 +588,7 @@
 </td>
 <td>To possess, use, or distribute contraband items, including illegal drugs.
 </td>
-<td>For what does and does not count as contraband, see <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a>. Alcohol, Tobacco, Mercury Mono lithium Sucrose (space drugs), Psilocybin, Ambrosia Deus, Ambrosia Vulgaris, and Reshi are are all legal for possession and distribution.
+<td>For what does and does not count as contraband, see <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a>. Alcohol, Tobacco, Mercury Mono lithium Sucrose (space drugs), Psilocybin, Ambrosia Deus, Ambrosia Vulgaris, and Reshi are are all legal for possession and distribution.
 </td>
 <td>15 minutes and confiscation of said items
 </td>
@@ -613,7 +627,7 @@
 </td>
 <td>To steal items that are dangerous, of a high value, or a sensitive nature. Applicable to the theft of an owned IPC.
 </td>
-<td>This means weapons, explosives or ammunition, and also includes items from the <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">High-risk Items</a> page. Security Officers stealing things from the armory is an example.
+<td>This means weapons, explosives or ammunition, and also includes items from the <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">High-risk Items</a> page. Security Officers stealing things from the armory is an example.
 </td>
 <td>15 minutes, confiscation of stolen items
 </td>
@@ -709,7 +723,7 @@
 </td>
 <td>To function as an untagged positronic machine within the Republic of Biesel, or to function as a positronic machine with a tag that has been tampered with, intentionally rendered inoperable, or counterfeit.
 </td>
-<td><a href="../pages/ipc-331b8ee48fd1.html" rel="noopener noreferrer" title="IPC">IPCs</a> are required by Republic law to be electronically tagged. This tag can be identified via a tag scanner.
+<td><a href="../pages/ipc-331b8ee48fd1.html" title="IPC" rel="noopener noreferrer">IPCs</a> are required by Republic law to be electronically tagged. This tag can be identified via a tag scanner.
 <p>The untagged positronic can be liable for investigation, reprimand, or additional action taken at the discretion of their corporate employer. Private owners of untagged positronics are responsible for their fines and subject to penalties. Punishment for repeat offenders is dependent on citizenship and status of ownership, which can escalate to removal from place of employment.
 </p><p>Those who assist affected synthetics in tampering with or removing their tags are considered to be aiding and abetting them in this violation, and are themselves liable for heavy fines or brig time where applicable.
 </p>
@@ -732,11 +746,11 @@
 <td>Up to 25 Minutes
 </td></tr></tbody></table></div>
 <div class="mw-heading mw-heading3"><h3 id="High_Severity_Infractions_(Red_Violations;_i300's)"><span id="High_Severity_Infractions_.28Red_Violations.3B_i300.27s.29"></span>High Severity Infractions (Red Violations; i300's)</h3></div>
-<div class="mw-heading mw-heading4"><h4 id="Regarding_cyborgification">Regarding cyborgification</h4></div><div data-guides-section="Regarding_cyborgification" data-section-label="Regarding cyborgification">
+<div class="mw-heading mw-heading4"><h4 id="Regarding_cyborgification">Regarding cyborgification</h4></div>
 <ul><li><b>The SCCV Horizon is registered as a Biesel ship, and therefore Biesel laws apply aboard. Biesel law does not consider cyborgification capital punishment, making it an optional punishment. </b></li>
 <li><b>Nralakk Federation Skrell are never borged. Their punishment becomes holding until transfer or marooning instead.</b></li>
 <li><b>If a captain is not present to authorize cyborgification, the command staff must pass a majority vote to authorize it.</b></li></ul>
-</div><div class="table-scroll"><table>
+<div class="table-scroll"><table>
 <tbody><tr>
 <th>No.
 </th>
@@ -924,17 +938,17 @@
 </td>
 <td>Up to and including immediate release.
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading4"><h4 id="Parole">Parole</h4></div><div data-guides-section="Parole" data-section-label="Parole">
+<div class="mw-heading mw-heading4"><h4 id="Parole">Parole</h4></div>
 <p>Parole is temporarily releasing a prisoner before their sentence has been fully completed on the promise of good behavior. Parole can be given for any number of reasons, including brig overcrowding, a reward for good behavior or confession, or if the prisoner's skills are in need by the ship such as a doctor or engineer.
 </p><p>The Warden or Head of Security can choose to give prisoners parole. A tracking implant is recommended if the prisoner is a flight risk (IE an engineer going EVA, but it is up to the Warden/HoS to determine how much of a risk they are.) Tracking implants for minor crimes are not worth it.
 </p><p>On the completion of their time they are simply marked as released as normal.
 </p><p>If they commit any crimes their parole is ended and they must serve out the remainder of their time in the brig with the new crime's time added on.
 </p><p>Parole can be given immediately after initial processing; theoretically a prisoner can spend their entire sentence out of the brig.
 </p>
-</div><div class="mw-heading mw-heading4"><h4 id="Marooning">Marooning</h4></div><div data-guides-section="Marooning" data-section-label="Marooning">
+<div class="mw-heading mw-heading4"><h4 id="Marooning">Marooning</h4></div>
 <p>An individual being marooned will have their employment considered terminated, their person stripped of all workplace equipment and left on the nearest celestial body or current port of call with their personal belongings. Humans, Tajara, Skrell and IPC are to be given a basic softsuit, oxygen (or a suit cooler unit) and a GPS. Vaurca and Diona are to be given k'ois or a source of light instead. A majority vote is required to pass a marooning unless a Captain is present, at which point the Captain may call for a marooning without Command support. An after-action report must be faxed to Central after a marooning has occurred.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Terminology_and_Clarifications">Terminology and Clarifications</h3></div><div data-guides-section="Terminology_and_Clarifications" data-section-label="Terminology and Clarifications">
+<div class="mw-heading mw-heading3"><h3 id="Terminology_and_Clarifications">Terminology and Clarifications</h3></div>
 <p><b>Cyborgification</b>: The removal of a person's brain for transplanting into a Cyborg Chassis. Often also known as Shackling.
 </p><p><b>Suspension</b>: Changing ID title to "suspended", zero access.
 </p><p><b>Demotion</b>: Can be done up to and including Assistant position, by Executive Officer or Captain's decision.
@@ -950,7 +964,7 @@
 </p><p>In cases where the final sentence is more than 90 minutes, it is changed to HuT
 </p><p>The standard penalty can be applied without a tribunal by Security Officers.
 </p>
-</div><center>
+<center>
 <div class="table-scroll"><table class="mw-collapsible mw-collapsed wikitable">
 <tbody><tr>
 <td colspan="2"><div><b>Guides of the Horizon</b></div>
@@ -958,52 +972,52 @@
 <tr>
 <td><b>General</b>
 </td>
-<td><a href="../pages/getting-started-7ec824c1a1ff.html" rel="noopener noreferrer" title="Getting Started">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" rel="noopener noreferrer" title="Combat">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Guide to Communication</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
 </td></tr>
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" rel="noopener noreferrer" title="Guide to Command">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" rel="noopener noreferrer" title="Guide to Paperwork">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Guide to Standard Procedure">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" rel="noopener noreferrer" title="Guide to Faxes">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Guide to Standard Procedure" rel="noopener noreferrer">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Construction">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Advanced Construction">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" rel="noopener noreferrer" title="Hacking">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" rel="noopener noreferrer" title="Solars">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" rel="noopener noreferrer" title="Guide to Shields">Shields</a>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" rel="noopener noreferrer" title="Guide to Chemistry">Guide to Chemistry</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" title="Guide to Chemistry" rel="noopener noreferrer">Guide to Chemistry</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/guide-to-mining-738263bb8077.html" rel="noopener noreferrer" title="Guide to Mining">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a>
+<td><a href="../pages/guide-to-mining-738263bb8077.html" title="Guide to Mining" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a>
 </td></tr>
 <tr>
 <td><b>Civilian</b>
 </td>
-<td><a href="../pages/guide-to-food-c2c88df5ff68.html" rel="noopener noreferrer" title="Guide to Food">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" rel="noopener noreferrer" title="Guide to Drinks">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" rel="noopener noreferrer" title="Psionics">Guide to Psionics</a>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Ninja">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" rel="noopener noreferrer" title="Improvised Weapons">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
 </td></tr></tbody></table></div>
 </center>
 <center>
@@ -1014,54 +1028,57 @@
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/captain-2e786c488b83.html" rel="noopener noreferrer" title="Captain">Captain</a> - <a href="../pages/executive-officer-7fcb105b1fb6.html" rel="noopener noreferrer" title="Executive Officer">Executive Officer</a> - <a href="../pages/head-of-security-9e02d887355f.html" rel="noopener noreferrer" title="Head of Security">Head of Security</a> - <a href="../pages/chief-engineer-9fc064ed0285.html" rel="noopener noreferrer" title="Chief Engineer">Chief Engineer</a> - <a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director">Research Director</a> - <a href="../pages/chief-medical-officer-46d61938acec.html" rel="noopener noreferrer" title="Chief Medical Officer">Chief Medical Officer</a> - <a href="../pages/operations-manager-0466b3895491.html" rel="noopener noreferrer" title="Operations Manager">Operations Manager</a>
+<td><a href="../pages/captain-2e786c488b83.html" title="Captain" rel="noopener noreferrer">Captain</a> - <a href="../pages/executive-officer-7fcb105b1fb6.html" title="Executive Officer" rel="noopener noreferrer">Executive Officer</a> - <a href="../pages/head-of-security-9e02d887355f.html" title="Head of Security" rel="noopener noreferrer">Head of Security</a> - <a href="../pages/chief-engineer-9fc064ed0285.html" title="Chief Engineer" rel="noopener noreferrer">Chief Engineer</a> - <a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer">Research Director</a> - <a href="../pages/chief-medical-officer-46d61938acec.html" title="Chief Medical Officer" rel="noopener noreferrer">Chief Medical Officer</a> - <a href="../pages/operations-manager-0466b3895491.html" title="Operations Manager" rel="noopener noreferrer">Operations Manager</a>
 </td></tr>
 <tr>
 <td><b>Command  Support</b>
 </td>
-<td><a href="../pages/corporate-liaison-8bfc345fd318.html" rel="noopener noreferrer" title="Corporate Liaison">Corporate Liaison</a> - <a href="../pages/consular-officer-391cf3bfd42c.html" rel="noopener noreferrer" title="Consular Officer">Consular Officer</a> - <a href="../pages/bridge-crewman-a8a16d2c960f.html" rel="noopener noreferrer" title="Bridge Crewman">Bridge Crewman</a>
+<td><a href="../pages/corporate-liaison-8bfc345fd318.html" title="Corporate Liaison" rel="noopener noreferrer">Corporate Liaison</a> - <a href="../pages/consular-officer-391cf3bfd42c.html" title="Consular Officer" rel="noopener noreferrer">Consular Officer</a> - <a href="../pages/bridge-crewman-a8a16d2c960f.html" title="Bridge Crewman" rel="noopener noreferrer">Bridge Crewman</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Security Officer</a> - <a href="../pages/warden-81258b7c45d5.html" rel="noopener noreferrer" title="Warden">Warden</a> - <a href="../pages/investigator-d8c079186055.html" rel="noopener noreferrer" title="Investigator">Investigator</a> - <a href="../pages/security-officer-0f25834dcaf7.html#Security_Cadet" rel="noopener noreferrer" title="Security Officer">Security Cadet</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Security Officer</a> - <a href="../pages/warden-81258b7c45d5.html" title="Warden" rel="noopener noreferrer">Warden</a> - <a href="../pages/investigator-d8c079186055.html" title="Investigator" rel="noopener noreferrer">Investigator</a> - <a href="../pages/security-officer-0f25834dcaf7.html#Security_Cadet" title="Security Officer" rel="noopener noreferrer">Security Cadet</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/engineer-d93352a70395.html" rel="noopener noreferrer" title="Engineer">Engineer</a> - <a href="../pages/atmospheric-technician-b52fd0da3891.html" rel="noopener noreferrer" title="Atmospheric Technician">Atmospheric Technician</a> - <a class="mw-redirect" href="../pages/engineer-d93352a70395.html#Engineering_Apprentice" rel="noopener noreferrer" title="Station Engineer">Engineering Apprentice</a>
+<td><a href="../pages/engineer-d93352a70395.html" title="Engineer" rel="noopener noreferrer">Engineer</a> - <a href="../pages/atmospheric-technician-b52fd0da3891.html" title="Atmospheric Technician" rel="noopener noreferrer">Atmospheric Technician</a> - <a class="mw-redirect" href="../pages/engineer-d93352a70395.html#Engineering_Apprentice" title="Station Engineer" rel="noopener noreferrer">Engineering Apprentice</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/surgeon-6593566902f3.html" rel="noopener noreferrer" title="Surgeon">Surgeon</a> - <a href="../pages/physician-a8540cd63ed0.html" rel="noopener noreferrer" title="Physician">Physician</a> - <a href="../pages/paramedic-2c7261dd24da.html" rel="noopener noreferrer" title="Paramedic">Paramedic</a> - <a href="../pages/psychologist-f62c3b20cdde.html" rel="noopener noreferrer" title="Psychologist">Psychologist</a> - <a href="../pages/pharmacist-8bef5e3f6a15.html" rel="noopener noreferrer" title="Pharmacist">Pharmacist</a> - <a href="../pages/medical-intern-405044b785a4.html" rel="noopener noreferrer" title="Medical Intern">Medical Intern</a>
+<td><a href="../pages/surgeon-6593566902f3.html" title="Surgeon" rel="noopener noreferrer">Surgeon</a> - <a href="../pages/physician-a8540cd63ed0.html" title="Physician" rel="noopener noreferrer">Physician</a> - <a href="../pages/paramedic-2c7261dd24da.html" title="Paramedic" rel="noopener noreferrer">Paramedic</a> - <a href="../pages/psychologist-f62c3b20cdde.html" title="Psychologist" rel="noopener noreferrer">Psychologist</a> - <a href="../pages/pharmacist-8bef5e3f6a15.html" title="Pharmacist" rel="noopener noreferrer">Pharmacist</a> - <a href="../pages/medical-intern-405044b785a4.html" title="Medical Intern" rel="noopener noreferrer">Medical Intern</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/scientist-1532e258d9c4.html" rel="noopener noreferrer" title="Scientist">Scientist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Xenoarcheologist">Xenoarcheologist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Xenobiologist">Xenobiologist</a> - <a href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Xenobotanist">Xenobotanist</a> - <a href="../pages/scientist-1532e258d9c4.html#Research_Intern" rel="noopener noreferrer" title="Scientist">Research Intern</a>
+<td><a href="../pages/scientist-1532e258d9c4.html" title="Scientist" rel="noopener noreferrer">Scientist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" title="Xenoarcheologist" rel="noopener noreferrer">Xenoarcheologist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" title="Xenobiologist" rel="noopener noreferrer">Xenobiologist</a> - <a href="../pages/xenobotanist-5a22bf3f4b89.html" title="Xenobotanist" rel="noopener noreferrer">Xenobotanist</a> - <a href="../pages/scientist-1532e258d9c4.html#Research_Intern" title="Scientist" rel="noopener noreferrer">Research Intern</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/hangar-technician-248d26500b7a.html" rel="noopener noreferrer" title="Hangar Technician">Hangar Technician</a> - <a href="../pages/shaft-miner-7d47998b1e71.html" rel="noopener noreferrer" title="Shaft Miner">Shaft Miner</a> - <a href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Machinist">Machinist</a>
+<td><a href="../pages/hangar-technician-248d26500b7a.html" title="Hangar Technician" rel="noopener noreferrer">Hangar Technician</a> - <a href="../pages/shaft-miner-7d47998b1e71.html" title="Shaft Miner" rel="noopener noreferrer">Shaft Miner</a> - <a href="../pages/machinist-57c1cdb9d5e8.html" title="Machinist" rel="noopener noreferrer">Machinist</a>
 </td></tr>
 <tr>
 <td><b>Service</b>
 </td>
-<td><a href="../pages/assistant-391e40515277.html" rel="noopener noreferrer" title="Assistant">Assistant</a> - <a href="../pages/off-duty-crewman-033c9028508a.html" rel="noopener noreferrer" title="Off-Duty Crewman">Off-Duty Crewman</a> - <a href="../pages/passenger-e16c206f617c.html" rel="noopener noreferrer" title="Passenger">Passenger</a> - <a href="../pages/bartender-3e627e8349af.html" rel="noopener noreferrer" title="Bartender">Bartender</a> - <a href="../pages/chef-a9464b40959d.html" rel="noopener noreferrer" title="Chef">Chef</a> - <a href="../pages/chaplain-6792613fe668.html" rel="noopener noreferrer" title="Chaplain">Chaplain</a> - <a href="../pages/librarian-24f57581408a.html" rel="noopener noreferrer" title="Librarian">Librarian</a> - <a href="../pages/janitor-944cbfb2604e.html" rel="noopener noreferrer" title="Janitor">Janitor</a> - <a href="../pages/botanist-8919a27248eb.html" rel="noopener noreferrer" title="Botanist">Botanist</a> - <a href="../pages/corporate-reporter-666965cfb72a.html" rel="noopener noreferrer" title="Corporate Reporter">Corporate Reporter</a>
+<td><a href="../pages/assistant-391e40515277.html" title="Assistant" rel="noopener noreferrer">Assistant</a> - <a href="../pages/off-duty-crewman-033c9028508a.html" title="Off-Duty Crewman" rel="noopener noreferrer">Off-Duty Crewman</a> - <a href="../pages/passenger-e16c206f617c.html" title="Passenger" rel="noopener noreferrer">Passenger</a> - <a href="../pages/bartender-3e627e8349af.html" title="Bartender" rel="noopener noreferrer">Bartender</a> - <a href="../pages/chef-a9464b40959d.html" title="Chef" rel="noopener noreferrer">Chef</a> - <a href="../pages/chaplain-6792613fe668.html" title="Chaplain" rel="noopener noreferrer">Chaplain</a> - <a href="../pages/librarian-24f57581408a.html" title="Librarian" rel="noopener noreferrer">Librarian</a> - <a href="../pages/janitor-944cbfb2604e.html" title="Janitor" rel="noopener noreferrer">Janitor</a> - <a href="../pages/botanist-8919a27248eb.html" title="Botanist" rel="noopener noreferrer">Botanist</a> - <a href="../pages/corporate-reporter-666965cfb72a.html" title="Corporate Reporter" rel="noopener noreferrer">Corporate Reporter</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">Cyborg</a> - <a href="../pages/personal-ai-f7001737203e.html" rel="noopener noreferrer" title="Personal AI">Personal AI</a>
+<td><a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">Cyborg</a> - <a href="../pages/personal-ai-f7001737203e.html" title="Personal AI" rel="noopener noreferrer">Personal AI</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/merchant-1da9a0427225.html" rel="noopener noreferrer" title="Merchant">Merchant</a> - <a href="../pages/guide-to-ghost-roles-7ab6b6e7c44f.html" rel="noopener noreferrer" title="Guide to Ghost Roles">Ghost Roles</a>
+<td><a href="../pages/merchant-1da9a0427225.html" title="Merchant" rel="noopener noreferrer">Merchant</a> - <a href="../pages/guide-to-ghost-roles-7ab6b6e7c44f.html" title="Guide to Ghost Roles" rel="noopener noreferrer">Ghost Roles</a>
 </td></tr></tbody></table></div>
 </center>
+
+
+
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Corporate_Regulations">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

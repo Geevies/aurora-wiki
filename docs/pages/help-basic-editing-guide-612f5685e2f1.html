@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Help : Basic Editing Guide · Aurora Information Uplink</title>
-  <link rel="stylesheet" href="../assets/guides-editor.css?v=ebe19e52e990">
-  <script type="module" src="../assets/guides-editor.js?v=b2ce41c73d72"></script>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=9de05de85db8">
+  <script type="module" src="../assets/guides-editor.js?v=71824fc0b92d"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,19 @@
           <button type="button" data-command="insertUnorderedList">Bullets</button>
           <button type="button" data-command="insertOrderedList">Numbered list</button>
           <button type="button" data-command="createLink">Link</button>
+          <label>Heading <select id="guides-heading">
+            <option value="">Style</option><option value="p">Paragraph</option>
+            <option value="h2">Heading 2</option><option value="h3">Heading 3</option>
+            <option value="h4">Heading 4</option><option value="h5">Heading 5</option>
+            <option value="h6">Heading 6</option>
+          </select></label>
+          <button type="button" id="guides-image">Image</button>
+        </div>
+        <div id="guides-image-panel" hidden>
+          <label>Image URL <input type="text" id="guides-image-url" inputmode="url"></label>
+          <label>Alt text <input type="text" id="guides-image-alt"></label>
+          <button type="button" id="guides-image-apply">Apply image</button>
+          <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
@@ -62,11 +75,11 @@
         <p id="guides-message" role="status"></p>
       </div>
     </section>
-    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Foreword_About_Additions_and_Approval">Foreword About Additions and Approval</a></li><li><a href="#Your_Wiki/Forum_Account">Your Wiki/Forum Account</a></li><li><a href="#Criteria_for_Edits">Criteria for Edits</a></li><li><a href="#Criteria_for_Page_Creation">Criteria for Page Creation</a></li><li><a href="#Editing">Editing</a></li><li><a href="#Formatting">Formatting</a></li><li><a href="#Heading_Level_2">Heading Level 2</a></li><li><a href="#Heading_Level_3">Heading Level 3</a></li><li><a href="#Linking">Linking</a></li><li><a href="#Images">Images</a></li><li><a href="#Page_Creation">Page Creation</a></li><li><a href="#Sandbox_Pages">Sandbox Pages</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div class="table-scroll"><table>
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Foreword_About_Additions_and_Approval">Foreword About Additions and Approval</a></li><li><a href="#Your_Wiki/Forum_Account">Your Wiki/Forum Account</a></li><li><a href="#Criteria_for_Edits">Criteria for Edits</a></li><li><a href="#Criteria_for_Page_Creation">Criteria for Page Creation</a></li><li><a href="#Editing">Editing</a></li><li><a href="#Formatting">Formatting</a></li><li><a href="#Heading_Level_2">Heading Level 2</a></li><li><a href="#Heading_Level_3">Heading Level 3</a></li><li><a href="#Heading_Level_4">Heading Level 4</a></li><li><a href="#Linking">Linking</a></li><li><a href="#Images">Images</a></li><li><a href="#Page_Creation">Page Creation</a></li><li><a href="#Sandbox_Pages">Sandbox Pages</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div class="table-scroll"><table>
 <tbody><tr>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a href="../pages/help-contents-14b53ade4eff.html" rel="noopener noreferrer" title="Help:Contents">Contents</a>
+<tbody><tr><td class="button"><a href="../pages/help-contents-14b53ade4eff.html" title="Help:Contents" rel="noopener noreferrer">Contents</a>
 </td>
 </tr></tbody></table>
 </td>
@@ -78,13 +91,13 @@
 </td>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a class="new" href="https://wiki.aurorastation.org/index.php?title=Help:Navigation&amp;action=edit&amp;redlink=1" rel="noopener noreferrer" title="Help:Navigation (page does not exist)">Navigation</a>
+<tbody><tr><td class="button"><a class="new" href="https://wiki.aurorastation.org/index.php?title=Help:Navigation&amp;action=edit&amp;redlink=1" title="Help:Navigation (page does not exist)" rel="noopener noreferrer">Navigation</a>
 </td>
 </tr></tbody></table>
 </td>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a href="../pages/help-style-guide-8b6038f22852.html" rel="noopener noreferrer" title="Help:Style guide">Style Guide</a>
+<tbody><tr><td class="button"><a href="../pages/help-style-guide-8b6038f22852.html" title="Help:Style guide" rel="noopener noreferrer">Style Guide</a>
 </td>
 </tr></tbody></table>
 </td>
@@ -103,7 +116,7 @@
 </td>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a href="../pages/help-images-8cdf0e2d71cc.html" rel="noopener noreferrer" title="Help:Images">Images</a>
+<tbody><tr><td class="button"><a href="../pages/help-images-8cdf0e2d71cc.html" title="Help:Images" rel="noopener noreferrer">Images</a>
 </td>
 </tr></tbody></table>
 </td>
@@ -114,24 +127,24 @@
 </tr></tbody></table>
 </td>
 </tr>
-</tbody></table></div><div data-guides-section="intro" data-section-label="Introduction">
+</tbody></table></div>
 <p>Thank you for taking the time to consider contributing to the wiki. This guide - along with others that you can navigate to from the top and bottom of this page - is designed for all users, even wiki maintainers. Directly below this text is a preface to editing so that you're prepared to do the rest without worry.
 </p><p><b>IMPORTANT:</b> To submit changes for review, you need to log in to the wiki. Do not create a new account. Instead, click "log in" and input your forum username and password in the appropriate boxes. They are linked.
 </p>
-</div><div class="table-scroll"><table class="mw-collapsible mw-collapsed">
+<div class="table-scroll"><table class="mw-collapsible mw-collapsed">
 <tbody><tr>
 <th>Contents
 </th></tr>
 <tr>
 <td><span id="togglelink"></span>
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Foreword_About_Additions_and_Approval">Foreword About Additions and Approval</h2></div><div data-guides-section="Foreword_About_Additions_and_Approval" data-section-label="Foreword About Additions and Approval">
-<p>Any logged in user can submit changes to nearly any page, but those changes will not be merged unless a wiki maintainer reviews and approves of the changes or you are a maintainer/lore writer yourself. All wiki maintainers are given a large and obvious notification on any wiki page whenever there are submissions that await approval. Be sure to review the <a href="../pages/help-style-guide-8b6038f22852.html" rel="noopener noreferrer" title="Help:Style guide">style guide</a> before making large edits to make sure your page is nice and clean. In any case if you have questions or concerns about the wiki or your edits then feel free to contact a maintainer on the Discord.
+<div class="mw-heading mw-heading2"><h2 id="Foreword_About_Additions_and_Approval">Foreword About Additions and Approval</h2></div>
+<p>Any logged in user can submit changes to nearly any page, but those changes will not be merged unless a wiki maintainer reviews and approves of the changes or you are a maintainer/lore writer yourself. All wiki maintainers are given a large and obvious notification on any wiki page whenever there are submissions that await approval. Be sure to review the <a href="../pages/help-style-guide-8b6038f22852.html" title="Help:Style guide" rel="noopener noreferrer">style guide</a> before making large edits to make sure your page is nice and clean. In any case if you have questions or concerns about the wiki or your edits then feel free to contact a maintainer on the Discord.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Your_Wiki/Forum_Account"><span id="Your_Wiki.2FForum_Account"></span>Your Wiki/Forum Account</h3></div><div data-guides-section="Your_Wiki/Forum_Account" data-section-label="Your Wiki/Forum Account">
+<div class="mw-heading mw-heading3"><h3 id="Your_Wiki/Forum_Account"><span id="Your_Wiki.2FForum_Account"></span>Your Wiki/Forum Account</h3></div>
 <p>Aurora station utilizes a cross platform system that enables you to use the same account between the forum and the wiki. You will need to log onto the wiki through your forum account. To register a wiki account, you must first register a forum account. You can do that <a class="external text" href="https://forums.aurorastation.org/ucp.php?mode=register%7C" rel="noopener noreferrer">at this link</a>. If you have trouble logging onto the wiki, contact a staff member.
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="Criteria_for_Edits">Criteria for Edits</h2></div><div data-guides-section="Criteria_for_Edits" data-section-label="Criteria for Edits">
+<div class="mw-heading mw-heading2"><h2 id="Criteria_for_Edits">Criteria for Edits</h2></div>
 <p>There is a list of criteria that should ideally be met before an edit is made. While they are not requirements, they should be used for determining whether an edit is needed to being with. These criteria also include edits Lore pages, however any Lore page edit is subject to approval by the associated Lore team before any edits can be accepted. To avoid an edit to a Lore page from being rejected, include which Lore Developer approved the edit in the "Summary" box.
 </p><p>Here is the general criteria of editing on the wiki:
 </p>
@@ -141,24 +154,24 @@
 <li>It rephrases the text to be more clear or user friendly.</li></ol>
 <p>If an edit fails to meet one or more of the above criteria, or fails to adhere to the style guide, it may be subject to alteration or rejection by the Wiki Maintenance team.
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="Criteria_for_Page_Creation">Criteria for Page Creation</h2></div><div data-guides-section="Criteria_for_Page_Creation" data-section-label="Criteria for Page Creation">
+<div class="mw-heading mw-heading2"><h2 id="Criteria_for_Page_Creation">Criteria for Page Creation</h2></div>
 <p>Creating a brand new page has a stricter set of criteria. The content of a new page is still subject to the editing criteria from earlier, but must also meet one or both of the criteria below:
 </p>
 <ol><li>It serves an obvious purpose not filled adequately by any other page.</li>
 <li>It is deemed by the wiki maintainer team to be a quality addition.</li></ol>
-</div><div class="mw-heading mw-heading2"><h2 id="Editing">Editing</h2></div><div data-guides-section="Editing" data-section-label="Editing">
+<div class="mw-heading mw-heading2"><h2 id="Editing">Editing</h2></div>
 <p>Once you've logged in, click 'Edit' at the top to begin the process of editing a page. The button should look like this:
-</p><p><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Editing_Page.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="92" loading="lazy" src="https://wiki.aurorastation.org/images/3/3c/Editing_Page.png" width="166"/></a></span>
+</p><p><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Editing_Page.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="92" loading="lazy" src="https://wiki.aurorastation.org/images/3/3c/Editing_Page.png" width="166"></a></span>
 </p><p>Once you click that edit button, you should be brought to a the wiki editor (also known as the wiki parser) containing all of the text and formatting for the page. Ctrl-F to the or scroll down to the section you with to change, and begin editing. At the bottom where it says 'Summary' you should type a bief explanation of the changes made. If the edits you made were relatively minor (fixing typos, formatting, etc) then you can click the 'This is a minor edit' button. It should look similar to this:
-</p><p><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Editing_Page2.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="61" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/1/18/Editing_Page2.png/700px-Editing_Page2.png" width="700"/></a></span>
+</p><p><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Editing_Page2.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="61" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/1/18/Editing_Page2.png/700px-Editing_Page2.png" width="700"></a></span>
 </p><p>Before submitting your changes, <i>always</i> preview your work to make sure your changes have not accidentally changed the page formatting. You may even catch some other issues that you missed at first glance. When you are done with your edits and want to submit them, click 'Save changes' to submit the changes for approval. You should see this if all went well:
-</p><p><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pending_Review.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="101" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/4/4d/Pending_Review.png/300px-Pending_Review.png" width="300"/></a></span>
+</p><p><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pending_Review.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="101" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/4/4d/Pending_Review.png/300px-Pending_Review.png" width="300"></a></span>
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="Formatting">Formatting</h2></div><div data-guides-section="Formatting" data-section-label="Formatting">
+<div class="mw-heading mw-heading2"><h2 id="Formatting">Formatting</h2></div>
 <p><i>See also: <a class="external text" href="https://www.mediawiki.org/wiki/Help:Formatting" rel="noopener noreferrer">The Guide to Formatting</a></i>
-</p><p>Mediawiki has many tools to stylize your text, which can aid in readability if used properly. Be sure to take a look at the <a href="../pages/help-style-guide-8b6038f22852.html" rel="noopener noreferrer" title="Help:Style guide">style guide</a> for info on how these tools may best be used. The following table provides examples on some of the most common formatting:
+</p><p>Mediawiki has many tools to stylize your text, which can aid in readability if used properly. Be sure to take a look at the <a href="../pages/help-style-guide-8b6038f22852.html" title="Help:Style guide" rel="noopener noreferrer">style guide</a> for info on how these tools may best be used. The following table provides examples on some of the most common formatting:
 </p>
-</div><div class="table-scroll"><table class="wikitable">
+<div class="table-scroll"><table class="wikitable">
 <caption>Example Wikitext
 </caption>
 <tbody><tr>
@@ -231,14 +244,14 @@
 <div class="mw-heading mw-heading2"><h2 id="Heading_Level_2">Heading Level 2</h2></div>
 <div class="mw-heading mw-heading3"><h3 id="Heading_Level_3">Heading Level 3</h3></div>
 <div class="mw-heading mw-heading4"><h4 id="Heading_Level_4">Heading Level 4</h4></div>
-<p><br/>
+<p><br>
 </p>
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Linking">Linking</h2></div><div data-guides-section="Linking" data-section-label="Linking">
+<div class="mw-heading mw-heading2"><h2 id="Linking">Linking</h2></div>
 <p><i>See also: <a class="external text" href="https://www.mediawiki.org/wiki/Help:Links" rel="noopener noreferrer">The Guide to Links</a></i>
 </p><p>You are probably already familiar with links if you have managed to reach this guide. It is the blue text you often see around wiki pages, <a href="#Linking" rel="noopener noreferrer">and it usually looks like this</a>. The table below contains a brief summary of how to link to other pages.
 </p>
-</div><div class="table-scroll"><table class="wikitable">
+<div class="table-scroll"><table class="wikitable">
 <caption>Example Links
 </caption>
 <tbody><tr>
@@ -251,21 +264,21 @@
 <th>1
 </th>
 <td><pre>[[Assistant]]</pre></td>
-<td><a href="../pages/assistant-391e40515277.html" rel="noopener noreferrer" title="Assistant">Assistant</a></td>
+<td><a href="../pages/assistant-391e40515277.html" title="Assistant" rel="noopener noreferrer">Assistant</a></td>
 <td>This is the standard inter-wiki link. If you want to link to another page on the wiki, then use this.
 </td></tr>
 <tr>
 <th>2
 </th>
 <td><pre>[[Assistant|Dirty maintenance gremlins]]</pre></td>
-<td><a href="../pages/assistant-391e40515277.html" rel="noopener noreferrer" title="Assistant">Dirty maintenance gremlins</a></td>
-<td>Adding a <code>|</code> (known as a <a class="extiw" href="https://en.wikipedia.org/wiki/Vertical_bar" rel="noopener noreferrer" title="wikipedia:Vertical bar">vertical bar</a>) between the page name and some text will render that link as the text you put in, in case you want to hide a link inside some relevant information. You may discover that this very guide uses this method in more than a few areas!
+<td><a href="../pages/assistant-391e40515277.html" title="Assistant" rel="noopener noreferrer">Dirty maintenance gremlins</a></td>
+<td>Adding a <code>|</code> (known as a <a class="extiw" href="https://en.wikipedia.org/wiki/Vertical_bar" title="wikipedia:Vertical bar" rel="noopener noreferrer">vertical bar</a>) between the page name and some text will render that link as the text you put in, in case you want to hide a link inside some relevant information. You may discover that this very guide uses this method in more than a few areas!
 </td></tr>
 <tr>
 <th>3
 </th>
 <td><pre>[[Guide to EVA#Jetpacks|How to use Jetpacks]]</pre></td>
-<td><a href="../pages/guide-to-eva-662ec612748d.html#Jetpacks" rel="noopener noreferrer" title="Guide to EVA">How to use Jetpacks</a></td>
+<td><a href="../pages/guide-to-eva-662ec612748d.html#Jetpacks" title="Guide to EVA" rel="noopener noreferrer">How to use Jetpacks</a></td>
 <td>Sometimes only a specific part of a page is relevant to what you're typing about, so in this case we link to the page <i>and</i> the relevant subheading. Anything that appears in the table of contents (or is otherwise "anchored") can be linked to this way.
 </td></tr>
 <tr>
@@ -279,7 +292,7 @@
 <th>5
 </th>
 <td><pre>[[wikipedia:Space Station 13|Wikipedia Article about SS13]]</pre></td>
-<td><a class="extiw" href="https://en.wikipedia.org/wiki/Space_Station_13" rel="noopener noreferrer" title="wikipedia:Space Station 13">Wikipedia Article about SS13</a></td>
+<td><a class="extiw" href="https://en.wikipedia.org/wiki/Space_Station_13" title="wikipedia:Space Station 13" rel="noopener noreferrer">Wikipedia Article about SS13</a></td>
 <td>This simply links back to Wikipedia. You probably won't be using this much since Aurora's setting is purely fictional, but this is here for posterity.
 </td></tr>
 <tr>
@@ -289,12 +302,12 @@
 <td><a class="external text" href="https://forums.aurorastation.org/topic/7780-looking-for-wiki-developers/#comment-153366" rel="noopener noreferrer">Burrito's cry for help</a></td>
 <td>If you must link to something outside of the wiki then this is what you'd use. Note that there is nothing separating the URL from the rendered text except for a space, and that the entire link is surrounded by single brackets, not double. <i>Do not</i> link to external links without approval from a wiki maintainer.
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Images">Images</h2></div><div data-guides-section="Images" data-section-label="Images">
-<p><i>See also: <a href="../pages/help-images-8cdf0e2d71cc.html" rel="noopener noreferrer" title="Help:Images">The Guide to Images</a></i>
+<div class="mw-heading mw-heading2"><h2 id="Images">Images</h2></div>
+<p><i>See also: <a href="../pages/help-images-8cdf0e2d71cc.html" title="Help:Images" rel="noopener noreferrer">The Guide to Images</a></i>
 </p><p>Images are just that: images. They are used to offer a visual aid to information, and to make the information more digestible. Files can only be uploaded by Wiki Maintainers and Lore Developers, however this should not discourage anyone from preparing images for an edit. To upload a file, reach out to a Wiki Maintainer who can upload the file for you.
 </p><p>Below are the steps for uploading a file:
 </p>
-<ol><li>Click the <b>Upload file</b> button on the left of your screen<br/><b>OR</b><br/>Click on a red link to the file of your choosing.</li>
+<ol><li>Click the <b>Upload file</b> button on the left of your screen<br><b>OR</b><br>Click on a red link to the file of your choosing.</li>
 <li>Click <b>Choose file</b> to select what file to upload from your PC.
 <ul><li>Ideally this is in a common image format (JPG, PNG, GIF, etc).</li></ul></li>
 <li>Give the file a name, ideally relevant to what the file is about.
@@ -302,9 +315,9 @@
 <li>Give it a summary if you want.</li>
 <li>Click <b>Upload file</b> to finish.</li></ol>
 <p>That should do it, as long as there are no errors (most common being duplicate images). Note that due to how caching works that it may take a while for your file to actually render on pages it's used.
-</p><p><b>Please note:</b> If you are uploading sprites from the game, ensure that their dimensions are 32x32 (or whatever their original resolution is). If you want to scale a sprite up, do so through the wiki and not an image editor (see below). Ideally all sprites are retrieved from the game's files and not from screenshots. <a href="../pages/help-images-8cdf0e2d71cc.html" rel="noopener noreferrer" title="Help:Images">See the images guide for a how-to on getting the best possible sprites</a>.
+</p><p><b>Please note:</b> If you are uploading sprites from the game, ensure that their dimensions are 32x32 (or whatever their original resolution is). If you want to scale a sprite up, do so through the wiki and not an image editor (see below). Ideally all sprites are retrieved from the game's files and not from screenshots. <a href="../pages/help-images-8cdf0e2d71cc.html" title="Help:Images" rel="noopener noreferrer">See the images guide for a how-to on getting the best possible sprites</a>.
 </p>
-</div><div class="table-scroll"><table class="wikitable">
+<div class="table-scroll"><table class="wikitable">
 <caption>Various ways to link a file
 </caption>
 <tbody><tr>
@@ -314,48 +327,48 @@
 </th></tr>
 <tr>
 <td><pre>[[File:Btoolbox.png]]</pre></td>
-<td><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Btoolbox.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/74/Btoolbox.png" width="32"/></a></span></td>
+<td><span class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Btoolbox.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/74/Btoolbox.png" width="32"></a></span></td>
 <td>This is the simplest way to display an image. These will typically default to the left side of the page.
 </td></tr>
 <tr>
 <td><pre>[[File:Btoolbox.png|64px]]</pre></td>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Btoolbox.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/7/74/Btoolbox.png" width="64"/></a></span></td>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Btoolbox.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/7/74/Btoolbox.png" width="64"></a></span></td>
 <td>By using <code>64px</code> (or any other number, ideally multiples of 32 if it's a sprite) you can scale an image via the wiki.
 </td></tr>
 <tr>
 <td><pre>[[File:Btoolbox.png|64px|center]]</pre></td>
-<td><figure class="mw-halign-center"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Btoolbox.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/7/74/Btoolbox.png" width="64"/></a><figcaption></figcaption></figure></td>
+<td><figure class="mw-halign-center"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Btoolbox.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/7/74/Btoolbox.png" width="64"></a><figcaption></figcaption></figure></td>
 <td>You can use <code>center</code> to put an image directly in the center of the page. There are other directions you can use as well, like <code>right</code>.
 </td></tr>
 <tr>
 <td><pre>[[File:Btoolbox.png|link=Help:Contents|I AM VERY LOUD LOOKING TEXT]]</pre></td>
-<td><span class="mw-default-size"><a href="../pages/help-contents-14b53ade4eff.html" rel="noopener noreferrer" title="I AM VERY LOUD LOOKING TEXT"><img alt="I AM VERY LOUD LOOKING TEXT" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/74/Btoolbox.png" width="32"/></a></span></td>
+<td><span class="mw-default-size"><a href="../pages/help-contents-14b53ade4eff.html" title="I AM VERY LOUD LOOKING TEXT" rel="noopener noreferrer"><img alt="I AM VERY LOUD LOOKING TEXT" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/74/Btoolbox.png" width="32"></a></span></td>
 <td>The first part transforms the image into a link to another page. Normally this would link back to the image itself. The second part adds a caption to images that is only visible if you hover your cursor over it, which can be useful for additional-but-not-useful info about an item.
 </td></tr>
 <tr>
 <td><pre>[[File:Btoolbox.png|link=|This image goes no where]]</pre></td>
-<td><span class="mw-default-size"><span title="This image goes no where"><img alt="This image goes no where" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/74/Btoolbox.png" width="32"/></span></span></td>
+<td><span class="mw-default-size"><span title="This image goes no where"><img alt="This image goes no where" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/74/Btoolbox.png" width="32"></span></span></td>
 <td>By setting the link to an empty value you can make the image do nothing if it's clicked on.
 </td></tr>
 <tr>
 <td><pre>[[File:Btoolbox.png|thumb|Caption!]]</pre></td>
-<td><figure class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Btoolbox.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/74/Btoolbox.png" width="32"/></a><figcaption>Caption!</figcaption></figure></td>
+<td><figure class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Btoolbox.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/74/Btoolbox.png" width="32"></a><figcaption>Caption!</figcaption></figure></td>
 <td>If you want information related to an image to be readily visible then you can use the <code>thumb</code> parameter, followed by the info you'd like to type. Thumbs will default to the right side of the page.
 </td></tr>
 </tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Page_Creation">Page Creation</h2></div><div data-guides-section="Page_Creation" data-section-label="Page Creation">
+<div class="mw-heading mw-heading2"><h2 id="Page_Creation">Page Creation</h2></div>
 <p><b>Remember:</b> Only create a new page if the new page meets the <a href="#Criteria_for_Page_Creation" rel="noopener noreferrer">Criteria for Page Creation</a>. If you are unsure whether a new page meets the criteria, contact a Wiki Maintainer.
 </p><p>Creating a page is as simple as searching for a missing page in the search bar, and clicking on the red link:
-</p><p><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Creating_a_page.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="49" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/1/1e/Creating_a_page.png/300px-Creating_a_page.png" width="300"/></a></span>
+</p><p><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Creating_a_page.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="49" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/1/1e/Creating_a_page.png/300px-Creating_a_page.png" width="300"></a></span>
 </p><p>After that, you'll get a wiki parser similar to what you would see when editing another page, except this time it's completely empty. This is perhaps a bit daunting at first, but if what you are writing about is similar to another page then you can probably use most of its content here (ex. you're writing about a new job, there are lots of other standalone job pages that you can draw resources from).
 </p><p>To avoid leaving a new page unfinished, utilize <a href="#Sandbox_Pages" rel="noopener noreferrer">Sandbox Pages</a>. When you finish creating the new page, copy and paste what is written in your Sandbox page to the page you wish to create, and submit it approval using the steps listed below.
 </p><p>Alternatively, you can throw a <code>{{Wip}}</code> template at the top to say that the page is a work in progress, after which it's added to the WIP category for tracking. However, we avoid the use of WIP pages. If you have questions, please contact a Wiki Maintainer.
 </p><p>Once you are done writing and stylizing everything, you can hit <b>Save page</b> at the bottom along with a summary of what the page is about.
-</p><p><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Save_page.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="99" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/f/f2/Save_page.png/300px-Save_page.png" width="300"/></a></span>
+</p><p><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Save_page.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="99" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/f/f2/Save_page.png/300px-Save_page.png" width="300"></a></span>
 </p><p>After that, this should appear, followed by either approval or denial from Wiki Maintainers:
-</p><p><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pending_Review.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="101" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/4/4d/Pending_Review.png/300px-Pending_Review.png" width="300"/></a></span>
+</p><p><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Pending_Review.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="101" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/4/4d/Pending_Review.png/300px-Pending_Review.png" width="300"></a></span>
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="Sandbox_Pages">Sandbox Pages</h2></div><div data-guides-section="Sandbox_Pages" data-section-label="Sandbox Pages">
+<div class="mw-heading mw-heading2"><h2 id="Sandbox_Pages">Sandbox Pages</h2></div>
 <p>In some cases, an edit may be too large to finish at one time, or you may be creating a new page and may make multiple edits to format it correctly. In these cases, we use "Sandbox Pages". Sandbox pages are associated with an account or topic, and are used to make multiple edits without affecting what the end user sees. Sandbox Pages are also used to avoid creating Work-In-Progress pages. Anyone may have a Sandbox page, and all edits made to a Sandbox page are typically accepted unless they contain potentially malicious edits (such as an external link to a malicious site).
 </p><p>To make a Sandbox page:
 </p>
@@ -366,11 +379,11 @@
 <li>Submit changes for approval</li></ol>
 <p>If you have questions or concerns about Sandbox pages, contact a Wiki Maintainer.
 </p>
-</div><div class="table-scroll"><table>
+<div class="table-scroll"><table>
 <tbody><tr>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a href="../pages/help-contents-14b53ade4eff.html" rel="noopener noreferrer" title="Help:Contents">Contents</a>
+<tbody><tr><td class="button"><a href="../pages/help-contents-14b53ade4eff.html" title="Help:Contents" rel="noopener noreferrer">Contents</a>
 </td>
 </tr></tbody></table>
 </td>
@@ -382,13 +395,13 @@
 </td>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a class="new" href="https://wiki.aurorastation.org/index.php?title=Help:Navigation&amp;action=edit&amp;redlink=1" rel="noopener noreferrer" title="Help:Navigation (page does not exist)">Navigation</a>
+<tbody><tr><td class="button"><a class="new" href="https://wiki.aurorastation.org/index.php?title=Help:Navigation&amp;action=edit&amp;redlink=1" title="Help:Navigation (page does not exist)" rel="noopener noreferrer">Navigation</a>
 </td>
 </tr></tbody></table>
 </td>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a href="../pages/help-style-guide-8b6038f22852.html" rel="noopener noreferrer" title="Help:Style guide">Style Guide</a>
+<tbody><tr><td class="button"><a href="../pages/help-style-guide-8b6038f22852.html" title="Help:Style guide" rel="noopener noreferrer">Style Guide</a>
 </td>
 </tr></tbody></table>
 </td>
@@ -407,7 +420,7 @@
 </td>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a href="../pages/help-images-8cdf0e2d71cc.html" rel="noopener noreferrer" title="Help:Images">Images</a>
+<tbody><tr><td class="button"><a href="../pages/help-images-8cdf0e2d71cc.html" title="Help:Images" rel="noopener noreferrer">Images</a>
 </td>
 </tr></tbody></table>
 </td>
@@ -419,6 +432,10 @@
 </td>
 </tr>
 </tbody></table></div>
+
+
+
+
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Editing">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

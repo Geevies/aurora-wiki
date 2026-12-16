@@ -1,13 +1,11 @@
 const editor = document.querySelector(".guides-editor");
 const get = (id) => document.getElementById(`guides-${id}`);
-const sections = [...document.querySelectorAll("[data-guides-section]")];
-const originals = new Map(sections.map((block) => [block, block.innerHTML]));
-const revision = editor.dataset.guidesRevision;
-const guide = editor.dataset.guidesPage;
+const article = document.querySelector(".article-layout > .wiki-content");
+const original = article.innerHTML;
 const message = get("message");
 const request = get("request");
-let active;
-let lastSelection;
+let selectionRange;
+let selectedImage;
 
 new ResizeObserver(() => {
   document.documentElement.style.setProperty("--guide-toolbar-height", `${editor.offsetHeight}px`);
@@ -16,17 +14,18 @@ new ResizeObserver(() => {
 function setMode(mode) {
   const editable = mode === "edit";
   const open = mode !== "closed";
-  for (const block of sections) {
-    if (editable) {
-      block.contentEditable = "true";
-      block.setAttribute("role", "textbox");
-      block.setAttribute("aria-multiline", "true");
-      block.setAttribute("aria-label", block.dataset.sectionLabel);
-    } else {
-      for (const attribute of ["contenteditable", "role", "aria-multiline", "aria-label"]) {
-        block.removeAttribute(attribute);
-      }
+  if (editable) {
+    article.contentEditable = "true";
+    article.setAttribute("role", "textbox");
+    article.setAttribute("aria-multiline", "true");
+    article.setAttribute("aria-label", "Guide content");
+  } else {
+    for (const attribute of ["contenteditable", "role", "aria-multiline", "aria-label"]) {
+      article.removeAttribute(attribute);
     }
+    selectImage(null);
+    get("image-panel").hidden = true;
+    selectionRange = null;
   }
   editor.hidden = !open;
   get("edit").setAttribute("aria-expanded", String(open));
@@ -34,13 +33,52 @@ function setMode(mode) {
   get("format").hidden = !editable;
   get("preview").hidden = !editable;
   get("resume").hidden = mode !== "preview";
-  if (!editable) lastSelection = null;
 }
 
-function changes() {
-  return Object.fromEntries(sections
-    .filter((block) => block.innerHTML !== originals.get(block))
-    .map((block) => [block.dataset.guidesSection, block.innerHTML]));
+function draftHTML() {
+  if (!selectedImage) return article.innerHTML;
+  const clone = article.cloneNode(true);
+  clone.querySelector("[data-guide-image-selected]")?.removeAttribute("data-guide-image-selected");
+  return clone.innerHTML;
+}
+
+function refreshContents(addAnchors = false) {
+  let sidebar = article.previousElementSibling;
+  const items = document.createElement("ul");
+  const ids = new Set([...article.querySelectorAll("[id]")].map((node) => node.id));
+  for (const heading of article.querySelectorAll("h2, h3, h4, h5, h6")) {
+    const label = heading.textContent.trim();
+    if (!label) continue;
+    let anchor = heading.id || heading.querySelector("[id]")?.id;
+    if (!anchor && addAnchors) {
+      const stem = label.toLowerCase().replace(/[^\p{L}\p{N}_-]+/gu, "-").replace(/^-+|-+$/g, "") || "heading";
+      anchor = stem;
+      for (let suffix = 2; ids.has(anchor); suffix++) anchor = `${stem}-${suffix}`;
+      heading.id = anchor;
+      ids.add(anchor);
+    }
+    if (!anchor) continue;
+    const item = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = "#" + encodeURIComponent(anchor);
+    link.textContent = label;
+    item.append(link);
+    items.append(item);
+  }
+  if (!items.childElementCount) {
+    sidebar?.remove();
+    return;
+  }
+  if (!sidebar) {
+    sidebar = document.createElement("aside");
+    article.before(sidebar);
+  }
+  const nav = document.createElement("nav");
+  nav.setAttribute("aria-label", "On this page");
+  const title = document.createElement("strong");
+  title.textContent = "On this page";
+  nav.append(title, items);
+  sidebar.replaceChildren(nav);
 }
 
 function clearRequest() {
@@ -50,20 +88,21 @@ function clearRequest() {
 }
 
 function resetDraft() {
-  for (const block of sections) {
-    if (block.innerHTML !== originals.get(block)) block.innerHTML = originals.get(block);
-  }
-  lastSelection = null;
+  selectImage(null);
+  get("image-panel").hidden = true;
+  if (article.innerHTML !== original) article.innerHTML = original;
+  refreshContents();
+  selectionRange = null;
   clearRequest();
 }
 
 get("edit").addEventListener("click", () => {
   if (editor.hidden) {
     setMode("edit");
-    message.textContent = "Click any outlined text to edit it.";
-    sections[0].focus({ preventScroll: true });
+    message.textContent = "Edit the article directly. Click an image to change it.";
+    article.focus({ preventScroll: true });
   } else {
-    if (Object.keys(changes()).length && !confirm("Close the editor and discard this draft?")) return;
+    if (draftHTML() !== original && !confirm("Close the editor and discard this draft?")) return;
     resetDraft();
     get("history-panel").hidden = true;
     get("history").setAttribute("aria-expanded", "false");
@@ -72,7 +111,7 @@ get("edit").addEventListener("click", () => {
   }
 });
 get("discard").addEventListener("click", () => {
-  if (Object.keys(changes()).length && !confirm("Discard all edits in this draft?")) return;
+  if (draftHTML() !== original && !confirm("Discard all edits in this draft?")) return;
   resetDraft();
   setMode("edit");
   message.textContent = "Draft discarded.";
@@ -80,26 +119,41 @@ get("discard").addEventListener("click", () => {
 
 document.addEventListener("selectionchange", () => {
   const selection = getSelection();
-  if (active?.isContentEditable && selection?.rangeCount &&
-      active.contains(selection.anchorNode) && active.contains(selection.focusNode)) {
-    lastSelection = selection.getRangeAt(0).cloneRange();
+  if (article.isContentEditable && selection?.rangeCount &&
+      article.contains(selection.anchorNode) && article.contains(selection.focusNode)) {
+    selectionRange = selection.getRangeAt(0).cloneRange();
   }
 });
-get("format").addEventListener("pointerdown", (event) => event.preventDefault());
+
+function restoreSelection() {
+  if (!selectionRange || !article.contains(selectionRange.commonAncestorContainer)) return false;
+  const range = selectionRange;
+  article.focus({ preventScroll: true });
+  const selection = getSelection();
+  selection.removeAllRanges();
+  selection.addRange(range);
+  return true;
+}
+
+function webURL(value) {
+  const text = value.trim();
+  if (!text || !["https:", "http:"].includes(new URL(text, location.href).protocol)) {
+    throw new Error("Invalid URL");
+  }
+  return text;
+}
+
+get("format").addEventListener("pointerdown", (event) => {
+  if (event.target.closest("button")) event.preventDefault();
+});
 get("format").addEventListener("click", (event) => {
   const command = event.target.closest("button")?.dataset.command;
-  if (!command || !lastSelection) return;
-  const selection = getSelection();
-  active.focus({ preventScroll: true });
-  selection.removeAllRanges();
-  selection.addRange(lastSelection);
+  if (!command || !restoreSelection()) return;
   if (command === "createLink") {
     const link = prompt("Link URL");
     if (!link) return;
     try {
-      const target = new URL(link, location.href);
-      if (target.protocol !== "https:" && target.protocol !== "http:") throw new Error("Invalid URL");
-      document.execCommand(command, false, link);
+      document.execCommand(command, false, webURL(link));
     } catch {
       message.textContent = "Enter a valid web link.";
     }
@@ -107,53 +161,126 @@ get("format").addEventListener("click", (event) => {
     document.execCommand(command);
   }
 });
+get("heading").addEventListener("change", (event) => {
+  const { value } = event.target;
+  if (value && restoreSelection()) document.execCommand("formatBlock", false, value);
+  event.target.value = "";
+});
 
-for (const block of sections) {
-  block.addEventListener("focusin", () => {
-    if (active !== block) lastSelection = null;
-    active = block;
-  });
-  block.addEventListener("paste", (event) => {
-    if (!block.isContentEditable) return;
-    event.preventDefault();
-    document.execCommand("insertText", false, event.clipboardData.getData("text/plain"));
-  });
-  block.addEventListener("drop", (event) => {
-    if (block.isContentEditable) event.preventDefault();
-  });
-  block.addEventListener("click", (event) => {
-    if (block.isContentEditable && event.target.closest("a")) event.preventDefault();
-  });
+function selectImage(image) {
+  selectedImage?.removeAttribute("data-guide-image-selected");
+  selectedImage = image;
+  selectedImage?.setAttribute("data-guide-image-selected", "");
 }
 
+function openImagePanel() {
+  get("image-url").value = selectedImage?.getAttribute("src") || "";
+  get("image-alt").value = selectedImage?.alt || "";
+  get("image-remove").hidden = !selectedImage;
+  get("image-panel").hidden = false;
+}
+
+get("image").addEventListener("click", () => {
+  openImagePanel();
+  get("image-url").focus();
+});
+get("image-apply").addEventListener("click", () => {
+  let url;
+  try {
+    url = webURL(get("image-url").value);
+  } catch {
+    message.textContent = "Enter a valid image URL.";
+    return;
+  }
+  const alt = get("image-alt").value;
+  if (selectedImage) {
+    const link = selectedImage.closest("a.mw-file-description");
+    if (link && url !== selectedImage.getAttribute("src")) link.setAttribute("href", url);
+    selectedImage.setAttribute("src", url);
+    selectedImage.alt = alt;
+  } else if (restoreSelection()) {
+    const image = document.createElement("img");
+    image.setAttribute("src", url);
+    image.alt = alt;
+    document.execCommand("insertHTML", false, image.outerHTML);
+  } else {
+    message.textContent = "Place the cursor where the image should go.";
+    return;
+  }
+  get("image-panel").hidden = true;
+  selectImage(null);
+  message.textContent = "Image updated.";
+});
+get("image-remove").addEventListener("click", () => {
+  const link = selectedImage?.closest("a.mw-file-description");
+  selectedImage?.remove();
+  if (link && !link.textContent.trim() && !link.querySelector("img")) link.remove();
+  selectImage(null);
+  get("image-panel").hidden = true;
+  message.textContent = "Image removed.";
+});
+
+article.addEventListener("paste", (event) => {
+  if (!article.isContentEditable) return;
+  event.preventDefault();
+  document.execCommand("insertText", false, event.clipboardData.getData("text/plain"));
+});
+article.addEventListener("drop", (event) => {
+  if (article.isContentEditable) event.preventDefault();
+});
+article.addEventListener("click", (event) => {
+  if (!article.isContentEditable) return;
+  if (event.target.closest("a")) event.preventDefault();
+  const image = event.target.closest("img");
+  selectImage(image);
+  if (image) openImagePanel();
+  else get("image-panel").hidden = true;
+});
+
 function prepare(payload, status) {
-  request.value = JSON.stringify({ page: guide, base: revision, ...payload });
+  request.value = JSON.stringify({
+    page: editor.dataset.guidesPage, base: editor.dataset.guidesRevision, ...payload,
+  });
   get("publish").hidden = false;
   get("request-label").hidden = true;
   message.textContent = status;
 }
 
-get("preview").addEventListener("click", () => {
-  const draft = changes();
-  const edits = Object.values(draft);
-  if (!edits.length) {
+async function packArticle(html) {
+  const source = new Blob([html]);
+  if (source.size > 2_000_000) throw new Error("The article is too large to publish.");
+  const compressed = await new Response(source.stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();
+  const bytes = new Uint8Array(compressed);
+  if (bytes.length > 47250) throw new Error("The compressed draft is too large to publish.");
+  return btoa(String.fromCharCode(...bytes));
+}
+
+get("preview").addEventListener("click", async () => {
+  if (draftHTML() === original) {
     message.textContent = "Make an edit before previewing.";
     return;
   }
-  const size = new TextEncoder().encode(JSON.stringify({ base: revision, sections: draft })).length;
-  if (edits.some((html) => html.length > 24000) || size > 48000) {
-    message.textContent = "This draft is too large. Publish a smaller set of changes.";
-    return;
+  const button = get("preview");
+  button.disabled = true;
+  refreshContents(true);
+  const html = draftHTML();
+  try {
+    const compressed = await packArticle(html);
+    if (!article.isContentEditable || draftHTML() !== html) return;
+    setMode("preview");
+    prepare({ article_gzip: compressed }, "Previewing the updated guide.");
+    get("resume").focus();
+  } catch (error) {
+    message.textContent = error.message;
+  } finally {
+    button.disabled = false;
   }
-  setMode("preview");
-  prepare({ sections: draft }, "Previewing the guide with your edits.");
-  get("resume").focus();
 });
 get("resume").addEventListener("click", () => {
   setMode("edit");
   clearRequest();
-  active?.focus({ preventScroll: true });
-  message.textContent = "Click any outlined text to edit it.";
+  article.focus({ preventScroll: true });
+  message.textContent = "Edit the article directly.";
 });
 get("copy").addEventListener("click", async () => {
   try {
@@ -191,7 +318,7 @@ get("history").addEventListener("click", async () => {
 get("restore").addEventListener("click", () => {
   const restore = get("revisions").value;
   if (!restore) return;
-  if (Object.keys(changes()).length && !confirm("Discard this draft and prepare the rollback?")) return;
+  if (draftHTML() !== original && !confirm("Discard this draft and prepare the rollback?")) return;
   const label = get("revisions").selectedOptions[0].textContent;
   resetDraft();
   setMode("preview");

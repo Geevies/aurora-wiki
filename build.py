@@ -13,7 +13,7 @@ import nh3
 from bs4 import BeautifulSoup
 
 from crawl import HOME, ORIGIN, article_parts, linked_title, source_url
-from guides_editor import initialize as initialize_guide_editors
+from guides_editor import ARTICLE_CLEANER, initialize as initialize_guide_editors, sidebar_markup
 
 
 ROOT = Path(__file__).resolve().parent
@@ -40,22 +40,6 @@ ICONS = {
     "ship": '<path d="m12 3 7 16-7-4-7 4zM12 15v6"/>',
     "primer": '<path d="M6 3h9l3 3v15H6zm8 0v5h4M9 12h6m-6 4h6"/>',
 }
-CLEANER = dict(
-    tags=set(nh3.ALLOWED_TAGS) | {
-        "center", "details", "summary", "figure", "figcaption", "kbd", "samp", "wbr", "hr", "mark"
-    },
-    clean_content_tags={"script", "style", "iframe", "form", "object", "template"},
-    attributes={
-        "*": {"id", "class", "title", "lang", "dir"},
-        "a": {"href"},
-        "img": {"src", "alt", "width", "height", "loading"},
-        "ol": {"start", "type"},
-        "td": {"colspan", "rowspan", "headers"},
-        "th": {"colspan", "rowspan", "scope", "headers"},
-    },
-    url_schemes={"http", "https", "mailto", "byond"},
-    link_rel="noopener noreferrer",
-)
 
 
 def route(title):
@@ -113,7 +97,7 @@ def convert(soup, source, records, prefix, title, anchors):
                 wrapper = soup.new_tag("div", attrs={"class": "table-scroll"})
                 table.wrap(wrapper)
     text = " ".join(html_text(part) for part in parts)
-    return nh3.clean("".join(map(str, parts)), **CLEANER), outline, text
+    return nh3.clean("".join(map(str, parts)), **ARTICLE_CLEANER), outline, text
 
 
 def html_text(node):
@@ -237,11 +221,7 @@ def home_body(content, records):
 
 
 def article_body(title, content, outline, source, record):
-    contents = "".join(f'<li><a href="#{escape(anchor)}">{escape(label)}</a></li>' for anchor, label in outline)
-    sidebar = (
-        f'<aside><nav aria-label="On this page"><strong>On this page</strong><ul>{contents}</ul></nav></aside>'
-        if contents else ""
-    )
+    sidebar = sidebar_markup(outline)
     notice = (
         f'<p class="snapshot-note">Archived copy from <time datetime="{escape(record["archived_on"])}">'
         f'{escape(record["archived_on"])}</time>.</p>'

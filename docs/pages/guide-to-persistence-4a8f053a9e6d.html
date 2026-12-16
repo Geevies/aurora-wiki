@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Persistence · Aurora Information Uplink</title>
-  <link rel="stylesheet" href="../assets/guides-editor.css?v=ebe19e52e990">
-  <script type="module" src="../assets/guides-editor.js?v=b2ce41c73d72"></script>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=9de05de85db8">
+  <script type="module" src="../assets/guides-editor.js?v=71824fc0b92d"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,19 @@
           <button type="button" data-command="insertUnorderedList">Bullets</button>
           <button type="button" data-command="insertOrderedList">Numbered list</button>
           <button type="button" data-command="createLink">Link</button>
+          <label>Heading <select id="guides-heading">
+            <option value="">Style</option><option value="p">Paragraph</option>
+            <option value="h2">Heading 2</option><option value="h3">Heading 3</option>
+            <option value="h4">Heading 4</option><option value="h5">Heading 5</option>
+            <option value="h6">Heading 6</option>
+          </select></label>
+          <button type="button" id="guides-image">Image</button>
+        </div>
+        <div id="guides-image-panel" hidden>
+          <label>Image URL <input type="text" id="guides-image-url" inputmode="url"></label>
+          <label>Alt text <input type="text" id="guides-image-alt"></label>
+          <button type="button" id="guides-image-apply">Apply image</button>
+          <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
@@ -62,48 +75,48 @@
         <p id="guides-message" role="status"></p>
       </div>
     </section>
-    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Items">Items</a></li><li><a href="#Informative">Informative</a></li><li><a href="#Economy">Economy</a></li><li><a href="#Vending_Machines">Vending Machines</a></li><li><a href="#Records">Records</a></li><li><a href="#Miscellanous">Miscellanous</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en">
-<div class="mw-heading mw-heading1"><h1 id="List_of_persistent_mechanics">List of persistent mechanics</h1></div><div data-guides-section="intro" data-section-label="Introduction">
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Items">Items</a></li><li><a href="#Stickers">Stickers</a></li><li><a href="#Ashtrays">Ashtrays</a></li><li><a href="#Trash">Trash</a></li><li><a href="#Informative">Informative</a></li><li><a href="#Notice_boards_/_Paper">Notice boards / Paper</a></li><li><a href="#Sticky_notes">Sticky notes</a></li><li><a href="#Paperwork">Paperwork</a></li><li><a href="#Economy">Economy</a></li><li><a href="#Liquid_Tanks">Liquid Tanks</a></li><li><a href="#Special_operations_supply_packages">Special operations supply packages</a></li><li><a href="#Special_operations_charge_card">Special operations charge card</a></li><li><a href="#Vending_Machines">Vending Machines</a></li><li><a href="#Records">Records</a></li><li><a href="#Mining_Yield_History">Mining Yield History</a></li><li><a href="#Mining_Point_Balance">Mining Point Balance</a></li><li><a href="#Miscellanous">Miscellanous</a></li><li><a href="#SCCV_Horizon_Sector_Position">SCCV Horizon Sector Position</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en">
+<div class="mw-heading mw-heading1"><h1 id="List_of_persistent_mechanics">List of persistent mechanics</h1></div>
 <p>(Based on code at 2026-07-09)
 </p><p>This page lists all currently available persistent mechanics and provides a small description on how they work.
 Objects featuring persistence generally have a limited lifespan to prevent too many occurrences of them and their location is primarily the main thing for persistence.
-</p><p><br/>
+</p><p><br>
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="Items">Items</h2></div>
-<div class="mw-heading mw-heading4"><h4 id="Stickers">Stickers</h4></div><div data-guides-section="Stickers" data-section-label="Stickers">
+<div class="mw-heading mw-heading2"><h2 id="Items">Items</h2></div>
+<div class="mw-heading mw-heading4"><h4 id="Stickers">Stickers</h4></div>
 <p>- Stickers put on walls, windows or similar can become persistence based on a small chance roll, their lifespan is rather short.
 </p>
-</div><div class="mw-heading mw-heading4"><h4 id="Ashtrays">Ashtrays</h4></div><div data-guides-section="Ashtrays" data-section-label="Ashtrays">
+<div class="mw-heading mw-heading4"><h4 id="Ashtrays">Ashtrays</h4></div>
 <p>- Crafted or printed ashtrays automatically become persistent and retain their contents.
 </p>
-</div><div class="mw-heading mw-heading4"><h4 id="Trash">Trash</h4></div><div data-guides-section="Trash" data-section-label="Trash">
+<div class="mw-heading mw-heading4"><h4 id="Trash">Trash</h4></div>
 <p>- Trash like food wrappers or similar becomes persistent when dropped by a character. Areas like maintenance or the janitor room / crusher automatically remove their persistence. Picking up trash and disposing it will therefor remove it. It will automatically vanish after a couple of days as well.
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="Informative">Informative</h2></div>
-<div class="mw-heading mw-heading4"><h4 id="Notice_boards_/_Paper"><span id="Notice_boards_.2F_Paper"></span>Notice boards / Paper</h4></div><div data-guides-section="Notice_boards_/_Paper" data-section-label="Notice boards / Paper">
+<div class="mw-heading mw-heading2"><h2 id="Informative">Informative</h2></div>
+<div class="mw-heading mw-heading4"><h4 id="Notice_boards_/_Paper"><span id="Notice_boards_.2F_Paper"></span>Notice boards / Paper</h4></div>
 <p>- Papers pinned to notice boards stay across rounds. Simply removing a pinned paper automatically loses persistence. Besides regular notice boards there are command-access locked notice boards for important information that can only be edited by characters with appropiate access.
 </p>
-</div><div class="mw-heading mw-heading4"><h4 id="Sticky_notes">Sticky notes</h4></div><div data-guides-section="Sticky_notes" data-section-label="Sticky notes">
+<div class="mw-heading mw-heading4"><h4 id="Sticky_notes">Sticky notes</h4></div>
 <p>- Like regular stickers these become persistent when stuck to any structure. They have a longer lifespan then regular stickers and don't have a random chance to become persistent, they will always be persistent.
 </p>
-</div><div class="mw-heading mw-heading4"><h4 id="Paperwork">Paperwork</h4></div><div data-guides-section="Paperwork" data-section-label="Paperwork">
+<div class="mw-heading mw-heading4"><h4 id="Paperwork">Paperwork</h4></div>
 <p>- Most machines and systems interacting with paperwork are persistent. These include:
 </p>
 <ul><li>Request console paper trays</li>
 <li>Photocopier toner stock</li>
 <li>Toner cartridges</li>
 <li>Paper shredder bins</li></ul>
-</div><div class="mw-heading mw-heading2"><h2 id="Economy">Economy</h2></div>
-<div class="mw-heading mw-heading4"><h4 id="Liquid_Tanks">Liquid Tanks</h4></div><div data-guides-section="Liquid_Tanks" data-section-label="Liquid Tanks">
+<div class="mw-heading mw-heading2"><h2 id="Economy">Economy</h2></div>
+<div class="mw-heading mw-heading4"><h4 id="Liquid_Tanks">Liquid Tanks</h4></div>
 <p>- Liquid tanks persist with their contents and location, currently featured tanks are fuel, extinguisher, water and cooking oil tanks.
 </p>
-</div><div class="mw-heading mw-heading4"><h4 id="Special_operations_supply_packages">Special operations supply packages</h4></div><div data-guides-section="Special_operations_supply_packages" data-section-label="Special operations supply packages">
+<div class="mw-heading mw-heading4"><h4 id="Special_operations_supply_packages">Special operations supply packages</h4></div>
 <p>- A package looking like an average cargo package without any special markings. These packages don't have any specific mechanics but automatically become persistent on the ship. These can only be spawned by staff. They are primarily used for arc related events and not found in the regular gameplay.
 </p>
-</div><div class="mw-heading mw-heading4"><h4 id="Special_operations_charge_card">Special operations charge card</h4></div><div data-guides-section="Special_operations_charge_card" data-section-label="Special operations charge card">
+<div class="mw-heading mw-heading4"><h4 id="Special_operations_charge_card">Special operations charge card</h4></div>
 <p>- Introduced for the persistent supply packages this special charge card can only be spawned by staff. Compared to a regular charge card this type retains its location and charge amount. These are primarily used for arc related events and not found in the regular gameplay. If the round ends while the charge card is not within a command area (head offices or bridge area), it automatically gets moved to a table in the executive officers office at the start of the next round.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Vending_Machines">Vending Machines</h3></div><div data-guides-section="Vending_Machines" data-section-label="Vending Machines">
+<div class="mw-heading mw-heading3"><h3 id="Vending_Machines">Vending Machines</h3></div>
 <p>- Certain vendors are persistent, and will retain their contents (or lack thereof) between rounds. Moving a vending machine will save its stock, but destroying it will reset the inventory. Refills may be ordered from operations if they run out.
 </p>
 <ul><li>MRE Dispenser</li>
@@ -125,18 +138,22 @@ Objects featuring persistence generally have a limited lifespan to prevent too m
 <li>NanoPharm Vendor</li>
 <li>Battlemonsters Vendor</li>
 <li>Smoking Vendor</li></ul>
-</div><div class="mw-heading mw-heading2"><h2 id="Records">Records</h2></div>
-<div class="mw-heading mw-heading4"><h4 id="Mining_Yield_History">Mining Yield History</h4></div><div data-guides-section="Mining_Yield_History" data-section-label="Mining Yield History">
+<div class="mw-heading mw-heading2"><h2 id="Records">Records</h2></div>
+<div class="mw-heading mw-heading4"><h4 id="Mining_Yield_History">Mining Yield History</h4></div>
 <p>- Claiming mining yield points will store them, they are used to generate a leaderboard-style report with the yield records of each miner. The report is printed at round start and can be found within operations and command.
 </p>
-</div><div class="mw-heading mw-heading4"><h4 id="Mining_Point_Balance">Mining Point Balance</h4></div><div data-guides-section="Mining_Point_Balance" data-section-label="Mining Point Balance">
+<div class="mw-heading mw-heading4"><h4 id="Mining_Point_Balance">Mining Point Balance</h4></div>
 <p>- Records the unspent mining point balance of individual miners for use in future rounds.
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="Miscellanous">Miscellanous</h2></div>
-<div class="mw-heading mw-heading4"><h4 id="SCCV_Horizon_Sector_Position">SCCV Horizon Sector Position</h4></div><div data-guides-section="SCCV_Horizon_Sector_Position" data-section-label="SCCV Horizon Sector Position">
+<div class="mw-heading mw-heading2"><h2 id="Miscellanous">Miscellanous</h2></div>
+<div class="mw-heading mw-heading4"><h4 id="SCCV_Horizon_Sector_Position">SCCV Horizon Sector Position</h4></div>
 <p>- The ship's overmap position is stored persistently so it can carry over between rounds.
 </p>
-</div></div></article></div></main>
+
+
+
+
+</div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Persistence">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>
     <div class="credits"><p>Article by <a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Persistence&amp;action=history">Aurora wiki contributors</a>. <a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Persistence&amp;oldid=41535">Source revision 41535</a> · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Persistence">Current article</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a> where indicated.</p><p>Formatting, navigation and presentation adapted for this mirror. Images load from their original sources. Individual media may carry separate terms.</p></div></div>

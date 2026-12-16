@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Modular Weaponry · Aurora Information Uplink</title>
-  <link rel="stylesheet" href="../assets/guides-editor.css?v=ebe19e52e990">
-  <script type="module" src="../assets/guides-editor.js?v=b2ce41c73d72"></script>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=9de05de85db8">
+  <script type="module" src="../assets/guides-editor.js?v=71824fc0b92d"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,19 @@
           <button type="button" data-command="insertUnorderedList">Bullets</button>
           <button type="button" data-command="insertOrderedList">Numbered list</button>
           <button type="button" data-command="createLink">Link</button>
+          <label>Heading <select id="guides-heading">
+            <option value="">Style</option><option value="p">Paragraph</option>
+            <option value="h2">Heading 2</option><option value="h3">Heading 3</option>
+            <option value="h4">Heading 4</option><option value="h5">Heading 5</option>
+            <option value="h6">Heading 6</option>
+          </select></label>
+          <button type="button" id="guides-image">Image</button>
+        </div>
+        <div id="guides-image-panel" hidden>
+          <label>Image URL <input type="text" id="guides-image-url" inputmode="url"></label>
+          <label>Alt text <input type="text" id="guides-image-alt"></label>
+          <button type="button" id="guides-image-apply">Apply image</button>
+          <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
@@ -63,10 +76,10 @@
       </div>
     </section>
     <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Guide_to_creating_your_first_prototype">Guide to creating your first prototype</a></li><li><a href="#Assembly">Assembly</a></li><li><a href="#Prototype">Prototype</a></li><li><a href="#Parts">Parts</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div>
-</div><div data-guides-section="intro" data-section-label="Introduction">
-<p>A portion of the job of Research and Development is the creation, development and testing of Modular Weaponry, by combing various components and checking them at a Weapons Analyser, and often running tests in the firing range. After they have been produced, they are <a href="../pages/traitor-f2feacce5bb6.html" rel="noopener noreferrer" title="Traitor">generally</a> shipped off to Security, or kept in storage in Research for expeditions or self defense.
+</div>
+<p>A portion of the job of Research and Development is the creation, development and testing of Modular Weaponry, by combing various components and checking them at a Weapons Analyser, and often running tests in the firing range. After they have been produced, they are <a href="../pages/traitor-f2feacce5bb6.html" title="Traitor" rel="noopener noreferrer">generally</a> shipped off to Security, or kept in storage in Research for expeditions or self defense.
 </p>
-</div><h2><span class="mw-headline" id="Guide_to_creating_your_first_prototype">Guide to creating your first prototype</span></h2><div data-guides-section="Guide_to_creating_your_first_prototype" data-section-label="Guide to creating your first prototype">
+<h2><span class="mw-headline" id="Guide_to_creating_your_first_prototype">Guide to creating your first prototype</span></h2>
 <p>To start construction on a prototype, the first thing you need to do is obtain a weapons analyzer.
 </p>
 <ul><li>Print a weapons analyzer board from the circuit imprinter</li>
@@ -83,8 +96,8 @@
 </p><p>Once your have your analyzer, the process involves taking one item from each category of components, listed at the end of the page in Parts, plus an assembly, and add them all to the device. The order of additions is entirely irrelevant, save for the Modulator which finalises the process. As soon as you finalise the weapon, the interface will change and an affirmative sound will play, showing that you have finalised your weapon.
 </p><p>During and after finalization, there are two screens in the analyzer. You have your assembly screen, and your finalized product screen. Both screens provide some valuable information
 </p>
-</div><h3><span class="mw-headline" id="Assembly">Assembly</span></h3><div data-guides-section="Assembly" data-section-label="Assembly">
-<p><a href="https://wiki.aurorastation.org/index.php/File:Assembly.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/b/bd/Assembly.png"/></a>
+<h3><span class="mw-headline" id="Assembly">Assembly</span></h3>
+<p><a href="https://wiki.aurorastation.org/index.php/File:Assembly.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/b/bd/Assembly.png"></a>
 </p><p>During assembly, every single component has seven different stats. These stats represent the actual stats of the finalized prototype.
 </p>
 <ul><li><i>Reliability:</i> The finalized number is the chance the weapon has to explode in your hands when fired. Lenses and Capacitors increase the reliability, and all parts decrease or increase it minorly.</li></ul>
@@ -94,8 +107,8 @@
 <ul><li><i>Burst Modifier:</i> A higher Burst Modifier equates to more shots fired for each triggerpull.</li></ul>
 <ul><li><i>Accuracy Modifier:</i> A higher Accuracy Modifer equates to the likelihood you will make contact with the target of your attack. Components such as Stocks increase your accuracy, and others such as the Gatling Rotator decrease it.</li></ul>
 <ul><li><i>Repair Tool:</i> The tool required to repair the component.</li></ul>
-</div><h3><span class="mw-headline" id="Prototype">Prototype</span></h3><div data-guides-section="Prototype" data-section-label="Prototype">
-<p><a href="https://wiki.aurorastation.org/index.php/File:Assembly2.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/e/e0/Assembly2.png"/></a>
+<h3><span class="mw-headline" id="Prototype">Prototype</span></h3>
+<p><a href="https://wiki.aurorastation.org/index.php/File:Assembly2.png" rel="noopener noreferrer"><img alt="" loading="lazy" src="https://wiki.aurorastation.org/images/e/e0/Assembly2.png"></a>
 </p><p>Once your prototype has been finalized by adding the modulator, the screen changes and an affirmative sound is played. Nine extra stats are also added to the information section. These sections are as follows.
 </p>
 <ul><li><i>Maximum Shots:</i> How many shots are stored in each charge.</li></ul>
@@ -109,7 +122,7 @@
 <ul><li><i>Projectiles Armor Damage Type:</i> The dammage type of the projectile versus armour.</li></ul>
 <ul><li><i>Projectiles Shrapnel Type:</i> Whether or not it fires shrapnel.</li></ul>
 <ul><li><i>Stun:</i> Whether or not it stuns.</li></ul>
-</div><div class="toccolours mw-collapsible mw-collapsed">
+<div class="toccolours mw-collapsible mw-collapsed">
 <h2><span class="mw-headline" id="Parts">Parts</span></h2>
 <div class="mw-collapsible-content">
 <p><b>Assemblies</b>
@@ -189,17 +202,17 @@
 <tr>
 <td><b>Head of department</b>
 </td>
-<td><a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director">Research Director</a>
+<td><a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer">Research Director</a>
 </td></tr>
 <tr>
 <td><b>Personnel</b>
 </td>
-<td><a href="../pages/scientist-1532e258d9c4.html" rel="noopener noreferrer" title="Scientist">Scientist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Xenobiologist">Xenobiologist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Xenoarcheologist">Xenoarcheologist</a> - <a class="mw-redirect" href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Roboticist">Roboticist</a>
+<td><a href="../pages/scientist-1532e258d9c4.html" title="Scientist" rel="noopener noreferrer">Scientist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" title="Xenobiologist" rel="noopener noreferrer">Xenobiologist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" title="Xenoarcheologist" rel="noopener noreferrer">Xenoarcheologist</a> - <a class="mw-redirect" href="../pages/machinist-57c1cdb9d5e8.html" title="Roboticist" rel="noopener noreferrer">Roboticist</a>
 </td></tr>
 <tr>
 <td><b>Useful guides</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> - <a href="../pages/integrated-electronics-74964710d6db.html" rel="noopener noreferrer" title="Integrated Electronics">Integrated Electronics</a> - <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Modular Weaponry</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> - <a href="../pages/integrated-electronics-74964710d6db.html" title="Integrated Electronics" rel="noopener noreferrer">Integrated Electronics</a> - <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Modular Weaponry</a>
 </td></tr></tbody></table></div>
 </center>
 <center>
@@ -210,52 +223,52 @@
 <tr>
 <td><b>General</b>
 </td>
-<td><a href="../pages/getting-started-7ec824c1a1ff.html" rel="noopener noreferrer" title="Getting Started">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" rel="noopener noreferrer" title="Combat">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Guide to Communication</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
 </td></tr>
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" rel="noopener noreferrer" title="Guide to Command">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" rel="noopener noreferrer" title="Guide to Paperwork">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Guide to Standard Procedure">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" rel="noopener noreferrer" title="Guide to Faxes">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Guide to Standard Procedure" rel="noopener noreferrer">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Construction">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Advanced Construction">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" rel="noopener noreferrer" title="Hacking">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" rel="noopener noreferrer" title="Solars">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" rel="noopener noreferrer" title="Guide to Shields">Shields</a>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" rel="noopener noreferrer" title="Guide to Chemistry">Guide to Chemistry</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" title="Guide to Chemistry" rel="noopener noreferrer">Guide to Chemistry</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/guide-to-mining-738263bb8077.html" rel="noopener noreferrer" title="Guide to Mining">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a>
+<td><a href="../pages/guide-to-mining-738263bb8077.html" title="Guide to Mining" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a>
 </td></tr>
 <tr>
 <td><b>Civilian</b>
 </td>
-<td><a href="../pages/guide-to-food-c2c88df5ff68.html" rel="noopener noreferrer" title="Guide to Food">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" rel="noopener noreferrer" title="Guide to Drinks">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" rel="noopener noreferrer" title="Psionics">Guide to Psionics</a>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Ninja">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" rel="noopener noreferrer" title="Improvised Weapons">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
 </td></tr></tbody></table></div>
 </center> </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>

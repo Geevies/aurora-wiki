@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Job Guides · Aurora Information Uplink</title>
-  <link rel="stylesheet" href="../assets/guides-editor.css?v=ebe19e52e990">
-  <script type="module" src="../assets/guides-editor.js?v=b2ce41c73d72"></script>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=9de05de85db8">
+  <script type="module" src="../assets/guides-editor.js?v=71824fc0b92d"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,19 @@
           <button type="button" data-command="insertUnorderedList">Bullets</button>
           <button type="button" data-command="insertOrderedList">Numbered list</button>
           <button type="button" data-command="createLink">Link</button>
+          <label>Heading <select id="guides-heading">
+            <option value="">Style</option><option value="p">Paragraph</option>
+            <option value="h2">Heading 2</option><option value="h3">Heading 3</option>
+            <option value="h4">Heading 4</option><option value="h5">Heading 5</option>
+            <option value="h6">Heading 6</option>
+          </select></label>
+          <button type="button" id="guides-image">Image</button>
+        </div>
+        <div id="guides-image-panel" hidden>
+          <label>Image URL <input type="text" id="guides-image-url" inputmode="url"></label>
+          <label>Alt text <input type="text" id="guides-image-alt"></label>
+          <button type="button" id="guides-image-apply">Apply image</button>
+          <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
@@ -62,37 +75,37 @@
         <p id="guides-message" role="status"></p>
       </div>
     </section>
-    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Command">Command</a></li><li><a href="#Command_Support">Command Support</a></li><li><a href="#Security">Security</a></li><li><a href="#Engineering">Engineering</a></li><li><a href="#Operations">Operations</a></li><li><a href="#Medical">Medical</a></li><li><a href="#Research">Research</a></li><li><a href="#Service">Service</a></li><li><a href="#Equipment_(Stationbounds)">Equipment (Stationbounds)</a></li><li><a href="#Special_Roles">Special Roles</a></li><li><a href="#Antagonists">Antagonists</a></li><li><a href="#Special">Special</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div data-guides-section="intro" data-section-label="Introduction"><p>Your <b>Job</b> is the occupation you have signed onto with the <a href="../pages/stellar-corporate-conglomerate-b411b57f7309.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate">Stellar Corporate Conglomerate</a> or one of its many <a href="../pages/megacorporations-045a834e909e.html" rel="noopener noreferrer" title="Megacorporations">member corporations</a> to perform on-board the exploration ship SCCV Horizon. It defines your duties, your access, and the equipment you spawn with.
-</p><p>Before starting out, it is best you read the <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> to understand what is and isn't acceptable in the workplace, and the <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>. You may also encounter <a href="https://wiki.aurorastation.org/index.php/New_Player_Lore_Guide#Common_Sentient_Species" rel="noopener noreferrer" title="New Player Lore Guide">alien species</a> in your workplace.
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Command">Command</a></li><li><a href="#Command_Support">Command Support</a></li><li><a href="#Security">Security</a></li><li><a href="#Engineering">Engineering</a></li><li><a href="#Operations">Operations</a></li><li><a href="#Medical">Medical</a></li><li><a href="#Research">Research</a></li><li><a href="#Service">Service</a></li><li><a href="#Equipment_(Stationbounds)">Equipment (Stationbounds)</a></li><li><a href="#Special_Roles">Special Roles</a></li><li><a href="#Antagonists">Antagonists</a></li><li><a href="#Special">Special</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><p>Your <b>Job</b> is the occupation you have signed onto with the <a href="../pages/stellar-corporate-conglomerate-b411b57f7309.html" title="Stellar Corporate Conglomerate" rel="noopener noreferrer">Stellar Corporate Conglomerate</a> or one of its many <a href="../pages/megacorporations-045a834e909e.html" title="Megacorporations" rel="noopener noreferrer">member corporations</a> to perform on-board the exploration ship SCCV Horizon. It defines your duties, your access, and the equipment you spawn with.
+</p><p>Before starting out, it is best you read the <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> to understand what is and isn't acceptable in the workplace, and the <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>. You may also encounter <a href="https://wiki.aurorastation.org/index.php/New_Player_Lore_Guide#Common_Sentient_Species" title="New Player Lore Guide" rel="noopener noreferrer">alien species</a> in your workplace.
 </p><p>Some useful links:
 </p>
-<ul><li><a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a></li>
-<li><a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a></li>
-<li><a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a></li>
-<li><a href="../pages/guides-572cd72feb9a.html" rel="noopener noreferrer" title="Guides">Guides</a></li>
-<li><a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Communication Devices</a></li>
-<li><a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Basic Employee Qualifications</a></li></ul>
+<ul><li><a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a></li>
+<li><a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a></li>
+<li><a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a></li>
+<li><a href="../pages/guides-572cd72feb9a.html" title="Guides" rel="noopener noreferrer">Guides</a></li>
+<li><a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Communication Devices</a></li>
+<li><a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Basic Employee Qualifications</a></li></ul>
 <p>The departments are assigned specific corporations as follows:
-</p><p><b>Command:</b> <a href="../pages/stellar-corporate-conglomerate-b411b57f7309.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate">Stellar Corporate Conglomerate</a>.
-</p><p><b>Security:</b> <a href="../pages/private-military-contracting-group-ca2e3e83de8d.html" rel="noopener noreferrer" title="Private Military Contracting Group">Private Military Contracting Group</a>, <a href="../pages/idris-incorporated-aa06cfc2bbb5.html" rel="noopener noreferrer" title="Idris Incorporated">Idris Incorporated</a>, and <a href="../pages/zavodskoi-interstellar-26bdd84288bd.html" rel="noopener noreferrer" title="Zavodskoi Interstellar">Zavodskoi Interstellar</a>.
-</p><p><b>Engineering:</b> <a href="../pages/hephaestus-industries-449bb90a4a7b.html" rel="noopener noreferrer" title="Hephaestus Industries">Hephaestus Industries</a> and <a href="../pages/zavodskoi-interstellar-26bdd84288bd.html" rel="noopener noreferrer" title="Zavodskoi Interstellar">Zavodskoi Interstellar</a>.
-</p><p><b>Operations:</b> <a href="../pages/hephaestus-industries-449bb90a4a7b.html" rel="noopener noreferrer" title="Hephaestus Industries">Hephaestus Industries</a> and <a href="../pages/orion-express-609733d650b6.html" rel="noopener noreferrer" title="Orion Express">Orion Express</a>.
-</p><p><b>Service:</b> <a href="../pages/idris-incorporated-aa06cfc2bbb5.html" rel="noopener noreferrer" title="Idris Incorporated">Idris Incorporated</a>, <a href="../pages/nanotrasen-corporation-028a8f6420d1.html" rel="noopener noreferrer" title="NanoTrasen Corporation">NanoTrasen Corporation</a>, and <a href="../pages/orion-express-609733d650b6.html" rel="noopener noreferrer" title="Orion Express">Orion Express</a>.
-</p><p><b>Medical:</b> <a href="../pages/nanotrasen-corporation-028a8f6420d1.html" rel="noopener noreferrer" title="NanoTrasen Corporation">NanoTrasen Corporation</a>, <a href="../pages/zeng-hu-pharmaceuticals-0ffe584e064c.html" rel="noopener noreferrer" title="Zeng-Hu Pharmaceuticals">Zeng-Hu Pharmaceuticals</a>, and <a href="../pages/private-military-contracting-group-ca2e3e83de8d.html" rel="noopener noreferrer" title="Private Military Contracting Group">Private Military Contracting Group</a>.
-</p><p><b>Research:</b> <a href="../pages/nanotrasen-corporation-028a8f6420d1.html" rel="noopener noreferrer" title="NanoTrasen Corporation">NanoTrasen Corporation</a>, <a href="../pages/zeng-hu-pharmaceuticals-0ffe584e064c.html" rel="noopener noreferrer" title="Zeng-Hu Pharmaceuticals">Zeng-Hu Pharmaceuticals</a>, and <a href="../pages/zavodskoi-interstellar-26bdd84288bd.html" rel="noopener noreferrer" title="Zavodskoi Interstellar">Zavodskoi Interstellar</a>.
-</p><p><br/>
+</p><p><b>Command:</b> <a href="../pages/stellar-corporate-conglomerate-b411b57f7309.html" title="Stellar Corporate Conglomerate" rel="noopener noreferrer">Stellar Corporate Conglomerate</a>.
+</p><p><b>Security:</b> <a href="../pages/private-military-contracting-group-ca2e3e83de8d.html" title="Private Military Contracting Group" rel="noopener noreferrer">Private Military Contracting Group</a>, <a href="../pages/idris-incorporated-aa06cfc2bbb5.html" title="Idris Incorporated" rel="noopener noreferrer">Idris Incorporated</a>, and <a href="../pages/zavodskoi-interstellar-26bdd84288bd.html" title="Zavodskoi Interstellar" rel="noopener noreferrer">Zavodskoi Interstellar</a>.
+</p><p><b>Engineering:</b> <a href="../pages/hephaestus-industries-449bb90a4a7b.html" title="Hephaestus Industries" rel="noopener noreferrer">Hephaestus Industries</a> and <a href="../pages/zavodskoi-interstellar-26bdd84288bd.html" title="Zavodskoi Interstellar" rel="noopener noreferrer">Zavodskoi Interstellar</a>.
+</p><p><b>Operations:</b> <a href="../pages/hephaestus-industries-449bb90a4a7b.html" title="Hephaestus Industries" rel="noopener noreferrer">Hephaestus Industries</a> and <a href="../pages/orion-express-609733d650b6.html" title="Orion Express" rel="noopener noreferrer">Orion Express</a>.
+</p><p><b>Service:</b> <a href="../pages/idris-incorporated-aa06cfc2bbb5.html" title="Idris Incorporated" rel="noopener noreferrer">Idris Incorporated</a>, <a href="../pages/nanotrasen-corporation-028a8f6420d1.html" title="NanoTrasen Corporation" rel="noopener noreferrer">NanoTrasen Corporation</a>, and <a href="../pages/orion-express-609733d650b6.html" title="Orion Express" rel="noopener noreferrer">Orion Express</a>.
+</p><p><b>Medical:</b> <a href="../pages/nanotrasen-corporation-028a8f6420d1.html" title="NanoTrasen Corporation" rel="noopener noreferrer">NanoTrasen Corporation</a>, <a href="../pages/zeng-hu-pharmaceuticals-0ffe584e064c.html" title="Zeng-Hu Pharmaceuticals" rel="noopener noreferrer">Zeng-Hu Pharmaceuticals</a>, and <a href="../pages/private-military-contracting-group-ca2e3e83de8d.html" title="Private Military Contracting Group" rel="noopener noreferrer">Private Military Contracting Group</a>.
+</p><p><b>Research:</b> <a href="../pages/nanotrasen-corporation-028a8f6420d1.html" title="NanoTrasen Corporation" rel="noopener noreferrer">NanoTrasen Corporation</a>, <a href="../pages/zeng-hu-pharmaceuticals-0ffe584e064c.html" title="Zeng-Hu Pharmaceuticals" rel="noopener noreferrer">Zeng-Hu Pharmaceuticals</a>, and <a href="../pages/zavodskoi-interstellar-26bdd84288bd.html" title="Zavodskoi Interstellar" rel="noopener noreferrer">Zavodskoi Interstellar</a>.
+</p><p><br>
 </p>
-</div><div class="table-scroll"><table class="mw-collapsible mw-collapsed">
+<div class="table-scroll"><table class="mw-collapsible mw-collapsed">
 <tbody><tr>
 <th>Contents
 </th></tr>
 <tr>
 <td><span id="togglelink"></span>
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading3"><h3 id="Command">Command</h3></div><div data-guides-section="Command" data-section-label="Command">
-<p>The Corporations allowed in this Department are: <a href="../pages/stellar-corporate-conglomerate-b411b57f7309.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate">The Stellar Corporate Conglomerate (SCC)</a>.
+<div class="mw-heading mw-heading3"><h3 id="Command">Command</h3></div>
+<p>The Corporations allowed in this Department are: <a href="../pages/stellar-corporate-conglomerate-b411b57f7309.html" title="Stellar Corporate Conglomerate" rel="noopener noreferrer">The Stellar Corporate Conglomerate (SCC)</a>.
 </p>
-</div><div class="table-scroll"><table>
+<div class="table-scroll"><table>
 <tbody><tr>
 <th>Job
 </th>
@@ -101,58 +114,58 @@
 <th>Difficulty
 </th></tr>
 <tr>
-<th><span><a href="../pages/captain-2e786c488b83.html" rel="noopener noreferrer" title="Captain"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/7/73/Captain-nbt.png" width="64"/></a></span><br/><a href="../pages/captain-2e786c488b83.html" rel="noopener noreferrer" title="Captain">Captain</a>
+<th><span><a href="../pages/captain-2e786c488b83.html" title="Captain" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/7/73/Captain-nbt.png" width="64"></a></span><br><a href="../pages/captain-2e786c488b83.html" title="Captain" rel="noopener noreferrer">Captain</a>
 </th>
 <td>The Captain is in charge of the ship and everyone on it. They make sure the crew is working and productive and any <a href="#Antagonists" rel="noopener noreferrer">potential threats</a> are seen to. They are expected to be able to command their Heads of Staff effectively, and have ultimate authority on the ship, second only to the SCC.
 </td>
 <th>Very Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/executive-officer-7fcb105b1fb6.html" rel="noopener noreferrer" title="Executive Officer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/a3/Executiveofficer-nbt.png" width="64"/></a></span><br/><a href="../pages/executive-officer-7fcb105b1fb6.html" rel="noopener noreferrer" title="Executive Officer">Executive Officer</a>
+<th><span><a href="../pages/executive-officer-7fcb105b1fb6.html" title="Executive Officer" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/a3/Executiveofficer-nbt.png" width="64"></a></span><br><a href="../pages/executive-officer-7fcb105b1fb6.html" title="Executive Officer" rel="noopener noreferrer">Executive Officer</a>
 </th>
-<td>The Executive Officer is the head of staff for the Service and Civilian departments, as well as the primary head of staff for <a href="../pages/bridge-crewman-a8a16d2c960f.html" rel="noopener noreferrer" title="Bridge Crewman">Bridge Crewman</a>. Their principal duty is to handle administration aboard the ship alongside managing the bridge, Canary, and Intrepid.
+<td>The Executive Officer is the head of staff for the Service and Civilian departments, as well as the primary head of staff for <a href="../pages/bridge-crewman-a8a16d2c960f.html" title="Bridge Crewman" rel="noopener noreferrer">Bridge Crewman</a>. Their principal duty is to handle administration aboard the ship alongside managing the bridge, Canary, and Intrepid.
 </td>
 <th>Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/operations-manager-0466b3895491.html" rel="noopener noreferrer" title="Operations Manager"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/1/1a/Operationsmanager-nbt.png" width="64"/></a></span><br/><a href="../pages/operations-manager-0466b3895491.html" rel="noopener noreferrer" title="Operations Manager">Operations Manager</a>
+<th><span><a href="../pages/operations-manager-0466b3895491.html" title="Operations Manager" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/1/1a/Operationsmanager-nbt.png" width="64"></a></span><br><a href="../pages/operations-manager-0466b3895491.html" title="Operations Manager" rel="noopener noreferrer">Operations Manager</a>
 </th>
-<td>The Operations Manager manages the logistics, resource extraction, and machining operations of the ship. Principal duties include ensuring orders are processed, the shuttles are serviced by <a href="../pages/hangar-technician-248d26500b7a.html" rel="noopener noreferrer" title="Hangar Technician">Hangar Technicians</a>, <a href="../pages/shaft-miner-7d47998b1e71.html" rel="noopener noreferrer" title="Shaft Miner">sufficient ore is extracted and processed</a>, and the <a href="../pages/guide-to-gunnery-c99d8242a274.html" rel="noopener noreferrer" title="Guide to Gunnery">main guns are loaded properly</a>.
+<td>The Operations Manager manages the logistics, resource extraction, and machining operations of the ship. Principal duties include ensuring orders are processed, the shuttles are serviced by <a href="../pages/hangar-technician-248d26500b7a.html" title="Hangar Technician" rel="noopener noreferrer">Hangar Technicians</a>, <a href="../pages/shaft-miner-7d47998b1e71.html" title="Shaft Miner" rel="noopener noreferrer">sufficient ore is extracted and processed</a>, and the <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">main guns are loaded properly</a>.
 </td>
 <th>Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/head-of-security-9e02d887355f.html" rel="noopener noreferrer" title="Head of Security"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/5/5f/Headofsecurity-nbt.png" width="64"/></a></span><br/><a href="../pages/head-of-security-9e02d887355f.html" rel="noopener noreferrer" title="Head of Security">Head of Security</a>
+<th><span><a href="../pages/head-of-security-9e02d887355f.html" title="Head of Security" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/5/5f/Headofsecurity-nbt.png" width="64"></a></span><br><a href="../pages/head-of-security-9e02d887355f.html" title="Head of Security" rel="noopener noreferrer">Head of Security</a>
 </th>
-<td>The Head of Security manages the security forces on the ship. They ensure proper enforcement of the <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> and <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a>, as well as adequate defense on <a href="../pages/guide-to-away-missions-b3f0209ade62.html" rel="noopener noreferrer" title="Guide to Away Missions">away missions</a> or against boarders. Additionally, verify and sign off on all investigations to ensure corporate compliance.
+<td>The Head of Security manages the security forces on the ship. They ensure proper enforcement of the <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> and <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a>, as well as adequate defense on <a href="../pages/guide-to-away-missions-b3f0209ade62.html" title="Guide to Away Missions" rel="noopener noreferrer">away missions</a> or against boarders. Additionally, verify and sign off on all investigations to ensure corporate compliance.
 </td>
 <th>Very Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/chief-engineer-9fc064ed0285.html" rel="noopener noreferrer" title="Chief Engineer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/93/Chiefengineer-nbt.png" width="64"/></a></span><br/><a href="../pages/chief-engineer-9fc064ed0285.html" rel="noopener noreferrer" title="Chief Engineer">Chief Engineer</a>
+<th><span><a href="../pages/chief-engineer-9fc064ed0285.html" title="Chief Engineer" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/93/Chiefengineer-nbt.png" width="64"></a></span><br><a href="../pages/chief-engineer-9fc064ed0285.html" title="Chief Engineer" rel="noopener noreferrer">Chief Engineer</a>
 </th>
-<td>The Chief Engineer is the individual in charge of the ship's integrity, electricity, and <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">IT network</a>. They manage the engineering department to ensure the ship remains in a functional state, and to prepare sites on expeditions.
+<td>The Chief Engineer is the individual in charge of the ship's integrity, electricity, and <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">IT network</a>. They manage the engineering department to ensure the ship remains in a functional state, and to prepare sites on expeditions.
 </td>
 <th>Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/4/43/Researchdirector-nbt.png" width="64"/></a></span><br/><a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director">Research Director</a>
+<th><span><a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/4/43/Researchdirector-nbt.png" width="64"></a></span><br><a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer">Research Director</a>
 </th>
-<td>The Research Director is in charge of the Science department, Ship <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a>, and all experimental material or procedures. They have jurisdiction over the Quark, and typically manage scientific expeditions.
+<td>The Research Director is in charge of the Science department, Ship <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a>, and all experimental material or procedures. They have jurisdiction over the Quark, and typically manage scientific expeditions.
 </td>
 <th>Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/chief-medical-officer-46d61938acec.html" rel="noopener noreferrer" title="Chief Medical Officer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/91/Chiefmedicalofficer-nbt.png" width="64"/></a></span><br/><a href="../pages/chief-medical-officer-46d61938acec.html" rel="noopener noreferrer" title="Chief Medical Officer">Chief Medical Officer</a>
+<th><span><a href="../pages/chief-medical-officer-46d61938acec.html" title="Chief Medical Officer" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/91/Chiefmedicalofficer-nbt.png" width="64"></a></span><br><a href="../pages/chief-medical-officer-46d61938acec.html" title="Chief Medical Officer" rel="noopener noreferrer">Chief Medical Officer</a>
 </th>
 <td>The Chief Medical Officer is the authority in charge of the health of the crew. They manage the Medical department to effectively treat injuries, ensure proper safety practices, and supply prescriptions. They are the sole Command member capable of assessing other Heads of Staff for mental or physical capability and are the primary authority in cases of biohazard outbreak.
 </td>
 <th>Hard
 </th></tr></tbody></table></div>
-<div class="mw-heading mw-heading3"><h3 id="Command_Support">Command Support</h3></div><div data-guides-section="Command_Support" data-section-label="Command Support">
+<div class="mw-heading mw-heading3"><h3 id="Command_Support">Command Support</h3></div>
 <p>The corporations allowed in this department are: all of them, as well as non-corporate government employees.
 </p>
-</div><div class="table-scroll"><table>
+<div class="table-scroll"><table>
 <tbody><tr>
 <th>Job
 </th>
@@ -161,31 +174,31 @@
 <th>Difficulty
 </th></tr>
 <tr>
-<th><span><a href="../pages/bridge-crewman-a8a16d2c960f.html" rel="noopener noreferrer" title="Bridge Crewman"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/3b/Bridgecrewman-nbt.png" width="64"/></a></span><br/><a href="../pages/bridge-crewman-a8a16d2c960f.html" rel="noopener noreferrer" title="Bridge Crewman">Bridge Crewman</a>
+<th><span><a href="../pages/bridge-crewman-a8a16d2c960f.html" title="Bridge Crewman" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/3b/Bridgecrewman-nbt.png" width="64"></a></span><br><a href="../pages/bridge-crewman-a8a16d2c960f.html" title="Bridge Crewman" rel="noopener noreferrer">Bridge Crewman</a>
 </th>
 <td>Bridge Crewmen operate the bridge of the Horizon. They are the primary pilots for the Intrepid and Canary. Secondary duties include assistant Command as needed, and heading away missions when a Command member is unable to attend.
 </td>
 <th>Medium to Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/corporate-liaison-8bfc345fd318.html" rel="noopener noreferrer" title="Corporate Liaison"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/9f/Corporateliaison-nbt.png" width="64"/></a></span><br/><a href="../pages/corporate-liaison-8bfc345fd318.html" rel="noopener noreferrer" title="Corporate Liaison">Corporate Liaison</a>
+<th><span><a href="../pages/corporate-liaison-8bfc345fd318.html" title="Corporate Liaison" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/9f/Corporateliaison-nbt.png" width="64"></a></span><br><a href="../pages/corporate-liaison-8bfc345fd318.html" title="Corporate Liaison" rel="noopener noreferrer">Corporate Liaison</a>
 </th>
 <td>Corporate Liaisons on the primary point of contact for the corporation they represent. Their duties are to represent the interests of their corporations' employees within Command, and to be a communication link between the corporation and its employees.
 </td>
 <th>Medium
 </th></tr>
 <tr>
-<th><span><a href="../pages/consular-officer-391cf3bfd42c.html" rel="noopener noreferrer" title="Consular Officer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/9f/Corporateliaison-nbt.png" width="64"/></a></span><br/><a href="../pages/consular-officer-391cf3bfd42c.html" rel="noopener noreferrer" title="Consular Officer">Consular Officer</a>
+<th><span><a href="../pages/consular-officer-391cf3bfd42c.html" title="Consular Officer" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/9f/Corporateliaison-nbt.png" width="64"></a></span><br><a href="../pages/consular-officer-391cf3bfd42c.html" title="Consular Officer" rel="noopener noreferrer">Consular Officer</a>
 </th>
 <td>Represent a nation in the Spur. Consulars are independent representatives of their nation, and the sole point of contact between crew and that nation. They represent their nation's best interests within command and are a communication link between the embassy and its citizens.
 </td>
 <th>Medium
 </th></tr>
 </tbody></table></div>
-<div class="mw-heading mw-heading3"><h3 id="Security">Security</h3></div><div data-guides-section="Security" data-section-label="Security">
-<p>The Corporations Allowed in this Department are: <a href="../pages/private-military-contracting-group-ca2e3e83de8d.html" rel="noopener noreferrer" title="Private Military Contracting Group">PMCG</a>, <a href="../pages/idris-incorporated-aa06cfc2bbb5.html" rel="noopener noreferrer" title="Idris Incorporated">Idris Incorporated</a>, <a href="../pages/zavodskoi-interstellar-26bdd84288bd.html" rel="noopener noreferrer" title="Zavodskoi Interstellar">Zavodskoi Interstellar</a>.
+<div class="mw-heading mw-heading3"><h3 id="Security">Security</h3></div>
+<p>The Corporations Allowed in this Department are: <a href="../pages/private-military-contracting-group-ca2e3e83de8d.html" title="Private Military Contracting Group" rel="noopener noreferrer">PMCG</a>, <a href="../pages/idris-incorporated-aa06cfc2bbb5.html" title="Idris Incorporated" rel="noopener noreferrer">Idris Incorporated</a>, <a href="../pages/zavodskoi-interstellar-26bdd84288bd.html" title="Zavodskoi Interstellar" rel="noopener noreferrer">Zavodskoi Interstellar</a>.
 </p>
-</div><div class="table-scroll"><table>
+<div class="table-scroll"><table>
 <tbody><tr>
 <th>Job
 </th>
@@ -194,37 +207,37 @@
 <th>Difficulty
 </th></tr>
 <tr>
-<th><span><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/bf/Securityofficer-nbt.png" width="64"/></a></span><br/><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Security Officer</a>
+<th><span><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/bf/Securityofficer-nbt.png" width="64"></a></span><br><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Security Officer</a>
 </th>
-<td>Security Officers are the main force behind Security on the ship. They are responsible for dealing with <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">security complaints</a> and the <a href="https://wiki.aurorastation.org/index.php?title=Jobs#Antagonist" rel="noopener noreferrer">protection</a> of corporate assets.
+<td>Security Officers are the main force behind Security on the ship. They are responsible for dealing with <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">security complaints</a> and the <a href="https://wiki.aurorastation.org/index.php?title=Jobs#Antagonist" rel="noopener noreferrer">protection</a> of corporate assets.
 </td>
 <th>Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/warden-81258b7c45d5.html" rel="noopener noreferrer" title="Warden"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/d0/Warden-nbt.png" width="64"/></a></span><br/><a href="../pages/warden-81258b7c45d5.html" rel="noopener noreferrer" title="Warden">Warden</a>
+<th><span><a href="../pages/warden-81258b7c45d5.html" title="Warden" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/d0/Warden-nbt.png" width="64"></a></span><br><a href="../pages/warden-81258b7c45d5.html" title="Warden" rel="noopener noreferrer">Warden</a>
 </th>
 <td>The Warden is responsible for the brig, the prisoners, and the armory. They handle the processing of new prisoners, the distribution of equipment from the armory, and the protection of the brig. Secondary duties include assistant the Head of Security and providing dispatch services to the Officers.
 </td>
 <th>Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/investigator-d8c079186055.html" rel="noopener noreferrer" title="Investigator"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/8/83/Investigator-nbt.png" width="64"/></a></span><br/><a href="../pages/investigator-d8c079186055.html" rel="noopener noreferrer" title="Investigator">Investigator</a>
+<th><span><a href="../pages/investigator-d8c079186055.html" title="Investigator" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/8/83/Investigator-nbt.png" width="64"></a></span><br><a href="../pages/investigator-d8c079186055.html" title="Investigator" rel="noopener noreferrer">Investigator</a>
 </th>
 <td>The Investigator is the expert in all things CSI. Their main duties are to investigate incidents through evidence, interviews, and deductive reasoning, whether to determine the perpetrator of a crime or absolve the corporations of liability. Secondary duties include autopsies.
 </td>
 <th>Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/security-officer-0f25834dcaf7.html#Security_Cadet" rel="noopener noreferrer" title="Security Officer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/bf/Securityofficer-nbt.png" width="64"/></a></span><br/><a href="../pages/security-officer-0f25834dcaf7.html#Security_Cadet" rel="noopener noreferrer" title="Security Officer">Security Cadet</a>
+<th><span><a href="../pages/security-officer-0f25834dcaf7.html#Security_Cadet" title="Security Officer" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/bf/Securityofficer-nbt.png" width="64"></a></span><br><a href="../pages/security-officer-0f25834dcaf7.html#Security_Cadet" title="Security Officer" rel="noopener noreferrer">Security Cadet</a>
 </th>
 <td>Security Cadets are trainees or transfers on probation. Their primary duty is to learn the ropes from Security Officers.
 </td>
 <th>Easy to Medium
 </th></tr></tbody></table></div>
-<div class="mw-heading mw-heading3"><h3 id="Engineering">Engineering</h3></div><div data-guides-section="Engineering" data-section-label="Engineering">
-<p>The Corporations Allowed in this Department are: <a href="../pages/hephaestus-industries-449bb90a4a7b.html" rel="noopener noreferrer" title="Hephaestus Industries">Hephaestus Industries</a>, <a href="../pages/zavodskoi-interstellar-26bdd84288bd.html" rel="noopener noreferrer" title="Zavodskoi Interstellar">Zavodskoi Interstellar</a>.
+<div class="mw-heading mw-heading3"><h3 id="Engineering">Engineering</h3></div>
+<p>The Corporations Allowed in this Department are: <a href="../pages/hephaestus-industries-449bb90a4a7b.html" title="Hephaestus Industries" rel="noopener noreferrer">Hephaestus Industries</a>, <a href="../pages/zavodskoi-interstellar-26bdd84288bd.html" title="Zavodskoi Interstellar" rel="noopener noreferrer">Zavodskoi Interstellar</a>.
 </p>
-</div><div class="table-scroll"><table>
+<div class="table-scroll"><table>
 <tbody><tr>
 <th>Job
 </th>
@@ -233,30 +246,30 @@
 <th>Difficulty
 </th></tr>
 <tr>
-<th><span><a href="../pages/engineer-d93352a70395.html" rel="noopener noreferrer" title="Engineer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/5/5c/Engineer-nbt.png" width="64"/></a></span><br/><a href="../pages/engineer-d93352a70395.html" rel="noopener noreferrer" title="Engineer">Engineer</a>
+<th><span><a href="../pages/engineer-d93352a70395.html" title="Engineer" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/5/5c/Engineer-nbt.png" width="64"></a></span><br><a href="../pages/engineer-d93352a70395.html" title="Engineer" rel="noopener noreferrer">Engineer</a>
 </th>
 <td>Engineers are the maintainers of the ship and its equipment. They operate the ship engines (not ship thrusters), electrical grid, maintain ship machinery, repair the ship's structure, and handle all matters of construction or repair.
 </td>
 <th>Medium
 </th></tr>
 <tr>
-<th><span><a href="../pages/atmospheric-technician-b52fd0da3891.html" rel="noopener noreferrer" title="Atmospheric Technician"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/0/09/Atmosphericstechnician-nbt.png" width="64"/></a></span><br/><a href="../pages/atmospheric-technician-b52fd0da3891.html" rel="noopener noreferrer" title="Atmospheric Technician">Atmospheric Technician</a>
+<th><span><a href="../pages/atmospheric-technician-b52fd0da3891.html" title="Atmospheric Technician" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/0/09/Atmosphericstechnician-nbt.png" width="64"></a></span><br><a href="../pages/atmospheric-technician-b52fd0da3891.html" title="Atmospheric Technician" rel="noopener noreferrer">Atmospheric Technician</a>
 </th>
 <td>Atmospheric Technicians are the caretakers of the ship atmospheric systems. They operate and maintain the air and scrubber networks, manage the atmospheric storage, operate the ship thrusters, and resolve depressurized areas.
 </td>
 <th>Medium
 </th></tr>
 <tr>
-<th><span><a href="../pages/engineer-d93352a70395.html#Engineering_Apprentice" rel="noopener noreferrer" title="Engineer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/5/5c/Engineer-nbt.png" width="64"/></a></span><br/><a href="../pages/engineer-d93352a70395.html#Engineering_Apprentice" rel="noopener noreferrer" title="Engineer">Engineering Apprentice</a>
+<th><span><a href="../pages/engineer-d93352a70395.html#Engineering_Apprentice" title="Engineer" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/5/5c/Engineer-nbt.png" width="64"></a></span><br><a href="../pages/engineer-d93352a70395.html#Engineering_Apprentice" title="Engineer" rel="noopener noreferrer">Engineering Apprentice</a>
 </th>
 <td>Engineering Apprentices are trainees in the Engineering department. They are here to learn from the Engineers.
 </td>
 <th>Easy
 </th></tr></tbody></table></div>
-<div class="mw-heading mw-heading3"><h3 id="Operations">Operations</h3></div><div data-guides-section="Operations" data-section-label="Operations">
-<p>The Corporations Allowed in this Department are: <a href="../pages/hephaestus-industries-449bb90a4a7b.html" rel="noopener noreferrer" title="Hephaestus Industries">Hephaestus Industries</a>, <a href="../pages/orion-express-609733d650b6.html" rel="noopener noreferrer" title="Orion Express">Orion Express</a>.
+<div class="mw-heading mw-heading3"><h3 id="Operations">Operations</h3></div>
+<p>The Corporations Allowed in this Department are: <a href="../pages/hephaestus-industries-449bb90a4a7b.html" title="Hephaestus Industries" rel="noopener noreferrer">Hephaestus Industries</a>, <a href="../pages/orion-express-609733d650b6.html" title="Orion Express" rel="noopener noreferrer">Orion Express</a>.
 </p>
-</div><div class="table-scroll"><table>
+<div class="table-scroll"><table>
 <tbody><tr>
 <th>Job
 </th>
@@ -265,31 +278,31 @@
 <th>Difficulty
 </th></tr>
 <tr>
-<th><span><a href="../pages/hangar-technician-248d26500b7a.html" rel="noopener noreferrer" title="Hangar Technician"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/f/fa/Hangartechnician-nbt.png" width="64"/></a></span><br/><a href="../pages/hangar-technician-248d26500b7a.html" rel="noopener noreferrer" title="Hangar Technician">Hangar Technician</a>
+<th><span><a href="../pages/hangar-technician-248d26500b7a.html" title="Hangar Technician" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/f/fa/Hangartechnician-nbt.png" width="64"></a></span><br><a href="../pages/hangar-technician-248d26500b7a.html" title="Hangar Technician" rel="noopener noreferrer">Hangar Technician</a>
 </th>
 <td>The Hangar Technician is responsible for managing all basic Operations-related tasks. Their duties include handling mailing requests, processing orders, managing bounties, reloading the ship's weapons upon orders, and sorting and distributing warehouse contents. They also serve as the flight deck technicians ensuring that shuttles are fueled, maintained, and ready to go at a moment's notice for expeditions.
 </td>
 <th>Easy
 </th></tr>
 <tr>
-<th><span><a href="../pages/shaft-miner-7d47998b1e71.html" rel="noopener noreferrer" title="Prospector"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/c/cd/Shaftminer-nbt.png" width="64"/></a></span><br/><a href="../pages/shaft-miner-7d47998b1e71.html" rel="noopener noreferrer" title="Shaft Miner">Shaft Miner</a>
+<th><span><a href="../pages/shaft-miner-7d47998b1e71.html" title="Prospector" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/c/cd/Shaftminer-nbt.png" width="64"></a></span><br><a href="../pages/shaft-miner-7d47998b1e71.html" title="Shaft Miner" rel="noopener noreferrer">Shaft Miner</a>
 </th>
 <td>The Shaft Miners are in charge of all ore extraction and processing in the sector. Their main duties are to exploit planets and asteroids for minerals and ore, process these minerals and ores into usable resources, and distribute these resources to departments.
 </td>
 <th>Easy to Medium
 </th></tr>
 <tr>
-<th><span><a href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Machinist"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/af/Machinist-nbt.png" width="64"/></a></span><br/><a href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Machinist">Machinist</a>
+<th><span><a href="../pages/machinist-57c1cdb9d5e8.html" title="Machinist" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/af/Machinist-nbt.png" width="64"></a></span><br><a href="../pages/machinist-57c1cdb9d5e8.html" title="Machinist" rel="noopener noreferrer">Machinist</a>
 </th>
-<td>The Machinist is responsible for the maintenance of all ship-bound robots and <a href="../pages/ipc-331b8ee48fd1.html" rel="noopener noreferrer" title="IPC">IPCs</a> aboard the ship. Their secondary duties include the construction and maintenance of hardsuits, mechs, and other specialized equipment. Additionally, Machinist perform cyborgification procedures when required.
+<td>The Machinist is responsible for the maintenance of all ship-bound robots and <a href="../pages/ipc-331b8ee48fd1.html" title="IPC" rel="noopener noreferrer">IPCs</a> aboard the ship. Their secondary duties include the construction and maintenance of hardsuits, mechs, and other specialized equipment. Additionally, Machinist perform cyborgification procedures when required.
 </td>
 <th>Easy
 </th></tr></tbody></table></div>
-<div class="mw-heading mw-heading3"><h3 id="Medical">Medical</h3></div><div data-guides-section="Medical" data-section-label="Medical">
-<p>The Corporations Allowed in this Department are: <a class="mw-redirect" href="../pages/nanotrasen-corporation-028a8f6420d1.html" rel="noopener noreferrer" title="Nanotrasen Corporation">NanoTrasen Corporation</a>, <a href="../pages/zeng-hu-pharmaceuticals-0ffe584e064c.html" rel="noopener noreferrer" title="Zeng-Hu Pharmaceuticals">Zeng-Hu Pharmaceuticals</a>,
-<a href="../pages/private-military-contracting-group-ca2e3e83de8d.html" rel="noopener noreferrer" title="Private Military Contracting Group">PMCG</a>.
+<div class="mw-heading mw-heading3"><h3 id="Medical">Medical</h3></div>
+<p>The Corporations Allowed in this Department are: <a class="mw-redirect" href="../pages/nanotrasen-corporation-028a8f6420d1.html" title="Nanotrasen Corporation" rel="noopener noreferrer">NanoTrasen Corporation</a>, <a href="../pages/zeng-hu-pharmaceuticals-0ffe584e064c.html" title="Zeng-Hu Pharmaceuticals" rel="noopener noreferrer">Zeng-Hu Pharmaceuticals</a>,
+<a href="../pages/private-military-contracting-group-ca2e3e83de8d.html" title="Private Military Contracting Group" rel="noopener noreferrer">PMCG</a>.
 </p>
-</div><div class="table-scroll"><table>
+<div class="table-scroll"><table>
 <tbody><tr>
 <th>Job
 </th>
@@ -298,49 +311,49 @@
 <th>Difficulty
 </th></tr>
 <tr>
-<th><span><a href="../pages/surgeon-6593566902f3.html" rel="noopener noreferrer" title="Surgeon"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/2/27/Surgeon-nbt.png" width="64"/></a></span><br/><a href="../pages/surgeon-6593566902f3.html" rel="noopener noreferrer" title="Surgeon">Surgeon</a>
+<th><span><a href="../pages/surgeon-6593566902f3.html" title="Surgeon" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/2/27/Surgeon-nbt.png" width="64"></a></span><br><a href="../pages/surgeon-6593566902f3.html" title="Surgeon" rel="noopener noreferrer">Surgeon</a>
 </th>
-<td>The Surgeon handles all surgical procedures within the Medical department except for autopsies, which are handled by <a href="../pages/investigator-d8c079186055.html" rel="noopener noreferrer" title="Investigator">Investigators</a>. Secondary duties include assistant Physicians in the GTR during mass casualty events.
+<td>The Surgeon handles all surgical procedures within the Medical department except for autopsies, which are handled by <a href="../pages/investigator-d8c079186055.html" title="Investigator" rel="noopener noreferrer">Investigators</a>. Secondary duties include assistant Physicians in the GTR during mass casualty events.
 </td>
 <th>Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/physician-a8540cd63ed0.html" rel="noopener noreferrer" title="Physician"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/5/56/Physician-nbt.png" width="64"/></a></span><br/><a href="../pages/physician-a8540cd63ed0.html" rel="noopener noreferrer" title="Physician">Physician</a>
+<th><span><a href="../pages/physician-a8540cd63ed0.html" title="Physician" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/5/56/Physician-nbt.png" width="64"></a></span><br><a href="../pages/physician-a8540cd63ed0.html" title="Physician" rel="noopener noreferrer">Physician</a>
 </th>
 <td>The Physician handles most diagnostic and medicinal operations within the Medical department. This includes handling patient intake, scanning, and treatment within the GTR. This includes the management of patients to surgery, the ICU, the recovery ward, or cryotubes for appropriate treatment.
 </td></tr>
 <tr>
-<th><span><a href="../pages/paramedic-2c7261dd24da.html" rel="noopener noreferrer" title="First Responder"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/d5/Firstresponder-nbt.png" width="64"/></a></span><br/><a href="../pages/paramedic-2c7261dd24da.html" rel="noopener noreferrer" title="Paramedic">Paramedic</a>
+<th><span><a href="../pages/paramedic-2c7261dd24da.html" title="First Responder" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/d5/Firstresponder-nbt.png" width="64"></a></span><br><a href="../pages/paramedic-2c7261dd24da.html" title="Paramedic" rel="noopener noreferrer">Paramedic</a>
 </th>
 <td>The Paramedic handles patient retrieval and advanced first aid, including emergency field treatment. Secondary duties include assistant Physicians and Surgeons with the management of patients and the Medical department. They are the primary medical member to join away missions.
 </td>
 <th>Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/psychologist-f62c3b20cdde.html" rel="noopener noreferrer" title="Psychologist"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/ad/Psychiatrist-nbt.png" width="64"/></a></span><br/><a href="../pages/psychologist-f62c3b20cdde.html" rel="noopener noreferrer" title="Psychologist">Psychologist</a>
+<th><span><a href="../pages/psychologist-f62c3b20cdde.html" title="Psychologist" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/ad/Psychiatrist-nbt.png" width="64"></a></span><br><a href="../pages/psychologist-f62c3b20cdde.html" title="Psychologist" rel="noopener noreferrer">Psychologist</a>
 </th>
 <td>The Psychologist handles the diagnosing and treatment of mental issues. They are largely removed from the treatment procedures within the rest of the department.
 </td>
 <th>Medium
 </th></tr>
 <tr>
-<th><span><a href="../pages/pharmacist-8bef5e3f6a15.html" rel="noopener noreferrer" title="Chemist"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/e/e6/Pharmacist-nbt.png" width="64"/></a></span><br/><a href="../pages/pharmacist-8bef5e3f6a15.html" rel="noopener noreferrer" title="Pharmacist">Pharmacist</a>
+<th><span><a href="../pages/pharmacist-8bef5e3f6a15.html" title="Chemist" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/e/e6/Pharmacist-nbt.png" width="64"></a></span><br><a href="../pages/pharmacist-8bef5e3f6a15.html" title="Pharmacist" rel="noopener noreferrer">Pharmacist</a>
 </th>
 <td>The Pharmacist synthesizes medicines for use by the Medical department, and the production of prescriptions from crew. They are largely removed from the treatment procedures within the rest of the department.
 </td>
 <th>Medium
 </th></tr>
 <tr>
-<th><span><a href="../pages/medical-intern-405044b785a4.html" rel="noopener noreferrer" title="Medical Intern"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/5/56/Physician-nbt.png" width="64"/></a></span><br/><a href="../pages/medical-intern-405044b785a4.html" rel="noopener noreferrer" title="Medical Intern">Medical Intern</a>
+<th><span><a href="../pages/medical-intern-405044b785a4.html" title="Medical Intern" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/5/56/Physician-nbt.png" width="64"></a></span><br><a href="../pages/medical-intern-405044b785a4.html" title="Medical Intern" rel="noopener noreferrer">Medical Intern</a>
 </th>
 <td>The Medical Intern is the trainee for the Medical department. Depending on speciality, their primary duties are to learn from the other doctors (or paramedic), and provide assistance where needed.
 </td>
 <th>Easy to Medium
 </th></tr></tbody></table></div>
-<div class="mw-heading mw-heading3"><h3 id="Research">Research</h3></div><div data-guides-section="Research" data-section-label="Research">
-<p>The Corporations Allowed in this Department are: <a class="mw-redirect" href="../pages/nanotrasen-corporation-028a8f6420d1.html" rel="noopener noreferrer" title="Nanotrasen Corporation">NanoTrasen Corporation</a>, <a href="../pages/zeng-hu-pharmaceuticals-0ffe584e064c.html" rel="noopener noreferrer" title="Zeng-Hu Pharmaceuticals">Zeng-Hu Pharmaceuticals</a>,
+<div class="mw-heading mw-heading3"><h3 id="Research">Research</h3></div>
+<p>The Corporations Allowed in this Department are: <a class="mw-redirect" href="../pages/nanotrasen-corporation-028a8f6420d1.html" title="Nanotrasen Corporation" rel="noopener noreferrer">NanoTrasen Corporation</a>, <a href="../pages/zeng-hu-pharmaceuticals-0ffe584e064c.html" title="Zeng-Hu Pharmaceuticals" rel="noopener noreferrer">Zeng-Hu Pharmaceuticals</a>,
 </p>
-</div><div class="table-scroll"><table>
+<div class="table-scroll"><table>
 <tbody><tr>
 <th>Job
 </th>
@@ -349,44 +362,44 @@
 <th>Difficulty
 </th></tr>
 <tr>
-<th><span><a href="../pages/scientist-1532e258d9c4.html" rel="noopener noreferrer" title="Scientist"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/ba/Scientist-nbt.png" width="64"/></a></span><br/><a href="../pages/scientist-1532e258d9c4.html" rel="noopener noreferrer" title="Scientist">Scientist</a>
+<th><span><a href="../pages/scientist-1532e258d9c4.html" title="Scientist" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/ba/Scientist-nbt.png" width="64"></a></span><br><a href="../pages/scientist-1532e258d9c4.html" title="Scientist" rel="noopener noreferrer">Scientist</a>
 </th>
 <td>The Scientist operates the research labs and performs research aboard the ship. Their duties are to draft experiments, perform such experiments, and write reports on these findings.
 </td>
 <th>Medium
 </th></tr>
 <tr>
-<th><span><a href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Xenobiologist"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/ba/Scientist-nbt.png" width="64"/></a></span><br/><a href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Xenobiologist">Xenobiologist</a>
+<th><span><a href="../pages/xenobiologist-ad6f81e338d6.html" title="Xenobiologist" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/ba/Scientist-nbt.png" width="64"></a></span><br><a href="../pages/xenobiologist-ad6f81e338d6.html" title="Xenobiologist" rel="noopener noreferrer">Xenobiologist</a>
 </th>
 <td>Xenobiologists handle the management and research of slimes aboard the ship. They additionally handle the capture and study of xenofauna discovered on away sites.
 </td>
 <th>Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Xenobotanist"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/ba/Scientist-nbt.png" width="64"/></a></span><br/><a href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Xenobotanist">Xenobotanist</a>
+<th><span><a href="../pages/xenobotanist-5a22bf3f4b89.html" title="Xenobotanist" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/ba/Scientist-nbt.png" width="64"></a></span><br><a href="../pages/xenobotanist-5a22bf3f4b89.html" title="Xenobotanist" rel="noopener noreferrer">Xenobotanist</a>
 </th>
 <td>The Xenobotanist performs the study of xenoflora, as well as the genetic manipulation of plants. They handle the collection and study of xenoflora discovered on away sites.
 </td>
 <th>Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Xenoarcheologist"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/d5/Sciencevoidsuit.png" width="64"/></a></span><br/><a href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Xenoarcheologist">Xenoarcheologist</a>
+<th><span><a href="../pages/xenoarcheologist-bbcadb46233e.html" title="Xenoarcheologist" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/d5/Sciencevoidsuit.png" width="64"></a></span><br><a href="../pages/xenoarcheologist-bbcadb46233e.html" title="Xenoarcheologist" rel="noopener noreferrer">Xenoarcheologist</a>
 </th>
 <td>The Xenoarcheologist handles the discovery, recovery, and study of anomalies and artefacts found on planets and asteroids. Additionally, they manage the safe storage of these anomalies on ship.
 </td>
 <th>Medium
 </th></tr>
 <tr>
-<th><span><a href="../pages/scientist-1532e258d9c4.html" rel="noopener noreferrer" title="Research Intern"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/ba/Scientist-nbt.png" width="64"/></a></span><br/><a class="mw-redirect" href="../pages/scientist-1532e258d9c4.html" rel="noopener noreferrer" title="Research Intern">Research Intern</a>
+<th><span><a href="../pages/scientist-1532e258d9c4.html" title="Research Intern" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/ba/Scientist-nbt.png" width="64"></a></span><br><a class="mw-redirect" href="../pages/scientist-1532e258d9c4.html" title="Research Intern" rel="noopener noreferrer">Research Intern</a>
 </th>
 <td>The Research Intern is the trainee position of the Research department.
 </td>
 <th>Easy
 </th></tr></tbody></table></div>
-<div class="mw-heading mw-heading3"><h3 id="Service">Service</h3></div><div data-guides-section="Service" data-section-label="Service">
-<p>The Corporations Allowed in this Department are: <a href="../pages/idris-incorporated-aa06cfc2bbb5.html" rel="noopener noreferrer" title="Idris Incorporated">Idris Incorporated</a>, <a class="mw-redirect" href="../pages/nanotrasen-corporation-028a8f6420d1.html" rel="noopener noreferrer" title="Nanotrasen Corporation">Nanotrasen Corporation</a>, <a href="../pages/orion-express-609733d650b6.html" rel="noopener noreferrer" title="Orion Express">Orion Express</a>.
+<div class="mw-heading mw-heading3"><h3 id="Service">Service</h3></div>
+<p>The Corporations Allowed in this Department are: <a href="../pages/idris-incorporated-aa06cfc2bbb5.html" title="Idris Incorporated" rel="noopener noreferrer">Idris Incorporated</a>, <a class="mw-redirect" href="../pages/nanotrasen-corporation-028a8f6420d1.html" title="Nanotrasen Corporation" rel="noopener noreferrer">Nanotrasen Corporation</a>, <a href="../pages/orion-express-609733d650b6.html" title="Orion Express" rel="noopener noreferrer">Orion Express</a>.
 </p>
-</div><div class="table-scroll"><table>
+<div class="table-scroll"><table>
 <tbody><tr>
 <th>Job
 </th>
@@ -395,70 +408,70 @@
 <th>Difficulty
 </th></tr>
 <tr>
-<th><span><a href="../pages/assistant-391e40515277.html" rel="noopener noreferrer" title="Assistant"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/62/Assistant-nbt.png" width="64"/></a></span><br/><a href="../pages/assistant-391e40515277.html" rel="noopener noreferrer" title="Assistant">Assistant</a>
+<th><span><a href="../pages/assistant-391e40515277.html" title="Assistant" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/62/Assistant-nbt.png" width="64"></a></span><br><a href="../pages/assistant-391e40515277.html" title="Assistant" rel="noopener noreferrer">Assistant</a>
 </th>
-<td>The Assistant has no duties, responsibilities, or special access. Alternative titles of <a class="mw-redirect" href="../pages/assistant-391e40515277.html" rel="noopener noreferrer" title="Medical Orderly">Medical Orderly</a>, <a class="mw-redirect" href="../pages/assistant-391e40515277.html" rel="noopener noreferrer" title="Wait Staff">Wait Staff</a>, <a class="mw-redirect" href="../pages/assistant-391e40515277.html" rel="noopener noreferrer" title="Technical Assistant">Technical Assistant</a>, and <a class="mw-redirect" href="../pages/assistant-391e40515277.html" rel="noopener noreferrer" title="Lab Assistant">Lab Assistant</a> assign duties relating to the assistance of a given department.
+<td>The Assistant has no duties, responsibilities, or special access. Alternative titles of <a class="mw-redirect" href="../pages/assistant-391e40515277.html" title="Medical Orderly" rel="noopener noreferrer">Medical Orderly</a>, <a class="mw-redirect" href="../pages/assistant-391e40515277.html" title="Wait Staff" rel="noopener noreferrer">Wait Staff</a>, <a class="mw-redirect" href="../pages/assistant-391e40515277.html" title="Technical Assistant" rel="noopener noreferrer">Technical Assistant</a>, and <a class="mw-redirect" href="../pages/assistant-391e40515277.html" title="Lab Assistant" rel="noopener noreferrer">Lab Assistant</a> assign duties relating to the assistance of a given department.
 </td>
 <th>Very Easy
 </th></tr>
 <tr>
-<th><span><a href="../pages/off-duty-crew-member-a30fabb42f33.html" rel="noopener noreferrer" title="Off-Duty Crew Member"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/62/Assistant-nbt.png" width="64"/></a></span><br/><a href="../pages/off-duty-crew-member-a30fabb42f33.html" rel="noopener noreferrer" title="Off-Duty Crew Member">Off-Duty Crew Member</a>
+<th><span><a href="../pages/off-duty-crew-member-a30fabb42f33.html" title="Off-Duty Crew Member" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/62/Assistant-nbt.png" width="64"></a></span><br><a href="../pages/off-duty-crew-member-a30fabb42f33.html" title="Off-Duty Crew Member" rel="noopener noreferrer">Off-Duty Crew Member</a>
 </th>
 <td>The Off-duty Crew Member has no duties or access. They are crew holding other positions, however, are not on-duty so they may enjoy the amenities of the ship.
 </td>
 <th>Very Easy
 </th></tr>
 <tr>
-<th><span><a href="../pages/passenger-e16c206f617c.html" rel="noopener noreferrer" title="Passenger"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/62/Assistant-nbt.png" width="64"/></a></span><br/><a href="../pages/passenger-e16c206f617c.html" rel="noopener noreferrer" title="Passenger">Passenger</a>
+<th><span><a href="../pages/passenger-e16c206f617c.html" title="Passenger" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/62/Assistant-nbt.png" width="64"></a></span><br><a href="../pages/passenger-e16c206f617c.html" title="Passenger" rel="noopener noreferrer">Passenger</a>
 </th>
 <td>The Passenger is an independent individual who purchased a ticket to board the ship. They have no duties or access.
 </td>
 <th>Very Easy
 </th></tr>
 <tr>
-<th><span><a href="../pages/bartender-3e627e8349af.html" rel="noopener noreferrer" title="Bartender"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/b3/Bartender-nbt.png" width="64"/></a></span><br/><a href="../pages/bartender-3e627e8349af.html" rel="noopener noreferrer" title="Bartender">Bartender</a>
+<th><span><a href="../pages/bartender-3e627e8349af.html" title="Bartender" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/b3/Bartender-nbt.png" width="64"></a></span><br><a href="../pages/bartender-3e627e8349af.html" title="Bartender" rel="noopener noreferrer">Bartender</a>
 </th>
 <td>The Bartender operates the ship bar. Their main duty is to supply the crew or visitors with drinks, be they alcoholic or otherwise.
 </td>
 <th>Easy
 </th></tr>
 <tr>
-<th><span><a href="../pages/chef-a9464b40959d.html" rel="noopener noreferrer" title="Chef"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/0/06/Chef-nbt.png" width="64"/></a></span><br/><a href="../pages/chef-a9464b40959d.html" rel="noopener noreferrer" title="Chef">Chef</a>
+<th><span><a href="../pages/chef-a9464b40959d.html" title="Chef" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/0/06/Chef-nbt.png" width="64"></a></span><br><a href="../pages/chef-a9464b40959d.html" title="Chef" rel="noopener noreferrer">Chef</a>
 </th>
 <td>The Chef operates the ship kitchen, and controls the diner's menu. Their duty is to cook food for the crew or visitors.
 </td>
 <th>Easy
 </th></tr>
 <tr>
-<th><span><a href="../pages/botanist-8919a27248eb.html" rel="noopener noreferrer" title="Botanist"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/38/Botanist-nbt.png" width="64"/></a></span><br/><a href="../pages/botanist-8919a27248eb.html" rel="noopener noreferrer" title="Botanist">Botanist</a>
+<th><span><a href="../pages/botanist-8919a27248eb.html" title="Botanist" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/38/Botanist-nbt.png" width="64"></a></span><br><a href="../pages/botanist-8919a27248eb.html" title="Botanist" rel="noopener noreferrer">Botanist</a>
 </th>
 <td>The Botanist manages the ship hydroponics bay. They ensure the proper supply of fresh ingredients to the bar and kitchen, as well as products that can be sold at the Commissary.
 </td>
 <th>Easy
 </th></tr>
 <tr>
-<th><span><a href="../pages/chaplain-6792613fe668.html" rel="noopener noreferrer" title="Chaplain"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/c/c8/Chaplain-nbt.png" width="64"/></a></span><br/><a href="../pages/chaplain-6792613fe668.html" rel="noopener noreferrer" title="Chaplain">Chaplain</a>
+<th><span><a href="../pages/chaplain-6792613fe668.html" title="Chaplain" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/c/c8/Chaplain-nbt.png" width="64"></a></span><br><a href="../pages/chaplain-6792613fe668.html" title="Chaplain" rel="noopener noreferrer">Chaplain</a>
 </th>
 <td>The Chaplain operates the ship chapel. They provide religious services to the crew and may additionally provide counseling services. Should a crew member die, they handle funeral rites.
 </td>
 <th>Easy
 </th></tr>
 <tr>
-<th><span><a href="../pages/janitor-944cbfb2604e.html" rel="noopener noreferrer" title="Janitor"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/1/1b/Janitor-nbt.png" width="64"/></a></span><br/><a href="../pages/janitor-944cbfb2604e.html" rel="noopener noreferrer" title="Janitor">Janitor</a>
+<th><span><a href="../pages/janitor-944cbfb2604e.html" title="Janitor" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/1/1b/Janitor-nbt.png" width="64"></a></span><br><a href="../pages/janitor-944cbfb2604e.html" title="Janitor" rel="noopener noreferrer">Janitor</a>
 </th>
 <td>The Janitor provides custodial services to the ship. They ensure the vessel is clean, vendors are stocked, and lights are functional. Secondary duties include providing minor repairs.
 </td>
 <th>Easy
 </th></tr>
 <tr>
-<th><span><a href="../pages/librarian-24f57581408a.html" rel="noopener noreferrer" title="Librarian"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/df/Librarian-nbt.png" width="64"/></a></span><br/><a href="../pages/librarian-24f57581408a.html" rel="noopener noreferrer" title="Librarian">Librarian</a>
+<th><span><a href="../pages/librarian-24f57581408a.html" title="Librarian" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/df/Librarian-nbt.png" width="64"></a></span><br><a href="../pages/librarian-24f57581408a.html" title="Librarian" rel="noopener noreferrer">Librarian</a>
 </th>
 <td>The librarian operates the ship library. They handle requests for books, checking in or out loaned books, general information, and similar duties.
 </td>
 <th>Easy
 </th></tr>
 <tr>
-<th><span><a href="../pages/corporate-reporter-666965cfb72a.html" rel="noopener noreferrer" title="Corporate Reporter"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/e/ea/Corporatereporter-nbt.png" width="64"/></a></span><br/><a href="../pages/corporate-reporter-666965cfb72a.html" rel="noopener noreferrer" title="Corporate Reporter">Corporate Reporter</a>
+<th><span><a href="../pages/corporate-reporter-666965cfb72a.html" title="Corporate Reporter" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/e/ea/Corporatereporter-nbt.png" width="64"></a></span><br><a href="../pages/corporate-reporter-666965cfb72a.html" title="Corporate Reporter" rel="noopener noreferrer">Corporate Reporter</a>
 </th>
 <td>The Reporter provides the primary means of story coverage on the ship. They write articles and provide live broadcasts as needed to keep the crew informed.
 </td>
@@ -474,28 +487,28 @@
 <th>Difficulty
 </th></tr>
 <tr>
-<th><span><a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/e/ea/AI.gif" width="64"/></a></span><br/><a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a>
+<th><span><a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/e/ea/AI.gif" width="64"></a></span><br><a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a>
 </th>
 <td>The AI is a top-of-the-line stationbound synthetic responsible for assisting the Command department and the crew. It has access to nearly every electronic object on the ship, as well as all radio channels. Its behaviours are dictated by whatever laws are currently uploaded.
 </td>
 <th>Extremely Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/f/f1/Generic_borg.png" width="64"/></a></span><br/><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">Cyborg</a>
+<th><span><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/f/f1/Generic_borg.png" width="64"></a></span><br><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">Cyborg</a>
 </th>
 <td>Cyborgs (and robots) are stationbound synthetics confined to a portable chassis, generally specialized to assist a particular department. They may act in place of crew when needed to keep the ship running, or be assigned tasks by the crew. Their behaviours are dictated by whatever laws are currently uploaded.
 </td>
 <th>Medium to Hard
 </th></tr>
 <tr>
-<th><span class="mw-default-size"><a href="../pages/personal-ai-f7001737203e.html" rel="noopener noreferrer" title="Personal AI"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/71/PAI.png" width="32"/></a></span><br/><a href="../pages/personal-ai-f7001737203e.html" rel="noopener noreferrer" title="Personal AI">Personal AI</a>
+<th><span class="mw-default-size"><a href="../pages/personal-ai-f7001737203e.html" title="Personal AI" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="32" loading="lazy" src="https://wiki.aurorastation.org/images/7/71/PAI.png" width="32"></a></span><br><a href="../pages/personal-ai-f7001737203e.html" title="Personal AI" rel="noopener noreferrer">Personal AI</a>
 </th>
 <td>A Personal AI is a commercially available computer program downloaded to a pAI device, meant to act as a companion. They generally can't do much else.
 </td>
 <th>Very Easy
 </th></tr>
 <tr>
-<th><span class="mw-default-size"><a href="../pages/maintenance-drone-7db271ea9c68.html" rel="noopener noreferrer" title="Maintenance Drone"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/90/MaintenanceDrone.png" width="64"/></a></span><br/><a href="../pages/maintenance-drone-7db271ea9c68.html" rel="noopener noreferrer" title="Maintenance Drone">Maintenance Drone</a>
+<th><span class="mw-default-size"><a href="../pages/maintenance-drone-7db271ea9c68.html" title="Maintenance Drone" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/90/MaintenanceDrone.png" width="64"></a></span><br><a href="../pages/maintenance-drone-7db271ea9c68.html" title="Maintenance Drone" rel="noopener noreferrer">Maintenance Drone</a>
 </th>
 <td>Maintenance drones are deployed to repair and maintain the ship. They keep the ship running, while avoiding interfering with the crew.
 </td>
@@ -512,93 +525,93 @@
 <th>Difficulty
 </th></tr>
 <tr>
-<th><span><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Traitorling2-nbt.gif" width="64"/></a></span><br/><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey Team</a>
+<th><span><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Traitorling2-nbt.gif" width="64"></a></span><br><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey Team</a>
 </th>
 <td>Actors, with or without a powerful Storyteller, work to create interesting stories centered around the SCCV Horizon and away-sites. They spawn during the special Odyssey gamemode.
 </td>
 <th>Very Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/traitor-f2feacce5bb6.html" rel="noopener noreferrer" title="Traitor"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Traitorling2-nbt.gif" width="64"/></a></span><br/><a href="../pages/traitor-f2feacce5bb6.html" rel="noopener noreferrer" title="Traitor">Traitor</a>
+<th><span><a href="../pages/traitor-f2feacce5bb6.html" title="Traitor" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Traitorling2-nbt.gif" width="64"></a></span><br><a href="../pages/traitor-f2feacce5bb6.html" title="Traitor" rel="noopener noreferrer">Traitor</a>
 </th>
 <td>Traitors spawn as crewmembers, but are given a hidden uplink. They may pursue any goals they like in order to bring interesting conflict to the round.
 </td>
 <th>Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/60/Generic_nukesyndie.png" width="64"/></a></span><br/><a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a>
+<th><span><a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/60/Generic_nukesyndie.png" width="64"></a></span><br><a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a>
 </th>
 <td>A group of four offship antagonists who are given uplinks, an armory, and a ship.
 </td>
 <th>Very Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/0/04/Generic_cultist.gif" width="64"/></a></span><br/><a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a>
+<th><span><a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/0/04/Generic_cultist.gif" width="64"></a></span><br><a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a>
 </th>
 <td>Cultists spawn as crewmembers, but have secretly been initiated into a sinister blood cult. The specifics of their new religion are up to them, but they usually involve horrific ritual sacrifice, forceful conversion/brainwashing, and bloody runes.
 </td>
 <th>Very Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Traitorling2-nbt.gif" width="64"/></a></span><br/><a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a>
+<th><span><a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Traitorling2-nbt.gif" width="64"></a></span><br><a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a>
 </th>
 <td>Changelings spawn as crewmembers, but have secretly been replaced by an undiscovered lifeform with the ability to perfectly mimic organics. They have a wide variety of abilities allowing them to integrate organics into their hivemind and steal their DNA, and can transform their body in many grotesque ways.
 </td>
 <th>Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/revenant-1b94ad0c76e3.html" rel="noopener noreferrer" title="Revenant"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/9/94/Revenant96x.png/64px-Revenant96x.png" width="64"/></a></span><br/><a href="../pages/revenant-1b94ad0c76e3.html" rel="noopener noreferrer" title="Revenant">Revenant</a>
+<th><span><a href="../pages/revenant-1b94ad0c76e3.html" title="Revenant" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/9/94/Revenant96x.png/64px-Revenant96x.png" width="64"></a></span><br><a href="../pages/revenant-1b94ad0c76e3.html" title="Revenant" rel="noopener noreferrer">Revenant</a>
 </th>
 <td>Revenants are extremely rare trans-dimensional entities which can invade the ship from bluespace. They have unique abilities and strange physiology.
 </td>
 <th>Hard
 </th></tr>
 <tr>
-<th><span class="mw-default-size"><a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/4/47/HeistRaider.png" width="64"/></a></span><br/><a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a>
+<th><span class="mw-default-size"><a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/4/47/HeistRaider.png" width="64"></a></span><br><a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a>
 </th>
 <td>A group of poorly-equipped offship antagonists, given some gear and a ship.
 </td>
 <th>Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Operative"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/66/SpaceNinja.png" width="64"/></a></span><br/><a href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Operative">Operative</a>
+<th><span><a href="../pages/operative-cdb377b65d5c.html" title="Operative" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/6/66/SpaceNinja.png" width="64"></a></span><br><a href="../pages/operative-cdb377b65d5c.html" title="Operative" rel="noopener noreferrer">Operative</a>
 </th>
 <td>A pair of offship antagonists equipped from a selection of highly-advanced hardsuits and weaponry.
 </td>
 <th>Medium / Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/4/45/Generic-techno.png" width="64"/></a></span><br/><a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a>
+<th><span><a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/4/45/Generic-techno.png" width="64"></a></span><br><a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a>
 </th>
-<td>An offship antagonist equipped with a "Core," a highly advanced and probably-not-magical piece of equipment which gives the wearer fantastic power.<br/><b>Raider Technos:</b> A group of Technomancers. Each holds less power individually, but there is strength in numbers.
+<td>An offship antagonist equipped with a "Core," a highly advanced and probably-not-magical piece of equipment which gives the wearer fantastic power.<br><b>Raider Technos:</b> A group of Technomancers. Each holds less power individually, but there is strength in numbers.
 </td>
 <th>Medium / Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/loner-137724e73bdf.html" rel="noopener noreferrer" title="Loner"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Traitorling2-nbt.gif" width="64"/></a></span><br/><a href="../pages/loner-137724e73bdf.html" rel="noopener noreferrer" title="Loner">Loner</a>
+<th><span><a href="../pages/loner-137724e73bdf.html" title="Loner" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Traitorling2-nbt.gif" width="64"></a></span><br><a href="../pages/loner-137724e73bdf.html" title="Loner" rel="noopener noreferrer">Loner</a>
 </th>
 <td>A lone offship antagonist equipped with strange psionic power and the ability to absorb energy from another person's Zona Bovinae.
 </td>
 <th>Medium / Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/borer-d557365cabe1.html" rel="noopener noreferrer" title="Borer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/1/1c/Borer.png" width="64"/></a></span><br/><a href="../pages/borer-d557365cabe1.html" rel="noopener noreferrer" title="Borer">Borer</a>
+<th><span><a href="../pages/borer-d557365cabe1.html" title="Borer" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/1/1c/Borer.png" width="64"></a></span><br><a href="../pages/borer-d557365cabe1.html" title="Borer" rel="noopener noreferrer">Borer</a>
 </th>
 <td>A strange parasite which may parasitize a host, allowing them to reproduce in exchange for giving their host psionic power.
 </td>
 <th>Medium / Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Traitorling2-nbt.gif" width="64"/></a></span><br/><a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a>
+<th><span><a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Traitorling2-nbt.gif" width="64"></a></span><br><a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a>
 </th>
 <td>Vampires spawn as crewmembers, but hide a terrible thirst for blood and strange powers. They use blood to keep themselves from falling into a frenzy and to fuel their power. They can convert organics into thralls, or into more vampires.
 </td>
 <th>Very Hard
 </th></tr>
 <tr>
-<th><span><a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Traitorling2-nbt.gif" width="64"/></a></span><br/><a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionaries/Loyalists</a>
+<th><span><a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/31/Traitorling2-nbt.gif" width="64"></a></span><br><a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionaries/Loyalists</a>
 </th>
-<td><b>Revolutionaries:</b> Revolutionaries start as crew, either beginning their revolt or being convinced by one of the heads of the movement. They take issue with the current state of affairs, and wish to bring change in some way.<br/><b>Loyalists:</b> Loyalists start as crew, either beginning as a stalwart fan of the SCC or being convinced by one of the heads of the movement. They take issue with the revolution, and will attempt to bring it to heel by any means necessary. They often drive the conflict by exacerbating the issues of the Revolutionaries.
+<td><b>Revolutionaries:</b> Revolutionaries start as crew, either beginning their revolt or being convinced by one of the heads of the movement. They take issue with the current state of affairs, and wish to bring change in some way.<br><b>Loyalists:</b> Loyalists start as crew, either beginning as a stalwart fan of the SCC or being convinced by one of the heads of the movement. They take issue with the revolution, and will attempt to bring it to heel by any means necessary. They often drive the conflict by exacerbating the issues of the Revolutionaries.
 </td>
 <th>Hard
 </th></tr></tbody></table></div>
@@ -612,19 +625,23 @@
 <th>Difficulty
 </th></tr>
 <tr>
-<th><span class="mw-default-size"><a href="../pages/merchant-1da9a0427225.html" rel="noopener noreferrer" title="Merchant"><img alt="" class="mw-file-element" height="70" loading="lazy" src="https://wiki.aurorastation.org/images/1/10/Genericmerchant2.png" width="64"/></a></span><br/><a href="../pages/merchant-1da9a0427225.html" rel="noopener noreferrer" title="Merchant">Merchant</a>
+<th><span class="mw-default-size"><a href="../pages/merchant-1da9a0427225.html" title="Merchant" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="70" loading="lazy" src="https://wiki.aurorastation.org/images/1/10/Genericmerchant2.png" width="64"></a></span><br><a href="../pages/merchant-1da9a0427225.html" title="Merchant" rel="noopener noreferrer">Merchant</a>
 </th>
 <td>Merchants are licensed to dock with the SCCV Horizon and sell their wares, but they only spawn during some rounds.
 </td>
 <th>Medium
 </th></tr>
 <tr>
-<th><span><a href="../pages/guide-to-ghost-roles-7ab6b6e7c44f.html" rel="noopener noreferrer" title="Guide to Ghost Roles"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/e/ec/EmergencyResponseTeam.png" width="64"/></a></span><br/><a href="../pages/guide-to-ghost-roles-7ab6b6e7c44f.html" rel="noopener noreferrer" title="Guide to Ghost Roles">Ghost Roles</a>
+<th><span><a href="../pages/guide-to-ghost-roles-7ab6b6e7c44f.html" title="Guide to Ghost Roles" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/e/ec/EmergencyResponseTeam.png" width="64"></a></span><br><a href="../pages/guide-to-ghost-roles-7ab6b6e7c44f.html" title="Guide to Ghost Roles" rel="noopener noreferrer">Ghost Roles</a>
 </th>
 <td>Ghost roles vary wildly depending on sector, ranging from independents, to corporate employees, to representatives of the Orion Spur's nations.
 </td>
 <th>Easy to Hard
 </th></tr></tbody></table></div>
+
+
+
+
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php?title=Jobs">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

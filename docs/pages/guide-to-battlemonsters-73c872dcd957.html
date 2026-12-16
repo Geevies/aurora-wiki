@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Battlemonsters · Aurora Information Uplink</title>
-  <link rel="stylesheet" href="../assets/guides-editor.css?v=ebe19e52e990">
-  <script type="module" src="../assets/guides-editor.js?v=b2ce41c73d72"></script>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=9de05de85db8">
+  <script type="module" src="../assets/guides-editor.js?v=71824fc0b92d"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,19 @@
           <button type="button" data-command="insertUnorderedList">Bullets</button>
           <button type="button" data-command="insertOrderedList">Numbered list</button>
           <button type="button" data-command="createLink">Link</button>
+          <label>Heading <select id="guides-heading">
+            <option value="">Style</option><option value="p">Paragraph</option>
+            <option value="h2">Heading 2</option><option value="h3">Heading 3</option>
+            <option value="h4">Heading 4</option><option value="h5">Heading 5</option>
+            <option value="h6">Heading 6</option>
+          </select></label>
+          <button type="button" id="guides-image">Image</button>
+        </div>
+        <div id="guides-image-panel" hidden>
+          <label>Image URL <input type="text" id="guides-image-url" inputmode="url"></label>
+          <label>Alt text <input type="text" id="guides-image-alt"></label>
+          <button type="button" id="guides-image-apply">Apply image</button>
+          <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
@@ -62,8 +75,8 @@
         <p id="guides-message" role="status"></p>
       </div>
     </section>
-    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Determining_Rules">Determining Rules</a></li><li><a href="#Sportsmanship_Rules">Sportsmanship Rules</a></li><li><a href="#Quick_Glossary">Quick Glossary</a></li><li><a href="#During_Your_Turn">During Your Turn</a></li><li><a href="#Actions">Actions</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en">
-<h2><span class="mw-headline" id="Determining_Rules">Determining Rules</span></h2><div data-guides-section="Determining_Rules" data-section-label="Determining Rules">
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Determining_Rules">Determining Rules</a></li><li><a href="#Sportsmanship_Rules">Sportsmanship Rules</a></li><li><a href="#Quick_Glossary">Quick Glossary</a></li><li><a href="#During_Your_Turn">During Your Turn</a></li><li><a href="#Actions">Actions</a></li><li><a href="#Sub-Actions">Sub-Actions</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en">
+<h2><span class="mw-headline" id="Determining_Rules">Determining Rules</span></h2>
 <p>The priority in which rules are enforced is the following order, from highest priority to lowest priority:
 </p>
 <ul><li><b>Rules agreed upon by both players BEFORE the game starts. If a rule is added, modified, or removed, then it is not an Official Battle Monsters Game.</b></li>
@@ -71,7 +84,7 @@
 <li><b>Rules enforced by this manual.</b></li></ul>
 <p>If in the event that two rules introduced by special effects contradict with each other, the card that was played last should receive priority unless stated otherwise by either cards.
 </p>
-</div><h2><span class="mw-headline" id="Sportsmanship_Rules">Sportsmanship Rules</span></h2><div data-guides-section="Sportsmanship_Rules" data-section-label="Sportsmanship Rules">
+<h2><span class="mw-headline" id="Sportsmanship_Rules">Sportsmanship Rules</span></h2>
 <p>No contact should be made with the other player or their cards. If illegal contact is made with the player or their cards, the offender is disqualified. Hand contact with your opponent's cards can only occur if a special effect or an additional rule is put into play, such as temporarily borrowing cards.
 Illegal Contact Includes, but is not limited to:
 </p>
@@ -89,7 +102,7 @@ Unfair Advantages Include, but is not limited to:
 <li><b>Unlicensed and/or unauthorized modification of cards.</b></li>
 <li><b>Manipulation of your opponent's physical well-being.</b></li>
 <li><b>Using unapproved technology. A list of approved technology can be found on the company website www.battlemonsters.bm.</b></li></ul>
-</div><h2><span class="mw-headline" id="Quick_Glossary">Quick Glossary</span></h2><div data-guides-section="Quick_Glossary" data-section-label="Quick Glossary">
+<h2><span class="mw-headline" id="Quick_Glossary">Quick Glossary</span></h2>
 <ul><li><b>Game, or Duel:</b></li></ul>
 <p>A game of Battle Monsters, where cards do battle with each other inside a field. The game is won when the opponent's lives reach 0, or if the opponent runs out of cards in their deck.
 </p>
@@ -216,24 +229,24 @@ See section "Summoning Cards" for more information.
 </p><p>Monster cards cannot be placed face down if they were placed face down before, unless stated otherwise by special effects.
 </p><p>Trap cards in this position are triggered when the conditions are met. They can be attacked by monsters.
 </p><p>Spell cards in this position are not applied until they are put face up. They can be attacked by monsters.
-</p><p><br/>
+</p><p><br>
 </p>
-</div><h2><span class="mw-headline" id="During_Your_Turn">During Your Turn</span></h2><div data-guides-section="During_Your_Turn" data-section-label="During Your Turn">
+<h2><span class="mw-headline" id="During_Your_Turn">During Your Turn</span></h2>
 <p>There are many actions and sub-actions you can perform during your turn. Actions refer to moves that take up your turn, and sub-actions refer to moves that do not. You're limited to only 1 action per round, and the number of sub-actions you can perform is based on each card.
 </p>
-</div><h3><span class="mw-headline" id="Actions">Actions</span></h3><div data-guides-section="Actions" data-section-label="Actions">
+<h3><span class="mw-headline" id="Actions">Actions</span></h3>
 <p>There are 3 actions you can perform; Draw Card, Discard Card, Skip. Performing one of these actions signals the opponent that you are finished your turn and you cannot perform an action until it is your turn again, or if a special effect says otherwise. You can perform sub-actions before perform an action, but NOT after.
 </p>
 <ul><li><b>Draw Card</b> - allows you to draw 1 card from your supply deck. Drawing cards triggered from special effects does not count towards ending your turn, unless otherwise specified.</li></ul>
 <ul><li><b>Discard Card</b> - allows you to discard 1 card from your hand to your graveyard. In most situations, you will never need to do this, as you're allowed to hold an unlimited number of cards. Special effects that involve the card being sent to the graveyard WILL NOT trigger.</li></ul>
 <ul><li><b>Skip</b> - allows you to skip drawing a card. Again, in most situations you will never need to do this, however players may be forced to skip a turn if they cannot draw any more cards.</li></ul>
-</div><h4><span class="mw-headline" id="Sub-Actions">Sub-Actions</span></h4><div data-guides-section="Sub-Actions" data-section-label="Sub-Actions">
+<h4><span class="mw-headline" id="Sub-Actions">Sub-Actions</span></h4>
 <p>	There are 4 sub-actions you can perform; Reveal, Attack, Switch Mode, and Summon Card. All sub-actions are limited to one per card. Note that sub-actions caused by special effects don't count towards the sub-action limit.
 </p>
 <ul><li><b>Reveal</b> - allows you to change a face down card to a face up card. Note that cards cannot be concealed again unless stated otherwise by a special effect.</li></ul>
 <ul><li><b>Attack</b> - allows you to attack with a card. Only monster cards can attack, and each monster card can attack only once per turn. Cards cannot attack on the turn they are summoned or revealed unless stated otherwise by a special effect.</li></ul>
 <ul><li><b>Switch Mode</b> - allows you to switch between attack and defense mode. Remember, you're only allowed to one sub-action per card which means you cannot attack with cards switched to attack mode until the next turn, and you cannot put cards in defense mode on the same turn they were revealed.</li></ul>
-<ul><li><b>Summon Card</b> - allows you to summon a card from your hand to the field. Cards can be summoned face down or face up, sideways or vertical, as outlined in "Summoning Cards". You're allowed to summon as many monsters to the field at once, and a card summon does not take up a sub-action for that card, meaning you can summon a card in defence mode, but then move it to attack mode.</li></ul></div></div></article></div></main>
+<ul><li><b>Summon Card</b> - allows you to summon a card from your hand to the field. Cards can be summoned face down or face up, sideways or vertical, as outlined in "Summoning Cards". You're allowed to summon as many monsters to the field at once, and a card summon does not take up a sub-action for that card, meaning you can summon a card in defence mode, but then move it to attack mode.</li></ul></div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Battlemonsters">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>
     <div class="credits"><p>Article by <a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Battlemonsters&amp;action=history">Aurora wiki contributors</a>. <a href="https://wiki.aurorastation.org/index.php?title=Guide_to_Battlemonsters&amp;oldid=9729">Source revision 9729</a> · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Battlemonsters">Current article</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a> where indicated.</p><p>Formatting, navigation and presentation adapted for this mirror. Images load from their original sources. Individual media may carry separate terms.</p><p>Archived by <a href="https://archive.org/details/wiki-wiki.aurorastation.org-20250921">WikiTeam export</a> on 2025-09-21.</p></div></div>

@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Help:Style guide · Aurora Information Uplink</title>
-  <link rel="stylesheet" href="../assets/guides-editor.css?v=ebe19e52e990">
-  <script type="module" src="../assets/guides-editor.js?v=b2ce41c73d72"></script>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=9de05de85db8">
+  <script type="module" src="../assets/guides-editor.js?v=71824fc0b92d"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,19 @@
           <button type="button" data-command="insertUnorderedList">Bullets</button>
           <button type="button" data-command="insertOrderedList">Numbered list</button>
           <button type="button" data-command="createLink">Link</button>
+          <label>Heading <select id="guides-heading">
+            <option value="">Style</option><option value="p">Paragraph</option>
+            <option value="h2">Heading 2</option><option value="h3">Heading 3</option>
+            <option value="h4">Heading 4</option><option value="h5">Heading 5</option>
+            <option value="h6">Heading 6</option>
+          </select></label>
+          <button type="button" id="guides-image">Image</button>
+        </div>
+        <div id="guides-image-panel" hidden>
+          <label>Image URL <input type="text" id="guides-image-url" inputmode="url"></label>
+          <label>Alt text <input type="text" id="guides-image-alt"></label>
+          <button type="button" id="guides-image-apply">Apply image</button>
+          <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
@@ -66,19 +79,19 @@
 <tbody><tr>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a href="../pages/help-contents-14b53ade4eff.html" rel="noopener noreferrer" title="Help:Contents">Contents</a>
+<tbody><tr><td class="button"><a href="../pages/help-contents-14b53ade4eff.html" title="Help:Contents" rel="noopener noreferrer">Contents</a>
 </td>
 </tr></tbody></table>
 </td>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a href="../pages/help-basic-editing-guide-612f5685e2f1.html" rel="noopener noreferrer" title="Help:Basic Editing Guide">Beginner's Guide</a>
+<tbody><tr><td class="button"><a href="../pages/help-basic-editing-guide-612f5685e2f1.html" title="Help:Basic Editing Guide" rel="noopener noreferrer">Beginner's Guide</a>
 </td>
 </tr></tbody></table>
 </td>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a class="new" href="https://wiki.aurorastation.org/index.php?title=Help:Navigation&amp;action=edit&amp;redlink=1" rel="noopener noreferrer" title="Help:Navigation (page does not exist)">Navigation</a>
+<tbody><tr><td class="button"><a class="new" href="https://wiki.aurorastation.org/index.php?title=Help:Navigation&amp;action=edit&amp;redlink=1" title="Help:Navigation (page does not exist)" rel="noopener noreferrer">Navigation</a>
 </td>
 </tr></tbody></table>
 </td>
@@ -103,7 +116,7 @@
 </td>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a href="../pages/help-images-8cdf0e2d71cc.html" rel="noopener noreferrer" title="Help:Images">Images</a>
+<tbody><tr><td class="button"><a href="../pages/help-images-8cdf0e2d71cc.html" title="Help:Images" rel="noopener noreferrer">Images</a>
 </td>
 </tr></tbody></table>
 </td>
@@ -114,68 +127,69 @@
 </tr></tbody></table>
 </td>
 </tr>
-</tbody></table></div><div data-guides-section="intro" data-section-label="Introduction">
+</tbody></table></div>
 <p>This article explains how to create articles, both lore and gameplay guides, that are clear and informative to a player. Much of this guide is taken from Wikipedia's <a class="external text" href="https://en.wikipedia.org/wiki/Wikipedia:Writing_better_articles" rel="noopener noreferrer">guide to writing better articles</a>, and has been parsed down for better relevancy to Space Station 13 and Aurorastation.
 </p>
-</div><h2><span class="mw-headline" id="Structure_of_the_Article">Structure of the Article</span></h2><div data-guides-section="Structure_of_the_Article" data-section-label="Structure of the Article">
+
+<h2><span class="mw-headline" id="Structure_of_the_Article">Structure of the Article</span></h2>
 <p>Good articles start with introductions, continue with a clear structure, and end with standard navigation boxes and categories. Articles start with a lead section summarising the most important points of the topic. The lead section is the first part of the article; it comes above the first header, and may contain a lead image which is representative of the topic. In a lore article, it may contain a lead image and/or an infobox that provides a few key facts, such as locations, languages, and species. As a rough guide to size, a lead section should generally contain no more than four well-composed paragraphs.
 </p>
-</div><h3><span class="mw-headline" id="Paragraphs">Paragraphs</span></h3><div data-guides-section="Paragraphs" data-section-label="Paragraphs">
+<h3><span class="mw-headline" id="Paragraphs">Paragraphs</span></h3>
 <p>Paragraphs should be short enough to be readable, but long enough to develop an idea. Paragraphs should deal with a particular point or idea. All the sentences within a paragraph should revolve around the same topic. When the topic changes, a new paragraph should be started. Overly long paragraphs should be split up, as long as the cousin paragraphs keep the idea in focus.
 </p>
-</div><h3><span class="mw-headline" id="Headings">Headings</span></h3><div data-guides-section="Headings" data-section-label="Headings">
+<h3><span class="mw-headline" id="Headings">Headings</span></h3>
 <p>Headings help clarify articles and create a structure shown in the table of contents. Headings are hierarchical. The article's title uses a <b>level 1 heading</b>, so you should start with a level 2 heading <code>==Heading==</code>) and follow it with lower levels: <code>===Subheading===</code>, <code>====Subsubheading====</code>, and so forth. Whether extensive subtopics should be kept on one page or moved to individual pages is a matter of personal judgment.
 </p>
-</div><h3><span class="mw-headline" id="Table_of_contents">Table of contents</span></h3><div data-guides-section="Table_of_contents" data-section-label="Table of contents">
+<h3><span class="mw-headline" id="Table_of_contents">Table of contents</span></h3>
 <p>The table of contents contains links to direct a reader to a specific section of the article. By default, the table of contents will drift to the left. To move the table of contents to the right, use {{toc_right}}. To get rid of a table of contents entirely, place __NO TOC__ at the top of the page. A long page should use the {{TOC Hidden}} template. Place TOC templates at the bottom of the introductory paragraph.
 </p>
-</div><h2><span class="mw-headline" id="Writing_Gameplay_Guides">Writing Gameplay Guides</span></h2><div data-guides-section="Writing_Gameplay_Guides" data-section-label="Writing Gameplay Guides">
+<h2><span class="mw-headline" id="Writing_Gameplay_Guides">Writing Gameplay Guides</span></h2>
 <ol><li>Consult an expert on the gameplay. Even if you consider yourself an especially good player, errors can still surface. Ensure you have someone to proof-read your article who is aware of the mechanics behind it.</li>
 <li>Keep your explanations as succinct as possible. Use short, simple sentences and clear language. Ensure your guide is free of grammatical errors, run-on sentences, and other information-obscuring errata.</li>
 <li>Do not include bugs, exploits, or other unintended behavior in the guide.</li>
 <li>Use bold to emphasize <b>lifesaving information</b>. Use italics to put <i>stress</i> on a word, or differentiate it from a proceeding or succeeding statement.</li>
 <li>Provide a brief explanation of a technical term when it first appears.</li>
 <li>Do not use the most effective method in a guide. Provide and encourage room for exploration of different or better methods.</li></ol>
-</div><h2><span class="mw-headline" id="Writing_Lore_Pages">Writing Lore Pages</span></h2><div data-guides-section="Writing_Lore_Pages" data-section-label="Writing Lore Pages">
-<p>As stated on the <a href="../pages/wiki-staff-guidelines-2fda6715edc2.html" rel="noopener noreferrer" title="Wiki Staff Guidelines">Wiki Staff Guidelines</a> page, it is required that work-in-progress pages be avoided. In practice, what this means is that a wiki page should have each section filled out and ready to present before being pushed to the wiki. There should be no "finish later" or "WIP" text under a section. However, elements of the section can be expanded upon after their release.
+<h2><span class="mw-headline" id="Writing_Lore_Pages">Writing Lore Pages</span></h2>
+<p>As stated on the <a href="../pages/wiki-staff-guidelines-2fda6715edc2.html" title="Wiki Staff Guidelines" rel="noopener noreferrer">Wiki Staff Guidelines</a> page, it is required that work-in-progress pages be avoided. In practice, what this means is that a wiki page should have each section filled out and ready to present before being pushed to the wiki. There should be no "finish later" or "WIP" text under a section. However, elements of the section can be expanded upon after their release.
 </p><p>Lore pages should be proofread by the lore team they apply to to ensure no continuity errors, spelling mistakes, or grammatical errors (or at least as few as possible) make it to the live page. The Lore Team Administration can also be consulted for large, wide-ranging changes, but this is not strictly necessary. Sections in a lore page should strive to stay at or below four paragraphs. If they extend over four paragraphs, the section in question should be trimmed, moved to its own page (if a faction page or capital planet), or sectioned under a collapsible box.
 </p><p>Writers should strive to avoid hard numbers on population. Percentages are generally acceptable when describing a demographic.
 </p><p>The tone of a lore page should remain should remain <b>formal</b>, <b>impersonal</b>, and <b>dispassionate</b>. Ambiguity in in-universe events or history can remain present, and is strongly encouraged to be included.
 </p><p>The exception to this tone is <b>quotes</b>, which should be limited to one per section. They should generally be formatted with the quote (in quotation marks) in italics, a hyphen, the name and occupation the quote is attributed to, and the context of the quote. An example is:
 </p>
-</div><center><i>“The people of Biesel could all collectively protest for a century. It still won’t change anything, because power in the Republic does not lie with people. It lies with corporations.”</i> - Hugo Beasley, “A Himean In Mendell City”, released 2464</center><div data-guides-section="Writing_Lore_Pages--2" data-section-label="Writing Lore Pages (2)">
+<center><i>“The people of Biesel could all collectively protest for a century. It still won’t change anything, because power in the Republic does not lie with people. It lies with corporations.”</i> - Hugo Beasley, “A Himean In Mendell City”, released 2464</center>
 <p>The year the quote is from is relevant if the quote is from a "published work", such as a book or movie. If the quoted individual is deceased, their date of birth and death should be next to their name, as exemplified:
 </p>
-</div><center><i>“I think there are better ways to build a society than draining the life and light from its best citizens.”</i> - Mahmud ibn Amin (2328 - 2419), physicist and second leader of “Project Hubris”</center><div data-guides-section="Writing_Lore_Pages--3" data-section-label="Writing Lore Pages (3)">
+<center><i>“I think there are better ways to build a society than draining the life and light from its best citizens.”</i> - Mahmud ibn Amin (2328 - 2419), physicist and second leader of “Project Hubris”</center>
 <p>In lore wiki articles, the usage of <b>bold text</b> to denote emphasis on written dates or persons should be avoided. One exception is the name of the subject within the introductory paragraph of the article, such as:
 </p>
-</div><center>In the core worlds of Humanity’s power and built upon the center of the largest phoron deposits in the known galaxy, the <b>Federal Republic of Biesel</b> is an independent state and the economic and social centre of the Orion Spur.</center><div data-guides-section="Writing_Lore_Pages--4" data-section-label="Writing Lore Pages (4)">
+<center>In the core worlds of Humanity’s power and built upon the center of the largest phoron deposits in the known galaxy, the <b>Federal Republic of Biesel</b> is an independent state and the economic and social centre of the Orion Spur.</center>
 <p>If a section is elaborated on further on a larger page, the link to the page should be underneath the header of the section and italicised. It should look like:
 </p>
-</div><center><i>See also: <a href="../pages/republic-culture-and-society-c426be4ecd3f.html" rel="noopener noreferrer" title="Biesellite Culture and Society">Biesellite Culture and Society</a></i></center>
-<h3><span class="mw-headline" id="Planet_and_Faction_Pages">Planet and Faction Pages</span></h3><div data-guides-section="Planet_and_Faction_Pages" data-section-label="Planet and Faction Pages">
+<center><i>See also: <a href="../pages/republic-culture-and-society-c426be4ecd3f.html" title="Biesellite Culture and Society" rel="noopener noreferrer">Biesellite Culture and Society</a></i></center>
+<h3><span class="mw-headline" id="Planet_and_Faction_Pages">Planet and Faction Pages</span></h3>
 <p>A full, complete planet or faction page should have the following sections:
 </p>
 <ul><li>A brief introductory paragraph, summarising basic elements of the subject. <b>Do not put an "Overview" header over this paragraph</b>.</li>
 <li>If the page is a faction, <b>Population and Planets</b>, in which the planets of the faction are listed and described in brief.</li>
 <li><b>History</b>, in which the planet/faction's history is explained</li>
 <li><b>Environment</b>, in which the planet's landscape, general climate, and basic atmospheric composition is explained
-<ul><li>An environment section is also where the planet's continents and its star system should be elaborated upon, provided its system does not have its own page (such as <a href="../pages/tau-ceti-8a042fcc6dc8.html" rel="noopener noreferrer" title="Tau Ceti">Tau Ceti</a> or <a href="../pages/sol-361847a8cfe5.html" rel="noopener noreferrer" title="Sol">Sol</a>).</li></ul></li>
+<ul><li>An environment section is also where the planet's continents and its star system should be elaborated upon, provided its system does not have its own page (such as <a href="../pages/tau-ceti-8a042fcc6dc8.html" title="Tau Ceti" rel="noopener noreferrer">Tau Ceti</a> or <a href="../pages/sol-361847a8cfe5.html" title="Sol" rel="noopener noreferrer">Sol</a>).</li></ul></li>
 <li><b>Economy</b>, in which the planet/faction's economy is elaborated upon. Currencies, industries, employment, and megacorporate involvement should be included here. Megacorporate involvement should have approval from the Lore Team Administration. If the planet/faction has its own corporations, these do not need to be approved by the Lore Team Administration unless they are involved with the megacorporations.</li>
 <li><b>Politics and Government</b>, in which the planet/faction's governmental system should be elaborated on. Political parties and common ideologies can be included. Note that if a planet is already part of a faction, they do not require a Politics and Government section (but it can be included if relevant).</li>
 <li><b>Culture and Demographics</b>, in which the general culture and attitudes of the planet are expanded on. This is the widest-ranging section of the page; it is where content such as cuisine, language, societal attitudes, media, common sayings, architecture, art, fashion, etc. can be placed under. If a digression on a specific aspect of culture extends for more than <b>two (2) paragraphs</b>, it should be placed under a subheading.
-<ul><li>If the planet has a significant population of immigrants, whether they be humans from another nation or aliens, this can be placed under a subheading. The relevant page describing the species abroad should be linked, such as <a href="../pages/skrell-abroad-59022be502fd.html" rel="noopener noreferrer" title="Skrell Abroad">Skrell Abroad</a> or <a href="../pages/unathi-abroad-88c571c2896e.html" rel="noopener noreferrer" title="Unathi Abroad">Unathi Abroad</a>. Make sure to consult with the relevant lore team when including demographics from alien species teams.
+<ul><li>If the planet has a significant population of immigrants, whether they be humans from another nation or aliens, this can be placed under a subheading. The relevant page describing the species abroad should be linked, such as <a href="../pages/skrell-abroad-59022be502fd.html" title="Skrell Abroad" rel="noopener noreferrer">Skrell Abroad</a> or <a href="../pages/unathi-abroad-88c571c2896e.html" title="Unathi Abroad" rel="noopener noreferrer">Unathi Abroad</a>. Make sure to consult with the relevant lore team when including demographics from alien species teams.
 <ul><li><b>Crime</b>, if included, should also be placed under a subheading in Culture and Demographics.</li></ul></li></ul></li>
 <li><b>Military</b>, in which the planet/faction's military and armed forces are described. This includes branches, general actions, and structure. If the planet is part of a larger faction, this section is not required.</li>
 <li><b>Technology</b>, in which the planet/faction's notable technological advances or specializations are expanded on. If the planet is part of a larger faction, this section is not required.</li>
 <li>If the page is a planet, <b>Major Cities/Population Centres</b>, where a number of major population centres can be described in brief. This should range from one to two paragraphs. Not applicable to faction pages.</li></ul>
-</div><h3><span class="mw-headline" id="Species_Pages">Species Pages</span></h3><div data-guides-section="Species_Pages" data-section-label="Species Pages">
+<h3><span class="mw-headline" id="Species_Pages">Species Pages</span></h3>
 <p>Species pages are structured slightly differently than faction pages, but otherwise the general rules for formatting and style should be observed. Anything relevant to the species that cannot be categorized within these boundaries is permitted to be organized as the author sees fit.
 </p><p>A basic species page should have the following sections:
 </p>
 <ul><li>A brief introductory paragraph, summarising basic elements of the subject. <b>Do not put an "Overview" header over this paragraph</b>.</li>
 <li><b>Heads of Staff</b>, or a section in which the jobs that the species or their subspecies can take are elaborated on.
-<ul><li><b>Relations with Megacorporations</b> is a subsection where the species' relationships with megacorporations, and which ones will employ the species, is elaborated on. Some megacorporations may not employ <a href="../pages/vaurca-593ee911f212.html" rel="noopener noreferrer" title="Vaurca">Vaurca</a> or specifically free <a href="../pages/ipc-331b8ee48fd1.html" rel="noopener noreferrer" title="IPC">IPCs</a>, for example.</li></ul></li>
+<ul><li><b>Relations with Megacorporations</b> is a subsection where the species' relationships with megacorporations, and which ones will employ the species, is elaborated on. Some megacorporations may not employ <a href="../pages/vaurca-593ee911f212.html" title="Vaurca" rel="noopener noreferrer">Vaurca</a> or specifically free <a href="../pages/ipc-331b8ee48fd1.html" title="IPC" rel="noopener noreferrer">IPCs</a>, for example.</li></ul></li>
 <li><b>Mechanics</b>, where the mechanics such as the strengths, weaknesses (such as damage modifiers), language keys, and features are explained in bullet-point form. Non-mechanical traits can also be elaborated on here, but are suggested to be placed in Biology, Culture, or Social.</li>
 <li><b>Biology</b>, in which the species' general appearance, lifespan, internal biology, morphism, colour ranges, and diseases can be elaborated on.</li>
 <li><b>History</b>, in which a brief history of the species is explained; this can be its own page.</li>
@@ -183,26 +197,26 @@
 <ul><li>Language, diet and cuisine, entertainment, media, and holidays should be within this section.</li></ul></li>
 <li><b>Social</b>, in which the species' social workings should be explained. This should likely also have subheadings and multiple pages.
 <ul><li>Societal attitudes, religion, and relationships should go in this section.</li></ul></li>
-<li><b>Politics</b> or <b>Factions</b>, in which the notable factions within the species should be elaborated on. For Vaurcae, this can mention the Hives; for <a href="../pages/skrell-9ad7a2eabe6c.html" rel="noopener noreferrer" title="Skrell">Skrell</a>, the Free Traverse or an expansion on the structure of the Nralakk Federation, etc.</li>
+<li><b>Politics</b> or <b>Factions</b>, in which the notable factions within the species should be elaborated on. For Vaurcae, this can mention the Hives; for <a href="../pages/skrell-9ad7a2eabe6c.html" title="Skrell" rel="noopener noreferrer">Skrell</a>, the Free Traverse or an expansion on the structure of the Nralakk Federation, etc.</li>
 <li><b>Interspecies Relations</b>, in which the species' attitudes towards humanity and other species, as well as any internal strife or differing views, can be documented.</li>
 <li><b>Playing the Species</b>, which is intended to be a more out-of-character guide to how to portray the species for a player writing a species application. This can also be its own page separate from the main species page, depending on the length.</li></ul>
-</div><div class="table-scroll"><table>
+<div class="table-scroll"><table>
 <tbody><tr>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a href="../pages/help-contents-14b53ade4eff.html" rel="noopener noreferrer" title="Help:Contents">Contents</a>
+<tbody><tr><td class="button"><a href="../pages/help-contents-14b53ade4eff.html" title="Help:Contents" rel="noopener noreferrer">Contents</a>
 </td>
 </tr></tbody></table>
 </td>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a href="../pages/help-basic-editing-guide-612f5685e2f1.html" rel="noopener noreferrer" title="Help:Basic Editing Guide">Beginner's Guide</a>
+<tbody><tr><td class="button"><a href="../pages/help-basic-editing-guide-612f5685e2f1.html" title="Help:Basic Editing Guide" rel="noopener noreferrer">Beginner's Guide</a>
 </td>
 </tr></tbody></table>
 </td>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a class="new" href="https://wiki.aurorastation.org/index.php?title=Help:Navigation&amp;action=edit&amp;redlink=1" rel="noopener noreferrer" title="Help:Navigation (page does not exist)">Navigation</a>
+<tbody><tr><td class="button"><a class="new" href="https://wiki.aurorastation.org/index.php?title=Help:Navigation&amp;action=edit&amp;redlink=1" title="Help:Navigation (page does not exist)" rel="noopener noreferrer">Navigation</a>
 </td>
 </tr></tbody></table>
 </td>
@@ -227,7 +241,7 @@
 </td>
 <td>
 <table class="button">
-<tbody><tr><td class="button"><a href="../pages/help-images-8cdf0e2d71cc.html" rel="noopener noreferrer" title="Help:Images">Images</a>
+<tbody><tr><td class="button"><a href="../pages/help-images-8cdf0e2d71cc.html" title="Help:Images" rel="noopener noreferrer">Images</a>
 </td>
 </tr></tbody></table>
 </td>

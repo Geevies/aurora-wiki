@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Chemistry · Aurora Information Uplink</title>
-  <link rel="stylesheet" href="../assets/guides-editor.css?v=ebe19e52e990">
-  <script type="module" src="../assets/guides-editor.js?v=b2ce41c73d72"></script>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=9de05de85db8">
+  <script type="module" src="../assets/guides-editor.js?v=71824fc0b92d"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,19 @@
           <button type="button" data-command="insertUnorderedList">Bullets</button>
           <button type="button" data-command="insertOrderedList">Numbered list</button>
           <button type="button" data-command="createLink">Link</button>
+          <label>Heading <select id="guides-heading">
+            <option value="">Style</option><option value="p">Paragraph</option>
+            <option value="h2">Heading 2</option><option value="h3">Heading 3</option>
+            <option value="h4">Heading 4</option><option value="h5">Heading 5</option>
+            <option value="h6">Heading 6</option>
+          </select></label>
+          <button type="button" id="guides-image">Image</button>
+        </div>
+        <div id="guides-image-panel" hidden>
+          <label>Image URL <input type="text" id="guides-image-url" inputmode="url"></label>
+          <label>Alt text <input type="text" id="guides-image-alt"></label>
+          <button type="button" id="guides-image-apply">Apply image</button>
+          <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
@@ -64,21 +77,21 @@
     </section>
     <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Chemical_Dispenser">Chemical Dispenser</a></li><li><a href="#ChemMaster_3000">ChemMaster 3000</a></li><li><a href="#All-In-One_Grinder">All-In-One Grinder</a></li><li><a href="#Refridgerated_Medicine_Storage">Refridgerated Medicine Storage</a></li><li><a href="#Tools">Tools</a></li><li><a href="#Beakers">Beakers</a></li><li><a href="#Dropper">Dropper</a></li><li><a href="#Science_Goggles">Science Goggles</a></li><li><a href="#Advanced_Mass_Spectrometer">Advanced Mass Spectrometer</a></li><li><a href="#Cryostasis_Beaker">Cryostasis Beaker</a></li><li><a href="#Bluespace_Beaker">Bluespace Beaker</a></li><li><a href="#Metabolism_and_Overdose">Metabolism and Overdose</a></li><li><a href="#Catalysts">Catalysts</a></li><li><a href="#Dispenser_Chemicals">Dispenser Chemicals</a></li><li><a href="#Basic_Medicines">Basic Medicines</a></li><li><a href="#Organ_Regeneratives">Organ Regeneratives</a></li><li><a href="#Detox_and_Side-Effect_Antagonists">Detox and Side-Effect Antagonists</a></li><li><a href="#Painkillers">Painkillers</a></li><li><a href="#Specialized_Medicines">Specialized Medicines</a></li><li><a href="#Resuscitators">Resuscitators</a></li><li><a href="#Cryogenics">Cryogenics</a></li><li><a href="#Psychiatric_Medicines">Psychiatric Medicines</a></li><li><a href="#Narcotics_and_Other_Drugs">Narcotics and Other Drugs</a></li><li><a href="#Poisons">Poisons</a></li><li><a href="#Experimental_Reagents">Experimental Reagents</a></li><li><a href="#Weapons">Weapons</a></li><li><a href="#Miscellaneous_Reagents">Miscellaneous Reagents</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div class="table-scroll"><table>
 <tbody><tr>
-<td><b>Note:</b> This page or section of it is following Mechanics. <b>Do not</b> edit this page unless the changes are reflected in the code as well. <a href="https://wiki.aurorastation.org/index.php/Template:TrailingMechanics" rel="noopener noreferrer" title="Template:TrailingMechanics">Click here for Details</a>
+<td><b>Note:</b> This page or section of it is following Mechanics. <b>Do not</b> edit this page unless the changes are reflected in the code as well. <a href="https://wiki.aurorastation.org/index.php/Template:TrailingMechanics" title="Template:TrailingMechanics" rel="noopener noreferrer">Click here for Details</a>
 </td></tr></tbody></table></div>
 <div>
 </div>
-<div class="mw-heading mw-heading1"><h1 id="Foreword">Foreword</h1></div><div data-guides-section="intro" data-section-label="Introduction">
+<div class="mw-heading mw-heading1"><h1 id="Foreword">Foreword</h1></div>
 <p>Please note that this list <b>does not cover every single chem</b>; it's important to keep in mind that the wiki is not always up to date. If you notice that chemicals are missing, or their information is incorrect, as always please contact a wiki maintainer or staff so that it can be corrected, or better yet submit an edit yourself and wait for it to be approved.
-</p><p>Not every chemical can be legally possessed or used on the ship. Certain restrictions may apply that can result in arrest by <a class="mw-redirect" href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security">Security</a>. For the legal status and restrictions on drugs, see <a href="../pages/drug-law-6fd0c3a2d071.html" rel="noopener noreferrer" title="Drug Law">Drug Law</a>.
+</p><p>Not every chemical can be legally possessed or used on the ship. Certain restrictions may apply that can result in arrest by <a class="mw-redirect" href="../pages/security-officer-0f25834dcaf7.html" title="Security" rel="noopener noreferrer">Security</a>. For the legal status and restrictions on drugs, see <a href="../pages/drug-law-6fd0c3a2d071.html" title="Drug Law" rel="noopener noreferrer">Drug Law</a>.
 </p>
-</div><div class="mw-heading mw-heading1"><h1 id="Chemistry_Equipment">Chemistry Equipment</h1></div>
-<div class="mw-heading mw-heading3"><h3 id="Chemical_Dispenser">Chemical Dispenser</h3></div><div data-guides-section="Chemical_Dispenser" data-section-label="Chemical Dispenser">
+<div class="mw-heading mw-heading1"><h1 id="Chemistry_Equipment">Chemistry Equipment</h1></div>
+<div class="mw-heading mw-heading3"><h3 id="Chemical_Dispenser">Chemical Dispenser</h3></div>
 <p>The Chemical Dispenser is your go-to device for making everything. It's a reagent dispenser, and works the same way as all other dispensers - You put a container into it, in this case a Beaker of some sort, by holding the container in your hand and clicking the dispenser. Then once a container is in, click the dispenser with an empty hand to bring up the menu
 </p><p>The Chemical dispenser can dispense all kinds of elements and chemicals into the beaker. And when you put in the right ingredients for a recipe, they'll automatically react in the beaker and create the result. Some of the things in the dispenser even have effects on their own, without being made into compounds. For a full list of all the things that the dispenser can output, check the <a href="#Dispenser_Chemicals" rel="noopener noreferrer">dispenser section</a>
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="ChemMaster_3000">ChemMaster 3000</h3></div>
-<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Chemmaster.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/95/Chemmaster.gif" width="64"/></a><figcaption></figcaption></figure><div data-guides-section="ChemMaster_3000" data-section-label="ChemMaster 3000"><p>The ChemMaster 3000 is your tool for turning your beakerfuls of medicine, into a useable state, without having to give away your lab equipment. It's also used for analysing the contents of beakers, and for carefully removing parts you want to get rid of, to keep your mixtures pure.
+<div class="mw-heading mw-heading3"><h3 id="ChemMaster_3000">ChemMaster 3000</h3></div>
+<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Chemmaster.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/9/95/Chemmaster.gif" width="64"></a><figcaption></figcaption></figure><p>The ChemMaster 3000 is your tool for turning your beakerfuls of medicine, into a useable state, without having to give away your lab equipment. It's also used for analysing the contents of beakers, and for carefully removing parts you want to get rid of, to keep your mixtures pure.
 </p><p>To start, insert a beaker containing some chemical, and then click it with an empty hand to bring up a menu. In addition to holding a beaker, the ChemMaster can also hold a Pill Bottle (both simultaneously), more on these soon.
 </p><p>The Add to Buffer section is where all the juicy info is. It will show you a list of all the reagents inside the beaker, and their quantities. Beside each one are several options. Analyze will just bring up the description of that chemical, to tell you what it is and does. The rest of the buttons (1,5,10,all,custom) just control how much of that chemical you're going to move to the buffer.
 </p><p>The Buffer is the section between the horizontal lines. Imagine this as chemicals inside the ChemMaster. Once they're here, you can do several things with them.
@@ -94,49 +107,49 @@
 <p>Once you're done making pills and bottles, you'll probably want to make sure your beaker is empty again so you can make something new, if so be sure to transfer everything to the buffer. Once you eject the beaker, everything left in the buffer is destroyed.
 </p><p>If you've made a bottle of pills, don't forget to eject the pill bottle too, and then label it using the Hand Labeller.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="All-In-One_Grinder">All-In-One Grinder</h3></div>
-<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Blender.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/39/Blender.png" width="64"/></a><figcaption></figcaption></figure><div data-guides-section="All-In-One_Grinder" data-section-label="All-In-One Grinder"><p>The Grinder is your tool of choice for breaking down objects into reagents. You can put pills in it, to get back the chemicals they're made of. You can breakdown Phoron Crystals into liquid phoron. You can put fruits, vegetables, meals, meat etc into it as well. The results will be outputted into its beaker, which you can extract and stick in the ChemMaster to work with. It's good for undoing your mistakes if you make pills wrong, or for getting rare compounds (like carpotoxin) out of things that contain them. But making liquid phoron is the most common and important thing you'll use it for. Note that it will not break compounds back down into elements, nothing can do that.
-</p></div><div class="mw-heading mw-heading3"><h3 id="Refridgerated_Medicine_Storage">Refridgerated Medicine Storage</h3></div>
-<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Smartfridge.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/f/fe/Smartfridge.gif" width="64"/></a><figcaption></figcaption></figure><div data-guides-section="Refridgerated_Medicine_Storage" data-section-label="Refridgerated Medicine Storage"><p>A fancy Smart Fridge which exists as a wall block between the chem lab and medicine storage. This fridge is where you should put all the medicines and pills that you make, so that doctors can pick them up for usage. Things can be put in and taken out from all sides of it. It will only accept pills, pill bottles, and glass containers. And it has a nice little interface for dispensing things in quantity. It's also ID locked, and will only allow authorized medical staff to take things out, so anything you place there is safe from the grubby hands of drug-seeking assistants.
-</p></div><div class="mw-heading mw-heading2"><h2 id="Tools">Tools</h2></div><div data-guides-section="Tools" data-section-label="Tools">
+<div class="mw-heading mw-heading3"><h3 id="All-In-One_Grinder">All-In-One Grinder</h3></div>
+<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Blender.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/3/39/Blender.png" width="64"></a><figcaption></figcaption></figure><p>The Grinder is your tool of choice for breaking down objects into reagents. You can put pills in it, to get back the chemicals they're made of. You can breakdown Phoron Crystals into liquid phoron. You can put fruits, vegetables, meals, meat etc into it as well. The results will be outputted into its beaker, which you can extract and stick in the ChemMaster to work with. It's good for undoing your mistakes if you make pills wrong, or for getting rare compounds (like carpotoxin) out of things that contain them. But making liquid phoron is the most common and important thing you'll use it for. Note that it will not break compounds back down into elements, nothing can do that.
+</p><div class="mw-heading mw-heading3"><h3 id="Refridgerated_Medicine_Storage">Refridgerated Medicine Storage</h3></div>
+<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Smartfridge.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/f/fe/Smartfridge.gif" width="64"></a><figcaption></figcaption></figure><p>A fancy Smart Fridge which exists as a wall block between the chem lab and medicine storage. This fridge is where you should put all the medicines and pills that you make, so that doctors can pick them up for usage. Things can be put in and taken out from all sides of it. It will only accept pills, pill bottles, and glass containers. And it has a nice little interface for dispensing things in quantity. It's also ID locked, and will only allow authorized medical staff to take things out, so anything you place there is safe from the grubby hands of drug-seeking assistants.
+</p><div class="mw-heading mw-heading2"><h2 id="Tools">Tools</h2></div>
 <p>Smaller, hand-held things that you'll often use in chemistry.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Beakers">Beakers</h3></div>
-<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Beakerlarge.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/1/12/Beakerlarge.png" width="64"/></a><figcaption></figcaption></figure><div data-guides-section="Beakers" data-section-label="Beakers"><p><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Beaker.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/8/8c/Beaker.png" width="64"/></a></span> Beakers are the most important tool you have. They come in two sizes, normal and large. Normal beakers hold 60u, large beakers hold 120u.
+<div class="mw-heading mw-heading3"><h3 id="Beakers">Beakers</h3></div>
+<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Beakerlarge.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/1/12/Beakerlarge.png" width="64"></a><figcaption></figcaption></figure><p><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Beaker.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/8/8c/Beaker.png" width="64"></a></span> Beakers are the most important tool you have. They come in two sizes, normal and large. Normal beakers hold 60u, large beakers hold 120u.
 </p><p>Normal beakers can be found easily all over medical, and you have a box of six in your lab. Large beakers are much less common, you only have three - two on the tables, and one inside the grinder. They are precious, treasure them.
 </p><p>Beakers are used for putting into the dispenser to mix things, and then into the ChemMaster to make bottles and pills. Sometimes you'll need to use more than one to mix certain tricky things correctly.
 </p><p>If you end up losing them, more beakers can be made at the Autolathe in cargo.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Dropper">Dropper</h3></div>
-<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Dropper1.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/a1/Dropper1.png" width="64"/></a><figcaption></figcaption></figure><div data-guides-section="Dropper" data-section-label="Dropper"><p>Droppers are a simple and occasionally used little tool. Their purpose is being one of very few reagent containers in the game which can transfer less than 5u per click.
+<div class="mw-heading mw-heading3"><h3 id="Dropper">Dropper</h3></div>
+<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Dropper1.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/a/a1/Dropper1.png" width="64"></a><figcaption></figcaption></figure><p>Droppers are a simple and occasionally used little tool. Their purpose is being one of very few reagent containers in the game which can transfer less than 5u per click.
 </p><p>Rightclick it in your hand and choose Set Transfer Amount. You can pick 1/2/3/4/5 units
 Using it on a beaker when it's empty will draw the set quantity of reagents out of that beaker.
 Using it on a beaker when it's not empty, will squeeze its contents out into the beaker.
 </p><p>The precision this affords is useful for a few complicated recipes, and especially for measuring out tiny amounts of phoron or similar valueable ingredients.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Science_Goggles">Science Goggles</h3></div>
-<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:ScienceGoggles.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/4/47/ScienceGoggles.png" width="64"/></a><figcaption></figcaption></figure><div data-guides-section="Science_Goggles" data-section-label="Science Goggles"><p>Science goggles are a completely unnecessary fashion accessory that are supplied on your table in the chemistry lab. They have three functions:
+<div class="mw-heading mw-heading3"><h3 id="Science_Goggles">Science Goggles</h3></div>
+<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:ScienceGoggles.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/4/47/ScienceGoggles.png" width="64"></a><figcaption></figcaption></figure><p>Science goggles are a completely unnecessary fashion accessory that are supplied on your table in the chemistry lab. They have three functions:
 </p><ul><li>They protect against acid splashes, halving damage you take from acid to the face.</li>
 <li>They provide 10% protection against anomalies, which is not relevant to a chemist at all.</li>
 <li>They can be turned on and off to toggle an obnoxious purple overlay. This does literally nothing except make you see purple. The other two effects work regardless of whether the overlay is on.</li></ul>
-</div><div class="mw-heading mw-heading3"><h3 id="Advanced_Mass_Spectrometer">Advanced Mass Spectrometer</h3></div>
-<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Adv_spectrometer.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/c/cf/Adv_spectrometer.png" width="64"/></a><figcaption></figcaption></figure><div data-guides-section="Advanced_Mass_Spectrometer" data-section-label="Advanced Mass Spectrometer"><p>The Advanced Mass Spectrometer is your occasionally used tool for blood toxin testing. Rumour has it there was once a non-advanced Mass Spectrometer, but such a thing is definitely obsolete now.
+<div class="mw-heading mw-heading3"><h3 id="Advanced_Mass_Spectrometer">Advanced Mass Spectrometer</h3></div>
+<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Adv_spectrometer.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/c/cf/Adv_spectrometer.png" width="64"></a><figcaption></figcaption></figure><p>The Advanced Mass Spectrometer is your occasionally used tool for blood toxin testing. Rumour has it there was once a non-advanced Mass Spectrometer, but such a thing is definitely obsolete now.
 </p><p>To use it, take a blood sample from your patient with a syringe, and then use the syringe on the spectrometer. Then switch to it and click it in your hand to read the results. It should tell you the chemicals and quantities that are found in their blood. This is the only way to test blood samples, if you inject a blood sample into a beaker and check it in the ChemMaster, it will only show as blood.
 </p><p>Note that this tool can only be used for blood, if you have a beaker/bottle/syringe of something mysterious that isn't blood and you want to see what's in it, use the ChemMaster instead.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Cryostasis_Beaker">Cryostasis Beaker</h3></div>
-<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Noreact.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Noreact.gif" width="64"/></a><figcaption></figcaption></figure><div data-guides-section="Cryostasis_Beaker" data-section-label="Cryostasis Beaker"><p>The Cryostasis Beaker is an advanced tool that you don't have to begin with. It can only be made in the R&amp;D Lab in science, if you want some you have to ask them for it.
+<div class="mw-heading mw-heading3"><h3 id="Cryostasis_Beaker">Cryostasis Beaker</h3></div>
+<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Noreact.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/d/d2/Noreact.gif" width="64"></a><figcaption></figcaption></figure><p>The Cryostasis Beaker is an advanced tool that you don't have to begin with. It can only be made in the R&amp;D Lab in science, if you want some you have to ask them for it.
 </p><p>The cryostasis beaker holds 60u, and it has the special property of preventing chemical reactions inside it. Any elements or compounds placed into it will not react with each other. If there are any reactions waiting to happen, they'll occur as soon as the contents are transferred into another beaker, or transferred into the buffer of the ChemMaster
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Bluespace_Beaker">Bluespace Beaker</h3></div>
-<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:BluespaceBeaker.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/b7/BluespaceBeaker.gif" width="64"/></a><figcaption></figcaption></figure><div data-guides-section="Bluespace_Beaker" data-section-label="Bluespace Beaker"><p>The Chemist's favourite, a Bluespace Beaker will really make your day. It is another advanced tool that you don't start with, and must request from science. However it's somewhat hard to make, so they may not be able to reliably make them for you.
+<div class="mw-heading mw-heading3"><h3 id="Bluespace_Beaker">Bluespace Beaker</h3></div>
+<figure class="mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:BluespaceBeaker.gif" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/b/b7/BluespaceBeaker.gif" width="64"></a><figcaption></figcaption></figure><p>The Chemist's favourite, a Bluespace Beaker will really make your day. It is another advanced tool that you don't start with, and must request from science. However it's somewhat hard to make, so they may not be able to reliably make them for you.
 </p><p>This high-tech beaker uses reality-distorting bluespace technology to create a tiny pocket dimension for storing chemicals, which in practical terms means it can store a tremendous 300u of reagents inside it, making it 250% of the capacity of a Large Beaker. This allows you to easily make much larger batches of medicine - five bottles at a time.
 </p>
-</div><div class="mw-heading mw-heading1"><h1 id="Infographic_and_Information">Infographic and Information</h1></div>
-<figure class="mw-default-size mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Chemistry_Medical_Aurora.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="115" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/5/54/Chemistry_Medical_Aurora.png/300px-Chemistry_Medical_Aurora.png" width="300"/></a><figcaption>This infographic teaches all of the basic Chems, it is highly recommended you keep it on hand if you're new.</figcaption></figure><div data-guides-section="Bluespace_Beaker--2" data-section-label="Bluespace Beaker (2)">
+<div class="mw-heading mw-heading1"><h1 id="Infographic_and_Information">Infographic and Information</h1></div>
+<figure class="mw-default-size mw-halign-left"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Chemistry_Medical_Aurora.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="115" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/5/54/Chemistry_Medical_Aurora.png/300px-Chemistry_Medical_Aurora.png" width="300"></a><figcaption>This infographic teaches all of the basic Chems, it is highly recommended you keep it on hand if you're new.</figcaption></figure>
 <p>A basic Chem infographic will be provided here, it is recommended to keep it on hand for new players; but beware, it only has the basic necessities of Chemistry, for advanced chems you will have to read further. <i>Note: Spaceacillin has been split into multiple anti-microbials. <a href="#Thetamycin" rel="noopener noreferrer">Thetamycin</a> and <a href="#Cetahydramine" rel="noopener noreferrer">Cetahydramine</a>. Other than that, this infographic is still up to date.</i>
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="Metabolism_and_Overdose">Metabolism and Overdose</h2></div><div data-guides-section="Metabolism_and_Overdose" data-section-label="Metabolism and Overdose">
+<div class="mw-heading mw-heading2"><h2 id="Metabolism_and_Overdose">Metabolism and Overdose</h2></div>
 <p>Most medicines and chemicals designed for use in people have an overdose limit. If a person metabolizes more than this much of the chemical in a short time, they will suffer the overdose effect for that chemical, which is usually a bad thing. Overdose limits vary widely, but the most common value is 20 units.
 </p><p>The most common overdose effect is 'Toxins', the patient will suffer 0.2 points of toxins damage per second, as long as the medicine continues metabolizing in their system. This is only dependent on time, not on the quantity of the dose, so overdosing on medicines that metabolize slowly is far more dangerous, they'll keep poisoning the patient for longer.
 </p><p>It is important to note that metabolism is not the same as just putting the chemicals into a patient. All chemicals that are injected into, or fed to the patient, are stored harmlessly within their body until they can be properly absorbed, or 'metabolized'. This process happens at a variable rate for each chemical, but the most common metabolic rate is 0.2 units per proc, which works out to 0.1u per second
@@ -144,14 +157,14 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 </p><p>Whenever this document mentions the word 'dose', it refers to how much has been metabolized into the patient, not how much has been injected into their blood.
 </p><p>Whenever a patient has fully metabolized all the volume of a drug that is present in their stomach or blood, the dose is instantly cleared, and the drug's effects are stopped.  Even if they had overdosed before, once the dose is cleared its safe to administer more of the same thing.
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="Catalysts">Catalysts</h2></div><div data-guides-section="Catalysts" data-section-label="Catalysts">
+<div class="mw-heading mw-heading2"><h2 id="Catalysts">Catalysts</h2></div>
 <p>Several of the more advanced chemistry recipes take an ingredient (usually phoron) which is marked as (Catalyst)
 </p><p>A Catalyst is a chemical which is required to help a chemical reaction, but does not become part of the finished result. Whenever a recipe involves a catalyst, the catalyst will be left over in the beaker, alongside the finished product. You can use the ChemMaster to extract the catalyst, put it in a bottle, and reuse it later.
 </p>
-</div><div class="mw-heading mw-heading1"><h1 id="Chemicals">Chemicals</h1></div><div data-guides-section="Catalysts--2" data-section-label="Catalysts (2)">
+<div class="mw-heading mw-heading1"><h1 id="Chemicals">Chemicals</h1></div>
 <p>Below this heading are multiple tables detailing each chemical that can be synthesized as well as their recipes and effects, among other things. Unless there is additional text in the overdose column, assume that overdosing on the chemical in question - if it can be overdosed on - will deal minor organ damage to the liver, assuming the liver is still alive to absorb the damage.
 </p>
-</div><div class="toccolours mw-collapsible mw-collapsed">
+<div class="toccolours mw-collapsible mw-collapsed">
 <div class="mw-heading mw-heading2"><h2 id="Dispenser_Chemicals">Dispenser Chemicals</h2></div>
 <p><small><i>Unless otherwise stated, all basic chemicals listed below overdose at 20u. They are also all found in the dispenser, and have no recipe.</i></small>
 </p>
@@ -459,10 +472,10 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 <td>N/A
 </td></tr></tbody></table></div>
 </div></div>
-<div class="mw-heading mw-heading2"><h2 id="Basic_Medicines">Basic Medicines</h2></div><div data-guides-section="Basic_Medicines" data-section-label="Basic Medicines">
+<div class="mw-heading mw-heading2"><h2 id="Basic_Medicines">Basic Medicines</h2></div>
 <p>Basic medicines refers to medications that are either found in first aid kits/around the medbay, or are medicines that are used very, very often, and should be prioritized first-thing. Everything under this heading and beyond - up until the psychiatric medicines section - covers drugs and compounds that are beneficial to the body. Their entries are also color coded: red for brute, yellow for burn, green for toxins, blue for oxygen, lime for radiation, gray for genetic, purple for organs, pink for painkillers!
 </p>
-</div><div class="table-scroll"><table class="wikitable sortable">
+<div class="table-scroll"><table class="wikitable sortable">
 <tbody><tr>
 <th scope="col">Name
 </th>
@@ -707,10 +720,10 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 </td>
 <td>30u, causes itchiness.
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Organ_Regeneratives">Organ Regeneratives</h2></div><div data-guides-section="Organ_Regeneratives" data-section-label="Organ Regeneratives">
+<div class="mw-heading mw-heading2"><h2 id="Organ_Regeneratives">Organ Regeneratives</h2></div>
 <p>Organ regeneratives, as the name implies, refers to medicines that regenerate internal organs specifically. As such their use is a bit niche, but most make for necessary additions to any medbay.
 </p>
-</div><div class="table-scroll"><table class="wikitable sortable">
+<div class="table-scroll"><table class="wikitable sortable">
 <tbody><tr>
 <th scope="col">Name
 </th>
@@ -838,10 +851,10 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 </td>
 <td>15u, bradychardia
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Detox_and_Side-Effect_Antagonists">Detox and Side-Effect Antagonists</h2></div><div data-guides-section="Detox_and_Side-Effect_Antagonists" data-section-label="Detox and Side-Effect Antagonists">
+<div class="mw-heading mw-heading2"><h2 id="Detox_and_Side-Effect_Antagonists">Detox and Side-Effect Antagonists</h2></div>
 <p>This section covers medicines that help <i>prevent</i> organ damage or other harm, rather than treating it outright. Some of these also just cover medicines that can help a patient back onto their feet.
 </p>
-</div><div class="table-scroll"><table class="wikitable sortable">
+<div class="table-scroll"><table class="wikitable sortable">
 <tbody><tr>
 <th scope="col">Name
 </th>
@@ -1075,10 +1088,10 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 </td>
 <td>20u
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Painkillers">Painkillers</h2></div><div data-guides-section="Painkillers" data-section-label="Painkillers">
+<div class="mw-heading mw-heading2"><h2 id="Painkillers">Painkillers</h2></div>
 <p>Specialized medicines used to block pain in an individual. The effectiveness can range from lightly killing pain to causing numbness, however the effectiveness is generally tied with the risk of addiction.
 </p>
-</div><div class="table-scroll"><table class="wikitable sortable">
+<div class="table-scroll"><table class="wikitable sortable">
 <tbody><tr>
 <th scope="col">Name
 </th>
@@ -1211,7 +1224,7 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 <p>Oxycomorphine
 </p>
 </td>
-<td>1 <a href="#Morphine" rel="noopener noreferrer">Morphine</a>, 1 <a href="#Mortaphenyl" rel="noopener noreferrer">Mortaphenyl</a>, 5 Phoron (catalyst) = 2 units<br/><b>OR</b><br/>1 <a href="#Mortaphenyl" rel="noopener noreferrer">Mortaphenyl</a>, 1 <a href="#Tramarine" rel="noopener noreferrer">Tramarine</a>, 5 Phoron (catalyst) = 1 unit
+<td>1 <a href="#Morphine" rel="noopener noreferrer">Morphine</a>, 1 <a href="#Mortaphenyl" rel="noopener noreferrer">Mortaphenyl</a>, 5 Phoron (catalyst) = 2 units<br><b>OR</b><br>1 <a href="#Mortaphenyl" rel="noopener noreferrer">Mortaphenyl</a>, 1 <a href="#Tramarine" rel="noopener noreferrer">Tramarine</a>, 5 Phoron (catalyst) = 1 unit
 </td>
 <td>
 <ul><li>Ludicrously kills pain.</li>
@@ -1231,10 +1244,10 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 </td>
 <td>10u, hallucinations, drugginess, nausea, restricted breathing
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Specialized_Medicines">Specialized Medicines</h2></div><div data-guides-section="Specialized_Medicines" data-section-label="Specialized Medicines">
+<div class="mw-heading mw-heading2"><h2 id="Specialized_Medicines">Specialized Medicines</h2></div>
 <p>Anything semi-common medicine that doesn't really fit into the other categories goes here. These are the niche-est of the niche, and they won't see very frequent use or synthesis.
 </p>
-</div><div class="table-scroll"><table class="wikitable sortable">
+<div class="table-scroll"><table class="wikitable sortable">
 <tbody><tr>
 <th scope="col">Name
 </th>
@@ -1476,10 +1489,10 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 </td>
 <td>20u, dizziness, vomiting
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Resuscitators">Resuscitators</h2></div><div data-guides-section="Resuscitators" data-section-label="Resuscitators">
+<div class="mw-heading mw-heading2"><h2 id="Resuscitators">Resuscitators</h2></div>
 <p>If a patient is in some pretty dire straits, and you've already taken care of the other damage, then these medicines will make sure they don't die. Hopefully. Maybe. If you're quick enough?
 </p>
-</div><div class="table-scroll"><table class="wikitable sortable">
+<div class="table-scroll"><table class="wikitable sortable">
 <tbody><tr>
 <th scope="col">Name
 </th>
@@ -1543,10 +1556,10 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 </td>
 <td>5u, confusion, jitteriness
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Cryogenics">Cryogenics</h2></div><div data-guides-section="Cryogenics" data-section-label="Cryogenics">
+<div class="mw-heading mw-heading2"><h2 id="Cryogenics">Cryogenics</h2></div>
 <p>Cryo tube-specific medications go here. Anything under here is only effective if the patient's body has been chilled significantly.
 </p>
-</div><div class="table-scroll"><table class="wikitable sortable">
+<div class="table-scroll"><table class="wikitable sortable">
 <tbody><tr>
 <th scope="col">Name
 </th>
@@ -1641,10 +1654,10 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 </td>
 <td>5u, genetic damage, severe eye damage
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Psychiatric_Medicines">Psychiatric Medicines</h2></div><div data-guides-section="Psychiatric_Medicines" data-section-label="Psychiatric Medicines">
+<div class="mw-heading mw-heading2"><h2 id="Psychiatric_Medicines">Psychiatric Medicines</h2></div>
 <p>These particular drugs are much more niche in their use compared to the medicines above. They almost exclusively impact the mental state of the patient, either for good or ill, depending on how they're used. Do note that many of the effects being suppressed no longer exist, which means a lot of these medicines serve a roleplay purpose rather than a mechanical one, though any medicines that suppress stuttering and hallucinations do still work.
 </p>
-</div><div class="table-scroll"><table class="wikitable sortable">
+<div class="table-scroll"><table class="wikitable sortable">
 <tbody><tr>
 <th scope="col">Name
 </th>
@@ -1877,10 +1890,10 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 </td>
 <td>20u, pacifies violent intent
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Narcotics_and_Other_Drugs">Narcotics and Other Drugs</h2></div><div data-guides-section="Narcotics_and_Other_Drugs" data-section-label="Narcotics and Other Drugs">
+<div class="mw-heading mw-heading2"><h2 id="Narcotics_and_Other_Drugs">Narcotics and Other Drugs</h2></div>
 <p>Unlike everything above, everything in this heading is more or less harmful to the patient rather than beneficial. Nothing here is outright lethal, but frequent use and high dosages are not recommended! Some of the drugs listed here may even be illegal!
 </p>
-</div><div class="table-scroll"><table class="wikitable sortable">
+<div class="table-scroll"><table class="wikitable sortable">
 <tbody><tr>
 <th scope="col">Name
 </th>
@@ -2092,7 +2105,7 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 <p>Krok Juice
 </p>
 </th>
-<td>1 Iron, 1 Welding Fuel, 2 <a href="../pages/guide-to-drinks-450b0b0afbb7.html#Non-Alcoholic_Drinks" rel="noopener noreferrer" title="Guide to Drinks">Orange Juice</a> = 4 units
+<td>1 Iron, 1 Welding Fuel, 2 <a href="../pages/guide-to-drinks-450b0b0afbb7.html#Non-Alcoholic_Drinks" title="Guide to Drinks" rel="noopener noreferrer">Orange Juice</a> = 4 units
 </td>
 <td>
 <ul><li>If user has no prosthetics:
@@ -2253,7 +2266,7 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 <p>Spectrocybin
 </p>
 </th>
-<td>Only found in Ghost Mushrooms or the <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>.
+<td>Only found in Ghost Mushrooms or the <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>.
 </td>
 <td>
 <ul><li>Causes user to see ghosts</li></ul>
@@ -2290,7 +2303,7 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 <p>Stimm
 </p>
 </th>
-<td>1 Fuel, 5 <a href="https://wiki.aurorastation.org/index.php/Guide_to_Drinks#Coffee_Drinks" rel="noopener noreferrer" title="Guide to Drinks">Rewriter</a> = 6 units
+<td>1 Fuel, 5 <a href="https://wiki.aurorastation.org/index.php/Guide_to_Drinks#Coffee_Drinks" title="Guide to Drinks" rel="noopener noreferrer">Rewriter</a> = 6 units
 </td>
 <td>
 <ul><li>Increases running speed.</li>
@@ -2351,10 +2364,10 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 <td>20u, excessive suggestibility
 </td></tr>
 </tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Poisons">Poisons</h2></div><div data-guides-section="Poisons" data-section-label="Poisons">
+<div class="mw-heading mw-heading2"><h2 id="Poisons">Poisons</h2></div>
 <p>Compared to all of the reagents above, these reagents are without a doubt harmful to the body, and their use is highly regulated. Don't get caught with these!
 </p>
-</div><div class="table-scroll"><table class="wikitable sortable">
+<div class="table-scroll"><table class="wikitable sortable">
 <tbody><tr>
 <th scope="col">Name
 </th>
@@ -2540,10 +2553,10 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 </td>
 <td>20u
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Experimental_Reagents">Experimental Reagents</h2></div><div data-guides-section="Experimental_Reagents" data-section-label="Experimental Reagents">
+<div class="mw-heading mw-heading2"><h2 id="Experimental_Reagents">Experimental Reagents</h2></div>
 <p>These reagents are wholly experimental in nature, and probably should not see widespread use outside of research.
 </p>
-</div><div class="table-scroll"><table class="wikitable sortable">
+<div class="table-scroll"><table class="wikitable sortable">
 <tbody><tr>
 <th scope="col">Name
 </th>
@@ -2583,7 +2596,7 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 <p>Venenum
 </p>
 </th>
-<td>N/A, obtained through <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">less than legitimate means</a>
+<td>N/A, obtained through <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">less than legitimate means</a>
 </td>
 <td>
 <ul><li>Randomizes appearance and name for every unit metabolized.
@@ -2597,10 +2610,10 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 </td>
 <td>N/A
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Weapons">Weapons</h2></div><div data-guides-section="Weapons" data-section-label="Weapons">
+<div class="mw-heading mw-heading2"><h2 id="Weapons">Weapons</h2></div>
 <p>Almost everything under this heading will invariably see use in combat of some sort. Synthesizing these reagents without good reason is pretty good grounds to get booted from your job <s>or the server</s>.
 </p>
-</div><div class="table-scroll"><table class="wikitable sortable">
+<div class="table-scroll"><table class="wikitable sortable">
 <tbody><tr>
 <th scope="col">Name
 </th>
@@ -3060,7 +3073,7 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 <p>Plastic
 </p>
 </th>
-<td>1 <a href="#Polyacid" rel="noopener noreferrer">Polytrinic Acid</a>, 1 <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Plasticide</a> = 1 sheet of plastic
+<td>1 <a href="#Polyacid" rel="noopener noreferrer">Polytrinic Acid</a>, 1 <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Plasticide</a> = 1 sheet of plastic
 </td>
 <td>
 <ul><li>Makes plastic.</li></ul>
@@ -3223,7 +3236,7 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 <td>
 <ul><li>Makes solid uranium from liquid uranium.</li></ul>
 </td>
-<td>A recipe that makes sheets of uranium. You can obtain <a href="#Frost" rel="noopener noreferrer">Frost Oil</a> from <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">ice peppers</a>.
+<td>A recipe that makes sheets of uranium. You can obtain <a href="#Frost" rel="noopener noreferrer">Frost Oil</a> from <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">ice peppers</a>.
 </td>
 <td>N/A
 </td>
@@ -3261,17 +3274,17 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 <tr>
 <td><b>Head of Department</b>
 </td>
-<td><a href="../pages/chief-medical-officer-46d61938acec.html" rel="noopener noreferrer" title="Chief Medical Officer">Chief Medical Officer</a>
+<td><a href="../pages/chief-medical-officer-46d61938acec.html" title="Chief Medical Officer" rel="noopener noreferrer">Chief Medical Officer</a>
 </td></tr>
 <tr>
 <td><b>Personnel</b>
 </td>
-<td><a href="../pages/physician-a8540cd63ed0.html" rel="noopener noreferrer" title="Physician">Physician</a> - <a href="../pages/surgeon-6593566902f3.html" rel="noopener noreferrer" title="Surgeon">Surgeon</a> - <a href="../pages/psychologist-f62c3b20cdde.html" rel="noopener noreferrer" title="Psychologist">Psychologist</a> - <a href="../pages/pharmacist-8bef5e3f6a15.html" rel="noopener noreferrer" title="Pharmacist">Pharmacist</a> - <a class="mw-redirect" href="../pages/paramedic-2c7261dd24da.html" rel="noopener noreferrer" title="Emergency Medical Technician">Emergency Medical Technician</a> - <a href="../pages/medical-intern-405044b785a4.html" rel="noopener noreferrer" title="Medical Intern">Medical Intern</a>
+<td><a href="../pages/physician-a8540cd63ed0.html" title="Physician" rel="noopener noreferrer">Physician</a> - <a href="../pages/surgeon-6593566902f3.html" title="Surgeon" rel="noopener noreferrer">Surgeon</a> - <a href="../pages/psychologist-f62c3b20cdde.html" title="Psychologist" rel="noopener noreferrer">Psychologist</a> - <a href="../pages/pharmacist-8bef5e3f6a15.html" title="Pharmacist" rel="noopener noreferrer">Pharmacist</a> - <a class="mw-redirect" href="../pages/paramedic-2c7261dd24da.html" title="Emergency Medical Technician" rel="noopener noreferrer">Emergency Medical Technician</a> - <a href="../pages/medical-intern-405044b785a4.html" title="Medical Intern" rel="noopener noreferrer">Medical Intern</a>
 </td></tr>
 <tr>
 <td><b>Useful Guides</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Chemistry</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Chemistry</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a>
 </td></tr></tbody></table></div>
 </center>
 <center>
@@ -3282,54 +3295,57 @@ Using it on a beaker when it's not empty, will squeeze its contents out into the
 <tr>
 <td><b>General</b>
 </td>
-<td><a href="../pages/getting-started-7ec824c1a1ff.html" rel="noopener noreferrer" title="Getting Started">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" rel="noopener noreferrer" title="Combat">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">Guide to EVA</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Guide to Communication</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
 </td></tr>
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" rel="noopener noreferrer" title="Guide to Command">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" rel="noopener noreferrer" title="Guide to Paperwork">Guide to Paperwork</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" rel="noopener noreferrer" title="Guide to Faxes">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">Guide to Paperwork</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Construction">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Advanced Construction">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" rel="noopener noreferrer" title="Hacking">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" rel="noopener noreferrer" title="Solars">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" rel="noopener noreferrer" title="Guide to Shields">Shields</a>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Chemistry</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Guide to Chemistry</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/guide-to-mining-738263bb8077.html" rel="noopener noreferrer" title="Guide to Mining">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html#Shuttle_Maintenance" rel="noopener noreferrer" title="Guide to Piloting">Guide to Shuttle Maintenance</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html#Operations" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a>
+<td><a href="../pages/guide-to-mining-738263bb8077.html" title="Guide to Mining" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html#Shuttle_Maintenance" title="Guide to Piloting" rel="noopener noreferrer">Guide to Shuttle Maintenance</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html#Operations" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a>
 </td></tr>
 <tr>
 <td><b>Civilian</b>
 </td>
-<td><a href="../pages/guide-to-food-c2c88df5ff68.html" rel="noopener noreferrer" title="Guide to Food">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" rel="noopener noreferrer" title="Guide to Drinks">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">Cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" rel="noopener noreferrer" title="Psionics">Guide to Psionics</a>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">Cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Ninja">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" rel="noopener noreferrer" title="Improvised Weapons">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
 </td></tr></tbody></table></div>
 </center>
+
+
+
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Chemistry">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

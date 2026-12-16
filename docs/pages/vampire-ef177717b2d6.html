@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Vampire · Aurora Information Uplink</title>
-  <link rel="stylesheet" href="../assets/guides-editor.css?v=ebe19e52e990">
-  <script type="module" src="../assets/guides-editor.js?v=b2ce41c73d72"></script>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=9de05de85db8">
+  <script type="module" src="../assets/guides-editor.js?v=71824fc0b92d"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,19 @@
           <button type="button" data-command="insertUnorderedList">Bullets</button>
           <button type="button" data-command="insertOrderedList">Numbered list</button>
           <button type="button" data-command="createLink">Link</button>
+          <label>Heading <select id="guides-heading">
+            <option value="">Style</option><option value="p">Paragraph</option>
+            <option value="h2">Heading 2</option><option value="h3">Heading 3</option>
+            <option value="h4">Heading 4</option><option value="h5">Heading 5</option>
+            <option value="h6">Heading 6</option>
+          </select></label>
+          <button type="button" id="guides-image">Image</button>
+        </div>
+        <div id="guides-image-panel" hidden>
+          <label>Image URL <input type="text" id="guides-image-url" inputmode="url"></label>
+          <label>Alt text <input type="text" id="guides-image-alt"></label>
+          <button type="button" id="guides-image-apply">Apply image</button>
+          <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
@@ -67,31 +80,32 @@
 <td colspan="2"><b>ENEMY STAFF</b>
 </td></tr>
 <tr>
-<td><a href="https://wiki.aurorastation.org/index.php/File:ChangelingLarge2.gif" rel="noopener noreferrer"><img alt="Vampire" loading="lazy" src="https://wiki.aurorastation.org/images/f/fa/ChangelingLarge2.gif" width="64"/></a> <br/> <b>Vampire</b>
+<td><a href="https://wiki.aurorastation.org/index.php/File:ChangelingLarge2.gif" rel="noopener noreferrer"><img alt="Vampire" loading="lazy" src="https://wiki.aurorastation.org/images/f/fa/ChangelingLarge2.gif" width="64"></a> <br> <b>Vampire</b>
 </td>
-<td><b>Access:</b> Depends on your ability to earn access, your vampiric abilities and your initial starting role<br/><b>Qualifications:</b> Not defined<br/><b>Employers:</b> Not defined<br/><b>Supervisors:</b> No one<br/><b>Duties:</b> Party like it's 1897. Convert as many crew as you can into your thralls or vampires. Get headgibbed by security after veilwalking out of the brig too many times.<br/><b>Guides:</b> This is the guide
-</td></tr></tbody></table></div><div data-guides-section="intro" data-section-label="Introduction">
+<td><b>Access:</b> Depends on your ability to earn access, your vampiric abilities and your initial starting role<br><b>Qualifications:</b> Not defined<br><b>Employers:</b> Not defined<br><b>Supervisors:</b> No one<br><b>Duties:</b> Party like it's 1897. Convert as many crew as you can into your thralls or vampires. Get headgibbed by security after veilwalking out of the brig too many times.<br><b>Guides:</b> This is the guide
+</td></tr></tbody></table></div>
 <p>You are a creature of the night, an individual who has attempted BLOOD MAGIC or been converted by a vampire themselves. Corrupted by the Veil, you have been given insidious power, and you are consumed with an unquenchable thirst for BLOOD. You must race against the clock to gain a proper supply of blood and thralls, for all good vampires require a territory, food, and servants. Running out of a blood supply doesn't just mean starvation, but losing your mind to the fell powers of the Veil...
 </p><p><b>OOC Note:</b> Like all antagonists outside of admin-run events, Vampires are <b>not canon</b>; they do not exist outside of the round that they are featured in, thus there is no information about them.
 </p>
-</div><h2><span class="mw-headline" id="Starting_Out">Starting Out</span></h2><div data-guides-section="Starting_Out" data-section-label="Starting Out">
+
+<h2><span class="mw-headline" id="Starting_Out">Starting Out</span></h2>
 <p><b>IMPORTANT:</b> Don't drink blood, thrall, or convert players who are AFK. You can easily tell if someone is AFK by the little bubble with "ZZZ..." popping up over their head, examining them and seeing purple text indicating how long they've been disconnected for, or if they simply don't respond to your messages.
 </p><p>Above all, try to <i>roleplay</i> vampiric interactions. Not doing so will get you in trouble with administration.
 </p><p>You spawn in your department normally, with obvious text indicating you are an antagonist. Other vampires can spawn along with you, but you have no way to contact them privately in-character. However, you can coordinate with other players using the <code>AOOC</code> verb.
 </p><p>If you intend to make someone else in the round a thrall or a vampire, it's a good idea to build up to them becoming such, or even asking them in Local OOC if they'd like to be turned. Some people just aren't interested in playing antag that round, and would rather be removed from the round.
 </p>
-</div><h2><span class="mw-headline" id="Roleplaying_As_A_Vampire">Roleplaying As A Vampire</span></h2><div data-guides-section="Roleplaying_As_A_Vampire" data-section-label="Roleplaying As A Vampire">
+<h2><span class="mw-headline" id="Roleplaying_As_A_Vampire">Roleplaying As A Vampire</span></h2>
 <p>It's difficult (though not impossible) to roleplay being anything other than a vampire as, well, a vampire. So, play into it! Think of your favorite vampire media and base your roleplay off of it. You can be a slavering Nosferatu, twisted by the Veil and hungering for blood, or a charismatic Dracula who has fooled your characters' friends and family into believing eternal undeath is pretty cool, actually.
 </p><p>It's also worth remembering that vampire isn't an uncommon gamemode. Many people are going to be OOCly suspicious of being asked to talk to you in a random private location, especially if they don't know your character and you don't have a good reason. Even if they do play along, being stunned and then having your blood drained isn't typically very fun. It's better, but not always viable, to consider trying to convince them to part with their blood willingly if you have the chance, even if you have to resort to blackmail or offering your vampire powers in some form.
 </p><p>Failing that, see if you can't at least be scary and supernatural about it instead of wordlessly using your eyeflash for a quick lunch. Remember, always, that losing is fun, and not succeeding in a specific goal can open up more roleplay down the line.
 </p><p>You should also try to figure out a goal that you can carry out as a vampire. Do you want to take over the ship, simply create your own lowkey coven, or take out a rival vampire? Will you go about it by force and <s>get headgibbed by Security</s>, or subtlety? Will you turn others into vampires to gain more allies, or do you prefer thralls at your own command?
 </p>
-</div><h2><span class="mw-headline" id="Abilities">Abilities</span></h2><div data-guides-section="Abilities" data-section-label="Abilities">
+<h2><span class="mw-headline" id="Abilities">Abilities</span></h2>
 <ul><li><b>Blood:</b> Blood comes in two forms; usable and total. <i>Usable</i> blood can be considered your mana pool. It drains as you use your powers. <i>Total</i> blood can be thought of as experience points. They cannot be removed, and the more you have, the more powers you have. You start with 30 units of usable blood. Be careful with your initial pool; if you expend it, you will start to enter a frenzy. Blood can be acquired through sucking on people, drinking raw blood, and from draining blood bags.</li>
 <li><b>Progression:</b> As a vampire, you progress down a linear skill path. The more total blood you train, the more powers you unlock. Once you are a fully-powered vampire, your abilities will become far more potent.</li>
 <li><b>Frenzy:</b> With the raw corruption of the Veil locked within your body, maintaining your sanity is a constant battle. If your usable blood counter ticks to zero or runs out, you enter a frenzy in which your eyes glow red, you're unable to speak without shouting, your intent is locked to Harm, and you become far stronger and more resilient at the cost of your vampire abilities.</li>
-<li><b>Holy Weakness:</b> As a creature of the Veil, you will find the <a href="../pages/chaplain-6792613fe668.html" rel="noopener noreferrer" title="Chaplain">Chaplain</a> resistant to your blood magic, and you are vulnerable to the touch of their null rod and holy water. You will also be unable to veil-walk into the Chapel, though you can physically enter just fine.</li></ul>
-</div><h3><span class="mw-headline" id="Other_Powers">Other Powers</span></h3><div data-guides-section="Other_Powers" data-section-label="Other Powers">
+<li><b>Holy Weakness:</b> As a creature of the Veil, you will find the <a href="../pages/chaplain-6792613fe668.html" title="Chaplain" rel="noopener noreferrer">Chaplain</a> resistant to your blood magic, and you are vulnerable to the touch of their null rod and holy water. You will also be unable to veil-walk into the Chapel, though you can physically enter just fine.</li></ul>
+<h3><span class="mw-headline" id="Other_Powers">Other Powers</span></h3>
 <p>A vampire's powers all come from the blood of their victims. By draining blood of man or beast, you can unlock more powers and use the ones you already have.
 </p>
 <ul><li><b>Drain Blood:</b> The most basic power a vampire needs: feeding. Click on your victim with yellow intent to grab them, click on your grab to upgrade it to blue, and select <code>Suck</code>. Your victim will be unable to resist from the moment you've sunk your fangs into them, and you can toggle whether or not they remember anything about the encounter. For every 10 points of blood gained, you drain roughly twice that from your victim. While draining blood, you also sate the Veil's desires, and thus lower your frenzy counter. You cannot drain blood from anyone wearing an airtight helmet, and using this ability in public isn't advised given the fact that it plays a sound and produces a message visible to anyone that can see you.</li>
@@ -105,7 +119,7 @@
 <li><b>Veil Walking:</b> Similar to the Technomancer's Jaunt ability, you become a Veil ghost. Activate the ability again to revert to your normal form. While in this form, you cannot be attacked, harmed, or touched in any way. As you remain in this form, you will continuously lose blood. You will lose more blood if you stay on a tile that's lit.</li>
 <li><b>Enthrall:</b> You create a blood bond between yourself and a mortal. You must have the victim in a grab to begin. Once enthralled, the victim will have to listen to your every command. You will become the most important person to them.</li>
 <li><b>Embrace:</b> You create a new vampire. Through replacing the blood of your victim completely, you can spread the corruption of the Veil to another mortal soul. The new vampire will awaken frenzied and hungry and notably, not strictly loyal to you.</li></ul>
-</div><center>
+<center>
 <div class="table-scroll"><table>
 <tbody><tr>
 <td colspan="2"><div><b>Antagonist roles</b></div>
@@ -113,7 +127,7 @@
 <tr>
 <td><b>Antagonists</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/traitor-f2feacce5bb6.html" rel="noopener noreferrer" title="Traitor">Traitor</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Operative">Operative</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Vampire</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/borer-d557365cabe1.html" rel="noopener noreferrer" title="Borer">Cortical Borer</a> - <a href="../pages/loner-137724e73bdf.html" rel="noopener noreferrer" title="Loner">Loner</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/traitor-f2feacce5bb6.html" title="Traitor" rel="noopener noreferrer">Traitor</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a href="../pages/operative-cdb377b65d5c.html" title="Operative" rel="noopener noreferrer">Operative</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Vampire</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/borer-d557365cabe1.html" title="Borer" rel="noopener noreferrer">Cortical Borer</a> - <a href="../pages/loner-137724e73bdf.html" title="Loner" rel="noopener noreferrer">Loner</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a>
 </td></tr></tbody></table></div>
 </center>
 <center>
@@ -124,52 +138,52 @@
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/captain-2e786c488b83.html" rel="noopener noreferrer" title="Captain">Captain</a> - <a href="../pages/executive-officer-7fcb105b1fb6.html" rel="noopener noreferrer" title="Executive Officer">Executive Officer</a> - <a href="../pages/head-of-security-9e02d887355f.html" rel="noopener noreferrer" title="Head of Security">Head of Security</a> - <a href="../pages/chief-engineer-9fc064ed0285.html" rel="noopener noreferrer" title="Chief Engineer">Chief Engineer</a> - <a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director">Research Director</a> - <a href="../pages/chief-medical-officer-46d61938acec.html" rel="noopener noreferrer" title="Chief Medical Officer">Chief Medical Officer</a> - <a href="../pages/operations-manager-0466b3895491.html" rel="noopener noreferrer" title="Operations Manager">Operations Manager</a>
+<td><a href="../pages/captain-2e786c488b83.html" title="Captain" rel="noopener noreferrer">Captain</a> - <a href="../pages/executive-officer-7fcb105b1fb6.html" title="Executive Officer" rel="noopener noreferrer">Executive Officer</a> - <a href="../pages/head-of-security-9e02d887355f.html" title="Head of Security" rel="noopener noreferrer">Head of Security</a> - <a href="../pages/chief-engineer-9fc064ed0285.html" title="Chief Engineer" rel="noopener noreferrer">Chief Engineer</a> - <a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer">Research Director</a> - <a href="../pages/chief-medical-officer-46d61938acec.html" title="Chief Medical Officer" rel="noopener noreferrer">Chief Medical Officer</a> - <a href="../pages/operations-manager-0466b3895491.html" title="Operations Manager" rel="noopener noreferrer">Operations Manager</a>
 </td></tr>
 <tr>
 <td><b>Command  Support</b>
 </td>
-<td><a href="../pages/corporate-liaison-8bfc345fd318.html" rel="noopener noreferrer" title="Corporate Liaison">Corporate Liaison</a> - <a href="../pages/consular-officer-391cf3bfd42c.html" rel="noopener noreferrer" title="Consular Officer">Consular Officer</a> - <a href="../pages/bridge-crewman-a8a16d2c960f.html" rel="noopener noreferrer" title="Bridge Crewman">Bridge Crewman</a>
+<td><a href="../pages/corporate-liaison-8bfc345fd318.html" title="Corporate Liaison" rel="noopener noreferrer">Corporate Liaison</a> - <a href="../pages/consular-officer-391cf3bfd42c.html" title="Consular Officer" rel="noopener noreferrer">Consular Officer</a> - <a href="../pages/bridge-crewman-a8a16d2c960f.html" title="Bridge Crewman" rel="noopener noreferrer">Bridge Crewman</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Security Officer</a> - <a href="../pages/warden-81258b7c45d5.html" rel="noopener noreferrer" title="Warden">Warden</a> - <a href="../pages/investigator-d8c079186055.html" rel="noopener noreferrer" title="Investigator">Investigator</a> - <a href="../pages/security-officer-0f25834dcaf7.html#Security_Cadet" rel="noopener noreferrer" title="Security Officer">Security Cadet</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Security Officer</a> - <a href="../pages/warden-81258b7c45d5.html" title="Warden" rel="noopener noreferrer">Warden</a> - <a href="../pages/investigator-d8c079186055.html" title="Investigator" rel="noopener noreferrer">Investigator</a> - <a href="../pages/security-officer-0f25834dcaf7.html#Security_Cadet" title="Security Officer" rel="noopener noreferrer">Security Cadet</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/engineer-d93352a70395.html" rel="noopener noreferrer" title="Engineer">Engineer</a> - <a href="../pages/atmospheric-technician-b52fd0da3891.html" rel="noopener noreferrer" title="Atmospheric Technician">Atmospheric Technician</a> - <a class="mw-redirect" href="../pages/engineer-d93352a70395.html#Engineering_Apprentice" rel="noopener noreferrer" title="Station Engineer">Engineering Apprentice</a>
+<td><a href="../pages/engineer-d93352a70395.html" title="Engineer" rel="noopener noreferrer">Engineer</a> - <a href="../pages/atmospheric-technician-b52fd0da3891.html" title="Atmospheric Technician" rel="noopener noreferrer">Atmospheric Technician</a> - <a class="mw-redirect" href="../pages/engineer-d93352a70395.html#Engineering_Apprentice" title="Station Engineer" rel="noopener noreferrer">Engineering Apprentice</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/surgeon-6593566902f3.html" rel="noopener noreferrer" title="Surgeon">Surgeon</a> - <a href="../pages/physician-a8540cd63ed0.html" rel="noopener noreferrer" title="Physician">Physician</a> - <a href="../pages/paramedic-2c7261dd24da.html" rel="noopener noreferrer" title="Paramedic">Paramedic</a> - <a href="../pages/psychologist-f62c3b20cdde.html" rel="noopener noreferrer" title="Psychologist">Psychologist</a> - <a href="../pages/pharmacist-8bef5e3f6a15.html" rel="noopener noreferrer" title="Pharmacist">Pharmacist</a> - <a href="../pages/medical-intern-405044b785a4.html" rel="noopener noreferrer" title="Medical Intern">Medical Intern</a>
+<td><a href="../pages/surgeon-6593566902f3.html" title="Surgeon" rel="noopener noreferrer">Surgeon</a> - <a href="../pages/physician-a8540cd63ed0.html" title="Physician" rel="noopener noreferrer">Physician</a> - <a href="../pages/paramedic-2c7261dd24da.html" title="Paramedic" rel="noopener noreferrer">Paramedic</a> - <a href="../pages/psychologist-f62c3b20cdde.html" title="Psychologist" rel="noopener noreferrer">Psychologist</a> - <a href="../pages/pharmacist-8bef5e3f6a15.html" title="Pharmacist" rel="noopener noreferrer">Pharmacist</a> - <a href="../pages/medical-intern-405044b785a4.html" title="Medical Intern" rel="noopener noreferrer">Medical Intern</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/scientist-1532e258d9c4.html" rel="noopener noreferrer" title="Scientist">Scientist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Xenoarcheologist">Xenoarcheologist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Xenobiologist">Xenobiologist</a> - <a href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Xenobotanist">Xenobotanist</a> - <a href="../pages/scientist-1532e258d9c4.html#Research_Intern" rel="noopener noreferrer" title="Scientist">Research Intern</a>
+<td><a href="../pages/scientist-1532e258d9c4.html" title="Scientist" rel="noopener noreferrer">Scientist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" title="Xenoarcheologist" rel="noopener noreferrer">Xenoarcheologist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" title="Xenobiologist" rel="noopener noreferrer">Xenobiologist</a> - <a href="../pages/xenobotanist-5a22bf3f4b89.html" title="Xenobotanist" rel="noopener noreferrer">Xenobotanist</a> - <a href="../pages/scientist-1532e258d9c4.html#Research_Intern" title="Scientist" rel="noopener noreferrer">Research Intern</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/hangar-technician-248d26500b7a.html" rel="noopener noreferrer" title="Hangar Technician">Hangar Technician</a> - <a href="../pages/shaft-miner-7d47998b1e71.html" rel="noopener noreferrer" title="Shaft Miner">Shaft Miner</a> - <a href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Machinist">Machinist</a>
+<td><a href="../pages/hangar-technician-248d26500b7a.html" title="Hangar Technician" rel="noopener noreferrer">Hangar Technician</a> - <a href="../pages/shaft-miner-7d47998b1e71.html" title="Shaft Miner" rel="noopener noreferrer">Shaft Miner</a> - <a href="../pages/machinist-57c1cdb9d5e8.html" title="Machinist" rel="noopener noreferrer">Machinist</a>
 </td></tr>
 <tr>
 <td><b>Service</b>
 </td>
-<td><a href="../pages/assistant-391e40515277.html" rel="noopener noreferrer" title="Assistant">Assistant</a> - <a href="../pages/off-duty-crewman-033c9028508a.html" rel="noopener noreferrer" title="Off-Duty Crewman">Off-Duty Crewman</a> - <a href="../pages/passenger-e16c206f617c.html" rel="noopener noreferrer" title="Passenger">Passenger</a> - <a href="../pages/bartender-3e627e8349af.html" rel="noopener noreferrer" title="Bartender">Bartender</a> - <a href="../pages/chef-a9464b40959d.html" rel="noopener noreferrer" title="Chef">Chef</a> - <a href="../pages/chaplain-6792613fe668.html" rel="noopener noreferrer" title="Chaplain">Chaplain</a> - <a href="../pages/librarian-24f57581408a.html" rel="noopener noreferrer" title="Librarian">Librarian</a> - <a href="../pages/janitor-944cbfb2604e.html" rel="noopener noreferrer" title="Janitor">Janitor</a> - <a href="../pages/botanist-8919a27248eb.html" rel="noopener noreferrer" title="Botanist">Botanist</a> - <a href="../pages/corporate-reporter-666965cfb72a.html" rel="noopener noreferrer" title="Corporate Reporter">Corporate Reporter</a>
+<td><a href="../pages/assistant-391e40515277.html" title="Assistant" rel="noopener noreferrer">Assistant</a> - <a href="../pages/off-duty-crewman-033c9028508a.html" title="Off-Duty Crewman" rel="noopener noreferrer">Off-Duty Crewman</a> - <a href="../pages/passenger-e16c206f617c.html" title="Passenger" rel="noopener noreferrer">Passenger</a> - <a href="../pages/bartender-3e627e8349af.html" title="Bartender" rel="noopener noreferrer">Bartender</a> - <a href="../pages/chef-a9464b40959d.html" title="Chef" rel="noopener noreferrer">Chef</a> - <a href="../pages/chaplain-6792613fe668.html" title="Chaplain" rel="noopener noreferrer">Chaplain</a> - <a href="../pages/librarian-24f57581408a.html" title="Librarian" rel="noopener noreferrer">Librarian</a> - <a href="../pages/janitor-944cbfb2604e.html" title="Janitor" rel="noopener noreferrer">Janitor</a> - <a href="../pages/botanist-8919a27248eb.html" title="Botanist" rel="noopener noreferrer">Botanist</a> - <a href="../pages/corporate-reporter-666965cfb72a.html" title="Corporate Reporter" rel="noopener noreferrer">Corporate Reporter</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">Cyborg</a> - <a href="../pages/personal-ai-f7001737203e.html" rel="noopener noreferrer" title="Personal AI">Personal AI</a>
+<td><a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">Cyborg</a> - <a href="../pages/personal-ai-f7001737203e.html" title="Personal AI" rel="noopener noreferrer">Personal AI</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/merchant-1da9a0427225.html" rel="noopener noreferrer" title="Merchant">Merchant</a> - <a href="../pages/guide-to-ghost-roles-7ab6b6e7c44f.html" rel="noopener noreferrer" title="Guide to Ghost Roles">Ghost Roles</a>
+<td><a href="../pages/merchant-1da9a0427225.html" title="Merchant" rel="noopener noreferrer">Merchant</a> - <a href="../pages/guide-to-ghost-roles-7ab6b6e7c44f.html" title="Guide to Ghost Roles" rel="noopener noreferrer">Ghost Roles</a>
 </td></tr></tbody></table></div>
 </center> </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>

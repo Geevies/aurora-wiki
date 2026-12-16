@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Technomancer · Aurora Information Uplink</title>
-  <link rel="stylesheet" href="../assets/guides-editor.css?v=ebe19e52e990">
-  <script type="module" src="../assets/guides-editor.js?v=b2ce41c73d72"></script>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=9de05de85db8">
+  <script type="module" src="../assets/guides-editor.js?v=71824fc0b92d"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,19 @@
           <button type="button" data-command="insertUnorderedList">Bullets</button>
           <button type="button" data-command="insertOrderedList">Numbered list</button>
           <button type="button" data-command="createLink">Link</button>
+          <label>Heading <select id="guides-heading">
+            <option value="">Style</option><option value="p">Paragraph</option>
+            <option value="h2">Heading 2</option><option value="h3">Heading 3</option>
+            <option value="h4">Heading 4</option><option value="h5">Heading 5</option>
+            <option value="h6">Heading 6</option>
+          </select></label>
+          <button type="button" id="guides-image">Image</button>
+        </div>
+        <div id="guides-image-panel" hidden>
+          <label>Image URL <input type="text" id="guides-image-url" inputmode="url"></label>
+          <label>Alt text <input type="text" id="guides-image-alt"></label>
+          <button type="button" id="guides-image-apply">Apply image</button>
+          <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
@@ -62,27 +75,28 @@
         <p id="guides-message" role="status"></p>
       </div>
     </section>
-    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Starting_Out">Starting Out</a></li><li><a href="#Your_Core">Your Core</a></li><li><a href="#Technomancer_Equipment">Technomancer Equipment</a></li><li><a href="#Technomancer_Functions">Technomancer Functions</a></li><li><a href="#Utility_Functions">Utility Functions</a></li><li><a href="#Offensive_Functions">Offensive Functions</a></li><li><a href="#Technomancer_Roleplay">Technomancer Roleplay</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div>
-<p><b>This section or article is not up to desired standards.</b><br/>
-<b>Additional Information:</b> This page either lacks sufficient information or does not conform with <a href="../pages/help-style-guide-8b6038f22852.html" rel="noopener noreferrer" title="Help:Style guide">style guidelines</a>. Please contact a wiki maintainer if you are willing to help out!</p>
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Starting_Out">Starting Out</a></li><li><a href="#Your_Core">Your Core</a></li><li><a href="#List_of_Cores">List of Cores</a></li><li><a href="#Technomancer_Equipment">Technomancer Equipment</a></li><li><a href="#Other_Equipment">Other Equipment</a></li><li><a href="#Technomancer_Functions">Technomancer Functions</a></li><li><a href="#Utility_Functions">Utility Functions</a></li><li><a href="#Offensive_Functions">Offensive Functions</a></li><li><a href="#Technomancer_Roleplay">Technomancer Roleplay</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><div>
+<p><b>This section or article is not up to desired standards.</b><br>
+<b>Additional Information:</b> This page either lacks sufficient information or does not conform with <a href="../pages/help-style-guide-8b6038f22852.html" title="Help:Style guide" rel="noopener noreferrer">style guidelines</a>. Please contact a wiki maintainer if you are willing to help out!</p>
 </div>
 <div class="table-scroll"><table>
 <tbody><tr>
 <td colspan="2"><b>ENEMY STAFF</b>
 </td></tr>
 <tr>
-<td><a href="https://wiki.aurorastation.org/index.php/File:Generic-techno.png" rel="noopener noreferrer"><img alt="Technomancer" loading="lazy" src="https://wiki.aurorastation.org/images/4/45/Generic-techno.png" width="64"/></a> <br/> <b>Technomancer</b>
+<td><a href="https://wiki.aurorastation.org/index.php/File:Generic-techno.png" rel="noopener noreferrer"><img alt="Technomancer" loading="lazy" src="https://wiki.aurorastation.org/images/4/45/Generic-techno.png" width="64"></a> <br> <b>Technomancer</b>
 </td>
-<td><b>Access:</b> Wherever your core can take you<br/><b>Qualifications:</b> None<br/><b>Employers:</b> Whoever you come up with, or none at all<br/><b>Supervisors:</b> None<br/><b>Duties:</b> Antagonize the Horizon. Be strange and whimsical. Be a Wizard in everything but name.<br/><b>Guides:</b> This is the guide
-</td></tr></tbody></table></div><div data-guides-section="intro" data-section-label="Introduction">
+<td><b>Access:</b> Wherever your core can take you<br><b>Qualifications:</b> None<br><b>Employers:</b> Whoever you come up with, or none at all<br><b>Supervisors:</b> None<br><b>Duties:</b> Antagonize the Horizon. Be strange and whimsical. Be a Wizard in everything but name.<br><b>Guides:</b> This is the guide
+</td></tr></tbody></table></div>
 <p>A <b>Technomancer</b> is a powerful outsider, whose mysterious abilities come from the core on their back and the wide variety of tools they can summon before they on arrive the station. Owing to its open-ended nature and customization options, there are a variety of ways one can play a technomancer.
 </p>
-</div><h2><span class="mw-headline" id="Starting_Out">Starting Out</span></h2><div data-guides-section="Starting_Out" data-section-label="Starting Out">
+
+<h2><span class="mw-headline" id="Starting_Out">Starting Out</span></h2>
 <p>You spawn in your mind palace, where you can access a Quickie's Plastic Surgeon to change your name, physical appearance, and attributes. You have assorted equipment, clothing, and items with which to flesh out your gimmick. Also, you spawn in wearing chameleon clothing! This allows you to change the appearance of all your clothing by right-clicking on it and selecting <code>Change [Item] Appearance</code>.
 </p><p>On your back, there is a large black item. This is a manipulation core, which is what lets you use all your fancy abilities. Don't lose it! You're (almost) powerless without it. In your pocket, there is a catalog where you can purchase "functions" for your core (more on this later).
 </p><p>You can also refund functions, equipment items, and assistance items so long as you are in your base. After leaving, you can no longer refund anything. You can still buy things in your catalog if you still have points remaining; to refund functions, just click the <code>Refund Functions</code> command in the <code>Functions</code> tabs. Equipment can be refunded by clicking on the catalog with the equipment you want to refund in your hand.
 </p>
-</div><h3><span class="mw-headline" id="Your_Core">Your Core</span></h3><div data-guides-section="Your_Core" data-section-label="Your Core">
+<h3><span class="mw-headline" id="Your_Core">Your Core</span></h3>
 <p>Your core is the source of most of your strange powers. This section covers how to use it appropriately.
 </p><p>Firstly, your core requires <b>energy</b>, which should be displayed as both an icon above your internals indicator and as a number in the <code>Spell Core</code> tab on the UI. The majority of functions require energy in order to work. Therefore, it is important to keep an eye on the <b>energy level</b> of your core. While all types of core regenerate energy on their own (some faster than others), you can also purchase functions that generate more energy when doing a specific action (again, more on this later).
 </p><p>Secondly, using the powers of your core generates <b>instability</b>. Instability is a result of using your highly-advanced technology to cast spells perform functions. High instability is <i>very dangerous</i>, and will grow and cling to you as you use more functions more often. More powerful functions creating more instability per use. While the effects of instability are generally harmless at lower levels and have minor effects such as sparks or forced blinking, high levels of instability will have progressively more dangerous and deadly effects. Thankfully, <i>instability goes away on its own over time</i>.
@@ -90,7 +104,7 @@
 </p><p>At high levels of instability, affected persons will begin to glow a dark purple. This effect spreads the instability and is very dangerous! Multiple glowing objects can create a dangerous feedback loop if not separated.
 </p><p>To help keep your core secure, each core comes with a locking mechanism that prevents forceful removal by a third party until it is unlocked by the wearer. Your core will automatically unlock if you die, but don't worry; you get the last laugh. An anti-tamper mechanism is installed in your core, which discharges large amounts of instability in to anyone who picks up said core until they put it down again.
 </p>
-</div><div class="toccolours mw-collapsible mw-collapsed">
+<div class="toccolours mw-collapsible mw-collapsed">
 <h4><span class="mw-headline" id="List_of_Cores">List of Cores</span></h4>
 <div class="mw-collapsible-content">
 <ul><li><b>Manipulation Core:</b> You spawn with this one. It's only in the catalog so that in the event you change your mind and refund a different core you can get the default one back. The stats are as follows:
@@ -150,10 +164,10 @@
 <li>Spell Power: 175%</li>
 <li>Purchase Cost: 100</li></ul></li></ul>
 </div></div>
-<h3><span class="mw-headline" id="Technomancer_Equipment">Technomancer Equipment</span></h3><div data-guides-section="Technomancer_Equipment" data-section-label="Technomancer Equipment">
+<h3><span class="mw-headline" id="Technomancer_Equipment">Technomancer Equipment</span></h3>
 <p>In your catalog, you have many other useful items that can compliment usage of your core.
 </p>
-</div><div class="toccolours mw-collapsible mw-collapsed">
+<div class="toccolours mw-collapsible mw-collapsed">
 <h4><span class="mw-headline" id="Other_Equipment">Other Equipment</span></h4>
 <div class="mw-collapsible-content">
 <ul><li><b>Hypo Belt</b>
@@ -181,13 +195,13 @@
 <ul><li><b>Tesla Armor</b>
 <ul><li>This armor has a retaliation-based defense. After a moment of charging up, the armor will completely protect you from the next attack and strike the attacker with a bolt of lightning (if they are close enough). This effect requires fifteen seconds to recharge; if you are attacked during the recharging phase, a weaker bolt is sent out and the armor does not block the attack. Purchase Cost: 150.</li></ul></li></ul>
 </div></div>
-<h2><span class="mw-headline" id="Technomancer_Functions">Technomancer Functions</span></h2><div data-guides-section="Technomancer_Functions" data-section-label="Technomancer Functions">
+<h2><span class="mw-headline" id="Technomancer_Functions">Technomancer Functions</span></h2>
 <p>As a Technomancer, functions are essentially your spells. They can be offensive, defensive, or passive to crew. Some functions can have their abilities enhanced by a special rod called the <a class="mw-selflink-fragment" href="#Technomancer_Equipment" rel="noopener noreferrer">Scepter of Enhancement</a>. If a function is able to be modified with it, it will be shown underneath the description of the function as <code>Scepter Effect</code>. Functions can also be boosted with the core itself; a function that is able to benefit from this will have <code>Spell Power</code> underneath its description. Different cores have different amounts of spell power.
 </p><p>When a function refers to 'allies', it means you, your apprentices, currently controlled entities (with the <code>Control</code> function), and friendly simple-minded entities that you've summoned with the Scepter of Enhancement.
 </p><p>Also, when a spell refers to meters, a meter is equal to one tile.
 </p><p>To use most functions, you first activate it to get the hand item and <i>then</i> select a target with the hand item, like using a gun. If a function doesn't have a spell power effect or scepter effect listed, it doesn't have one.
 </p>
-</div><div class="toccolours mw-collapsible mw-collapsed">
+<div class="toccolours mw-collapsible mw-collapsed">
 <h3><span class="mw-headline" id="Utility_Functions">Utility Functions</span></h3>
 <p>These functions are pretty diverse, but all functions within are bent towards doing something not covered by one of the other categories.
 </p>
@@ -315,11 +329,11 @@
 <ul><li>Emits electronic pulses to destroy, disable, or otherwise harm devices and machines. Be sure to not hit yourself with this.</li>
 <li>Cost: 100</li></ul></li></ul>
 </div></div>
-<h2><span class="mw-headline" id="Technomancer_Roleplay">Technomancer Roleplay</span></h2><div data-guides-section="Technomancer_Roleplay" data-section-label="Technomancer Roleplay">
+<h2><span class="mw-headline" id="Technomancer_Roleplay">Technomancer Roleplay</span></h2>
 <p>You are more or less a wizard with a different coat of paint, and therefore what exactly you are is largely up to player interpretation. Your motive is also largely up to interpretation; why are you haunting the Horizon? Is the ship to become your new dominion? Are you going to steal the ship's phoron? Are you some sort of space spirit? Or are you simply a WIZARD, with no sense of right and wrong?
-</p><p>It is also important to remember that while you may enjoy teleporting from point to point on the ship and constantly evading <a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Security Officers</a>, other players may not find this so fun. As an antag which is generally solo, you cannot be expected to please everyone, but try to make sure your gimmick is more than leading security on a wild goose chase for you until you are inevitably gunned down. Engage with the crew, and don't be afraid to be a little wacky... within reason, of course. <s>Flooding the halls with phoron is not wacky.</s>
+</p><p>It is also important to remember that while you may enjoy teleporting from point to point on the ship and constantly evading <a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Security Officers</a>, other players may not find this so fun. As an antag which is generally solo, you cannot be expected to please everyone, but try to make sure your gimmick is more than leading security on a wild goose chase for you until you are inevitably gunned down. Engage with the crew, and don't be afraid to be a little wacky... within reason, of course. <s>Flooding the halls with phoron is not wacky.</s>
 </p>
-</div><center>
+<center>
 <div class="table-scroll"><table>
 <tbody><tr>
 <td colspan="2"><div><b>Antagonist roles</b></div>
@@ -327,7 +341,7 @@
 <tr>
 <td><b>Antagonists</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/traitor-f2feacce5bb6.html" rel="noopener noreferrer" title="Traitor">Traitor</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Operative">Operative</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/borer-d557365cabe1.html" rel="noopener noreferrer" title="Borer">Cortical Borer</a> - <a href="../pages/loner-137724e73bdf.html" rel="noopener noreferrer" title="Loner">Loner</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Technomancer</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/traitor-f2feacce5bb6.html" title="Traitor" rel="noopener noreferrer">Traitor</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a href="../pages/operative-cdb377b65d5c.html" title="Operative" rel="noopener noreferrer">Operative</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/borer-d557365cabe1.html" title="Borer" rel="noopener noreferrer">Cortical Borer</a> - <a href="../pages/loner-137724e73bdf.html" title="Loner" rel="noopener noreferrer">Loner</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Technomancer</a>
 </td></tr></tbody></table></div>
 </center>
 <center>
@@ -338,52 +352,52 @@
 <tr>
 <td><b>General</b>
 </td>
-<td><a href="../pages/getting-started-7ec824c1a1ff.html" rel="noopener noreferrer" title="Getting Started">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" rel="noopener noreferrer" title="Combat">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Guide to Communication</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
 </td></tr>
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" rel="noopener noreferrer" title="Guide to Command">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" rel="noopener noreferrer" title="Guide to Paperwork">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Guide to Standard Procedure">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" rel="noopener noreferrer" title="Guide to Faxes">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">Guide to Paperwork</a> - <a class="mw-redirect" href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Guide to Standard Procedure" rel="noopener noreferrer">Guide to Standard Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Construction">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Advanced Construction">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" rel="noopener noreferrer" title="Hacking">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" rel="noopener noreferrer" title="Solars">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" rel="noopener noreferrer" title="Guide to Shields">Shields</a>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" rel="noopener noreferrer" title="Guide to Chemistry">Guide to Chemistry</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" title="Guide to Chemistry" rel="noopener noreferrer">Guide to Chemistry</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/guide-to-mining-738263bb8077.html" rel="noopener noreferrer" title="Guide to Mining">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a>
+<td><a href="../pages/guide-to-mining-738263bb8077.html" title="Guide to Mining" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a>
 </td></tr>
 <tr>
 <td><b>Civilian</b>
 </td>
-<td><a href="../pages/guide-to-food-c2c88df5ff68.html" rel="noopener noreferrer" title="Guide to Food">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" rel="noopener noreferrer" title="Guide to Drinks">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" rel="noopener noreferrer" title="Psionics">Guide to Psionics</a>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Ninja">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" rel="noopener noreferrer" title="Improvised Weapons">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a class="mw-selflink selflink" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
 </td></tr></tbody></table></div>
 </center></div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>

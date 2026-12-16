@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Bluespace Drive · Aurora Information Uplink</title>
-  <link rel="stylesheet" href="../assets/guides-editor.css?v=ebe19e52e990">
-  <script type="module" src="../assets/guides-editor.js?v=b2ce41c73d72"></script>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=9de05de85db8">
+  <script type="module" src="../assets/guides-editor.js?v=71824fc0b92d"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,19 @@
           <button type="button" data-command="insertUnorderedList">Bullets</button>
           <button type="button" data-command="insertOrderedList">Numbered list</button>
           <button type="button" data-command="createLink">Link</button>
+          <label>Heading <select id="guides-heading">
+            <option value="">Style</option><option value="p">Paragraph</option>
+            <option value="h2">Heading 2</option><option value="h3">Heading 3</option>
+            <option value="h4">Heading 4</option><option value="h5">Heading 5</option>
+            <option value="h6">Heading 6</option>
+          </select></label>
+          <button type="button" id="guides-image">Image</button>
+        </div>
+        <div id="guides-image-panel" hidden>
+          <label>Image URL <input type="text" id="guides-image-url" inputmode="url"></label>
+          <label>Alt text <input type="text" id="guides-image-alt"></label>
+          <button type="button" id="guides-image-apply">Apply image</button>
+          <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
@@ -62,19 +75,19 @@
         <p id="guides-message" role="status"></p>
       </div>
     </section>
-    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#What_is_it?">What is it?</a></li><li><a href="#Overview">Overview</a></li><li><a href="#Layout">Layout</a></li><li><a href="#Round-start_Setup">Round-start Setup</a></li><li><a href="#Emergency_Procedures">Emergency Procedures</a></li><li><a href="#Calculations">Calculations</a></li><li><a href="#Modification_and_Experimentation">Modification and Experimentation</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><figure class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:BSdriveHorizon2.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="175" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/5/59/BSdriveHorizon2.png/250px-BSdriveHorizon2.png" width="250"/></a><figcaption>The C-Goliath Bluespace Drive, in all its glory.</figcaption></figure><div>
+    <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#What_is_it?">What is it?</a></li><li><a href="#Overview">Overview</a></li><li><a href="#Layout">Layout</a></li><li><a href="#Round-start_Setup">Round-start Setup</a></li><li><a href="#Emergency_Procedures">Emergency Procedures</a></li><li><a href="#Calculations">Calculations</a></li><li><a href="#Modification_and_Experimentation">Modification and Experimentation</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><figure class="mw-default-size"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:BSdriveHorizon2.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="175" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/5/59/BSdriveHorizon2.png/250px-BSdriveHorizon2.png" width="250"></a><figcaption>The C-Goliath Bluespace Drive, in all its glory.</figcaption></figure><div>
 </div>
-<div class="mw-heading mw-heading3"><h3 id="What_is_it?"><span id="What_is_it.3F"></span>What is it?</h3></div><div data-guides-section="What_is_it?" data-section-label="What is it?">
-<p>The <b><a class="mw-redirect" href="https://wiki.aurorastation.org/index.php/Bluespace#Bluespace_Drives" rel="noopener noreferrer" title="Bluespace">Bluespace Drive</a></b> - also known as the <b>C-Goliath Drive</b> - is a highly sophisticated piece of machinery, and its importance and impact on the history of the modern Orion Spur cannot be understated. Developed by <a class="mw-redirect" href="../pages/nanotrasen-corporation-028a8f6420d1.html" rel="noopener noreferrer" title="NanoTrasen">NanoTrasen</a>, it allows a spacefaring vessel to fold space around itself using the <a class="mw-redirect" href="../pages/interstellar-travel-9c5975f65c77.html" rel="noopener noreferrer" title="Bluespace">Bluespace</a> dimension, and is powered by <a class="mw-redirect" href="https://wiki.aurorastation.org/index.php/Bluespace#Phoron" rel="noopener noreferrer" title="Bluespace">Phoron</a>. It allows for a ship to jump across distances without making use of the <a href="../pages/guide-to-thrusters-2b123a890d97.html" rel="noopener noreferrer" title="Guide to Thrusters">thrusters</a>. While it is somewhat capable of being operated in its starting configuration, it performs at its best when operated in partnership between <a href="../pages/engineer-d93352a70395.html" rel="noopener noreferrer" title="Engineer">Engineers</a> and <a href="../pages/atmospheric-technician-b52fd0da3891.html" rel="noopener noreferrer" title="Atmospheric Technician">Atmospheric Technicians</a>, and this should be the goal whenever possible.
+<div class="mw-heading mw-heading3"><h3 id="What_is_it?"><span id="What_is_it.3F"></span>What is it?</h3></div>
+<p>The <b><a class="mw-redirect" href="https://wiki.aurorastation.org/index.php/Bluespace#Bluespace_Drives" title="Bluespace" rel="noopener noreferrer">Bluespace Drive</a></b> - also known as the <b>C-Goliath Drive</b> - is a highly sophisticated piece of machinery, and its importance and impact on the history of the modern Orion Spur cannot be understated. Developed by <a class="mw-redirect" href="../pages/nanotrasen-corporation-028a8f6420d1.html" title="NanoTrasen" rel="noopener noreferrer">NanoTrasen</a>, it allows a spacefaring vessel to fold space around itself using the <a class="mw-redirect" href="../pages/interstellar-travel-9c5975f65c77.html" title="Bluespace" rel="noopener noreferrer">Bluespace</a> dimension, and is powered by <a class="mw-redirect" href="https://wiki.aurorastation.org/index.php/Bluespace#Phoron" title="Bluespace" rel="noopener noreferrer">Phoron</a>. It allows for a ship to jump across distances without making use of the <a href="../pages/guide-to-thrusters-2b123a890d97.html" title="Guide to Thrusters" rel="noopener noreferrer">thrusters</a>. While it is somewhat capable of being operated in its starting configuration, it performs at its best when operated in partnership between <a href="../pages/engineer-d93352a70395.html" title="Engineer" rel="noopener noreferrer">Engineers</a> and <a href="../pages/atmospheric-technician-b52fd0da3891.html" title="Atmospheric Technician" rel="noopener noreferrer">Atmospheric Technicians</a>, and this should be the goal whenever possible.
 </p>
-</div><div class="mw-heading mw-heading1"><h1 id="Basic_Guide">Basic Guide</h1></div>
-<div class="mw-heading mw-heading3"><h3 id="Overview">Overview</h3></div><div data-guides-section="Overview" data-section-label="Overview">
+<div class="mw-heading mw-heading1"><h1 id="Basic_Guide">Basic Guide</h1></div>
+<div class="mw-heading mw-heading3"><h3 id="Overview">Overview</h3></div>
 <p>The Bluespace Drive combines principles from both Engineering and Atmospherics. In order to be activated, the Bluespace Drive requires Phoron gas, and a moderator gas mixture. It also requires two layers of shielding - inner and outer - to be powered and active.
 </p><p>By default, you are provided with a canister of Phoron gas for fuel. No moderator gas is provided, but Hard Storage's Hydrogen is an okay-performing moderator gas which can be used if no other canisters can be sourced. The drive has a base amount of Phoron fuel required for the drive to work at all, and the moderator gas mix is responsible for influencing the power of the jump itself and determines the distance able to be achieved.
 </p><p>For simplicity's sake, the drive requires a <b>minimum of 1000 moles</b> of Phoron per jump in the fuel line, but any moles in excess of this number are also consumed for <b>no additional gain</b>. Meanwhile, the <b>more moles of gas</b> provided in the moderator line, the <b>more power</b> you achieve for the jump's distance. However, not all gasses are worth the same power per mole, and the temperature of the moderator gas/mix plays a role, too.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Layout">Layout</h3></div>
-<figure class="mw-halign-right"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:BSdriveHorizon.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="350" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/a/a8/BSdriveHorizon.png/500px-BSdriveHorizon.png" width="500"/></a><figcaption>A diagram of the Bluespace Drive workspace.</figcaption></figure><div data-guides-section="Layout" data-section-label="Layout">
+<div class="mw-heading mw-heading3"><h3 id="Layout">Layout</h3></div>
+<figure class="mw-halign-right"><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:BSdriveHorizon.png" rel="noopener noreferrer"><img alt="" class="mw-file-element" height="350" loading="lazy" src="https://wiki.aurorastation.org/images/thumb/a/a8/BSdriveHorizon.png/500px-BSdriveHorizon.png" width="500"></a><figcaption>A diagram of the Bluespace Drive workspace.</figcaption></figure>
 <ul><li><span><b>Bluespace Drive Control Console:</b></span> This console allows for energising the drive, purging the charge from the drive, setting the rotational direction of an intended jump, and for initiating the jump. Without it, the drive is little more than a very expensive hunk of metal.</li>
 <li><span><b>Warper Receivers (Tesla Coils):</b></span> These devices exist to ground any electrical discharges from the Bluespace Drive.</li>
 <li><span><b>Field Generators:</b></span> The generators that project the moderately hazardous Inner Shield wall around the Bluespace Drive. They contain the bluespace-field-driver singularity during a jump. <b>The shield that they project is hazardous, and can fling you away from them with potentially <span>life-threatening injuries</span>! Do not stand adjacent to them!</b></li>
@@ -84,7 +97,7 @@
 <li><span><b>Moderator Gas/Mix Port:</b></span> The connector port where the Moderator gas/mixture that powers the drive's jump distance is loaded in.</li>
 <li><span><b>Inner Shield Circuit SMES:</b></span> The SMES unit that stores and distributes charge to the <span><b>Emitters</b></span> that power the Inner Shield wall's Field Generators.</li>
 <li><span><b>Main Circuit SMES:</b></span> The SMES unit that stores and distributes charge to the Outer Shield wall's <span><b>Shield Generators</b></span>, and the room's APC.</li></ul>
-</div><div class="mw-heading mw-heading3"><h3 id="Round-start_Setup">Round-start Setup</h3></div><div data-guides-section="Round-start_Setup" data-section-label="Round-start Setup">
+<div class="mw-heading mw-heading3"><h3 id="Round-start_Setup">Round-start Setup</h3></div>
 <ol><li>Max the Input/Output ratings on the <span><b>Inner Shield Circuit SMES</b></span> and <span><b>Main Circuit SMES</b></span>.</li>
 <li>Wrench down the <span><b>Warper Receivers (Tesla Coils)</b></span> and the <span><b>Shield Generators</b></span>.</li>
 <li>Wrench and weld down the <span><b>Field Generators</b></span> and the <span><b>Emitters</b></span>.</li>
@@ -100,32 +113,32 @@
 <li>After the jump has concluded, <b>De-energize</b> the drive with the console. <b>Make sure to wear welding goggles for this, as there'll be a flash that can blind you!</b></li>
 <li>Disable the output on the <span><b>Inner Shield Circuit SMES</b></span> and wait for the Inner Shield wall to dissipate.</li>
 <li>Disable the <span><b>Shield Generators</b></span> to allow the Outer Shield wall to dissipate.</li></ol>
-<p><br/>
+<p><br>
 The primary pitfall of this Round-start setup is that it's frankly not very good. Typically it only allows the Horizon to jump a single tile on the overmap. This is not particularly useful. But, it technically provides a means for the ship to move in an emergency where it can't be piloted normally, albeit an extremely costly, tedious, inefficient one. It's generally never worth doing.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Emergency_Procedures">Emergency Procedures</h3></div><div data-guides-section="Emergency_Procedures" data-section-label="Emergency Procedures">
+<div class="mw-heading mw-heading3"><h3 id="Emergency_Procedures">Emergency Procedures</h3></div>
 <p>In the event that the drive must be shut down for an emergency, or to abort a jump, this can be accomplished in two ways; de-energizing the drive, or dumping the gasses, both doable via the console. However, electing to dump the gasses will render those gasses lost, so this is not recommended outside of extreme circumstances, and it is recommended to at least pump out the Phoron beforehand so it's not wasted.
 </p><p><b>However!</b> Shutting down the drive while in operation can have consequences. Whichever method you use, when aborting a jump in-progress, the energy stored within the core will disperse and cause a bluespace flash across the ship. While the risk to life and limb is low, it can cause temporary disruption to the sight and hearing of the crew. If time allows, the crew should be informed of an emergency jump abortion in advance. <b>This includes you, too! Make sure you wear welding goggles before you do this, or you'll be blinded!</b>
 </p>
-</div><div class="mw-heading mw-heading1"><h1 id="Advanced_Information">Advanced Information</h1></div>
-<div class="mw-heading mw-heading3"><h3 id="Calculations">Calculations</h3></div><div data-guides-section="Calculations" data-section-label="Calculations">
+<div class="mw-heading mw-heading1"><h1 id="Advanced_Information">Advanced Information</h1></div>
+<div class="mw-heading mw-heading3"><h3 id="Calculations">Calculations</h3></div>
 <p>The information below contains technical information in regards to moderator gas mixes, and is the purview of <b>Atmospheric Technicians</b>.
 </p><p>As mentioned previously, the jump distance that a drive can achieve is determined by the <b>power</b> of a moderator gas/mix. <b>Power</b> is determined by the number of <b>moles</b>, their <b>temperature</b>, and the <b>gas type</b> itself. Each gas has its own power factor, which determines how much power-per-mole it can provide. Additionally, higher temperatures offer better results, with diminishing returns after a point. This offers us the following calculations.
-<br/>
-<br/>
+<br>
+<br>
 </p>
 <ul><li><b>Power</b> = <i>Moles x Gas Power Factor x Temperature Multiplier</i></li>
 <li><b>Temperature Multplier</b> = log<sub>2.72</sub>(Temperature[°K])</li>
 <li><b>Distance</b> = <i>Power/10000</i></li></ul>
-<p><br/>
+<p><br>
 <b>NOTE:</b> You can mix different gasses together for the moderator gas/mix; these calculations assume you are using a single gas moderator.
-<br/>
-<br/>
+<br>
+<br>
 As for specific gasses, below is a table listing various gasses, their power factor, and whether they are readily available on the Horizon or not.
-<br/>
-<br/>
+<br>
+<br>
 </p>
-</div><div class="table-scroll"><table class="wikitable sortable">
+<div class="table-scroll"><table class="wikitable sortable">
 <caption>Moderator Gas Power Factors
 </caption>
 <tbody><tr>
@@ -193,11 +206,11 @@ As for specific gasses, below is a table listing various gasses, their power fac
 <td>6.00</td>
 <td>N
 </td></tr></tbody></table></div>
-<div class="mw-heading mw-heading3"><h3 id="Modification_and_Experimentation">Modification and Experimentation</h3></div><div data-guides-section="Modification_and_Experimentation" data-section-label="Modification and Experimentation">
+<div class="mw-heading mw-heading3"><h3 id="Modification_and_Experimentation">Modification and Experimentation</h3></div>
 <p>With all that information out of the way, you might be wondering how to actually utilise it in an effective way. Admittedly, much of the experimentation with a Bluespace Drive lies in trying out various gas moderator compositions in Atmospherics. As with most of Atmospherics, most of the fun is in experimentation! With the information given to you here, go forth and try out various mixes and gas compositions.
 </p><p>As for modifying the drive itself, perhaps one might consider how best to allow for a more precise way of injecting 1000 moles into the Phoron line. Or, how to manage the intake of your custom moderator gas mix.
 </p>
-</div><center>
+<center>
 <div class="table-scroll"><table>
 <tbody><tr>
 <td colspan="2"><div><b>Engineering Department</b></div>
@@ -205,17 +218,17 @@ As for specific gasses, below is a table listing various gasses, their power fac
 <tr>
 <td><b>Head of Department</b>
 </td>
-<td><a href="../pages/chief-engineer-9fc064ed0285.html" rel="noopener noreferrer" title="Chief Engineer">Chief Engineer</a>
+<td><a href="../pages/chief-engineer-9fc064ed0285.html" title="Chief Engineer" rel="noopener noreferrer">Chief Engineer</a>
 </td></tr>
 <tr>
 <td><b>Personnel</b>
 </td>
-<td><a href="../pages/engineer-d93352a70395.html" rel="noopener noreferrer" title="Engineer">Engineer</a> - <a href="../pages/atmospheric-technician-b52fd0da3891.html" rel="noopener noreferrer" title="Atmospheric Technician">Atmospheric Technician</a>
+<td><a href="../pages/engineer-d93352a70395.html" title="Engineer" rel="noopener noreferrer">Engineer</a> - <a href="../pages/atmospheric-technician-b52fd0da3891.html" title="Atmospheric Technician" rel="noopener noreferrer">Atmospheric Technician</a>
 </td></tr>
 <tr>
 <td><b>Useful Guides</b>
 </td>
-<td><a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">Guide to the INDRA</a> - <a href="../pages/turbine-engine-4d3b04df79aa.html" rel="noopener noreferrer" title="Turbine Engine">Turbine Engine</a> - <a href="../pages/guide-to-thrusters-2b123a890d97.html" rel="noopener noreferrer" title="Guide to Thrusters">Guide to Thrusters</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/integrated-electronics-74964710d6db.html" rel="noopener noreferrer" title="Integrated Electronics">Integrated Electronics</a>
+<td><a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">Guide to the INDRA</a> - <a href="../pages/turbine-engine-4d3b04df79aa.html" title="Turbine Engine" rel="noopener noreferrer">Turbine Engine</a> - <a href="../pages/guide-to-thrusters-2b123a890d97.html" title="Guide to Thrusters" rel="noopener noreferrer">Guide to Thrusters</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/integrated-electronics-74964710d6db.html" title="Integrated Electronics" rel="noopener noreferrer">Integrated Electronics</a>
 </td></tr></tbody></table></div>
 </center>
 <center>
@@ -226,54 +239,58 @@ As for specific gasses, below is a table listing various gasses, their power fac
 <tr>
 <td><b>General</b>
 </td>
-<td><a href="../pages/getting-started-7ec824c1a1ff.html" rel="noopener noreferrer" title="Getting Started">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" rel="noopener noreferrer" title="Combat">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">Guide to EVA</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Guide to Communication</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
 </td></tr>
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" rel="noopener noreferrer" title="Guide to Command">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" rel="noopener noreferrer" title="Guide to Paperwork">Guide to Paperwork</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" rel="noopener noreferrer" title="Guide to Faxes">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">Guide to Paperwork</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Construction">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Advanced Construction">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" rel="noopener noreferrer" title="Hacking">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" rel="noopener noreferrer" title="Solars">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" rel="noopener noreferrer" title="Guide to Shields">Shields</a>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" rel="noopener noreferrer" title="Guide to Chemistry">Guide to Chemistry</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" title="Guide to Chemistry" rel="noopener noreferrer">Guide to Chemistry</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/guide-to-mining-738263bb8077.html" rel="noopener noreferrer" title="Guide to Mining">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html#Shuttle_Maintenance" rel="noopener noreferrer" title="Guide to Piloting">Guide to Shuttle Maintenance</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html#Operations" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a>
+<td><a href="../pages/guide-to-mining-738263bb8077.html" title="Guide to Mining" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html#Shuttle_Maintenance" title="Guide to Piloting" rel="noopener noreferrer">Guide to Shuttle Maintenance</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html#Operations" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a>
 </td></tr>
 <tr>
 <td><b>Civilian</b>
 </td>
-<td><a href="../pages/guide-to-food-c2c88df5ff68.html" rel="noopener noreferrer" title="Guide to Food">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" rel="noopener noreferrer" title="Guide to Drinks">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">Cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" rel="noopener noreferrer" title="Psionics">Guide to Psionics</a>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">Cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Ninja">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" rel="noopener noreferrer" title="Improvised Weapons">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
 </td></tr></tbody></table></div>
 </center>
+
+
+
+
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Bluespace_Drive">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

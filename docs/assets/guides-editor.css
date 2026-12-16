@@ -38,7 +38,7 @@ body:has(.guides-editor:not([hidden])) {
   margin-block: .25rem;
 }
 
-.guides-editor :is(button, select, textarea) {
+.guides-editor :is(button, select, textarea, input) {
   max-width: 100%;
   padding: .35rem .55rem;
   border: 1px solid var(--edge);
@@ -63,12 +63,28 @@ body:has(.guides-editor:not([hidden])) {
   font-size: .86rem;
 }
 
-.wiki-content [data-guides-section][contenteditable] {
-  outline: 1px dashed var(--edge);
-  outline-offset: .3rem;
-  min-height: 1.5rem;
+.wiki-content[contenteditable] {
+  outline: 1px solid var(--edge);
+  outline-offset: .4rem;
+  min-height: 2rem;
 }
 
-.wiki-content [data-guides-section][contenteditable]:focus {
-  outline-color: var(--aurora);
+.wiki-content[contenteditable] img {
+  cursor: pointer;
+}
+
+.wiki-content[contenteditable] img[data-guide-image-selected] {
+  outline: 2px solid var(--aurora);
+  outline-offset: 3px;
+}
+
+#guides-image-panel label {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  margin: .25rem .35rem .25rem 0;
+}
+
+#guides-image-panel input {
+  width: min(13rem, 56vw);
 }

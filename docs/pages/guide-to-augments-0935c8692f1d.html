@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to Augments · Aurora Information Uplink</title>
-  <link rel="stylesheet" href="../assets/guides-editor.css?v=ebe19e52e990">
-  <script type="module" src="../assets/guides-editor.js?v=b2ce41c73d72"></script>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=9de05de85db8">
+  <script type="module" src="../assets/guides-editor.js?v=71824fc0b92d"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,19 @@
           <button type="button" data-command="insertUnorderedList">Bullets</button>
           <button type="button" data-command="insertOrderedList">Numbered list</button>
           <button type="button" data-command="createLink">Link</button>
+          <label>Heading <select id="guides-heading">
+            <option value="">Style</option><option value="p">Paragraph</option>
+            <option value="h2">Heading 2</option><option value="h3">Heading 3</option>
+            <option value="h4">Heading 4</option><option value="h5">Heading 5</option>
+            <option value="h6">Heading 6</option>
+          </select></label>
+          <button type="button" id="guides-image">Image</button>
+        </div>
+        <div id="guides-image-panel" hidden>
+          <label>Image URL <input type="text" id="guides-image-url" inputmode="url"></label>
+          <label>Alt text <input type="text" id="guides-image-alt"></label>
+          <button type="button" id="guides-image-apply">Apply image</button>
+          <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
@@ -63,17 +76,17 @@
       </div>
     </section>
     <div class="article-layout"><aside><nav aria-label="On this page"><strong>On this page</strong><ul><li><a href="#Augments">Augments</a></li><li><a href="#Augment_Disruption">Augment Disruption</a></li><li><a href="#Repairing_Augments">Repairing Augments</a></li><li><a href="#List_of_Augments">List of Augments</a></li><li><a href="#None_whitelisted_Augments">None whitelisted Augments</a></li><li><a href="#Race_Specific_Augments">Race Specific Augments</a></li></ul></nav></aside><article class="wiki-content"><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en">
-<div class="mw-heading mw-heading2"><h2 id="Augments">Augments</h2></div><div data-guides-section="Augments" data-section-label="Augments">
+<div class="mw-heading mw-heading2"><h2 id="Augments">Augments</h2></div>
 <p>Basic augments can be selected via the loadout and will be installed and functional from roundstart. They have different costs of loadout points according to their practical use ingame. Restrictions apply to different species, Vaurca for example are not compatible with the augmentations used by other species.
 All augments function as organs, can be found via the medical scanner and damaged by EMPs from different sources like the Ion rifle or chemistry.
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="Augment_Disruption">Augment Disruption</h2></div><div data-guides-section="Augment_Disruption" data-section-label="Augment Disruption">
+<div class="mw-heading mw-heading2"><h2 id="Augment_Disruption">Augment Disruption</h2></div>
 <p>Due to the nature of some augments such as the retractable combitool, security is given a box of disruption implants that will stop all augments from functioning. A box of those can be found in the armory and should only be used if a prisoner has shown the willingness to use augments for an escape or to harm others.
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="Repairing_Augments">Repairing Augments</h2></div><div data-guides-section="Repairing_Augments" data-section-label="Repairing Augments">
-<p>To repair a damaged augment, a surgeon is required to open a surgical site via the steps found <a href="../pages/surgery-022eaabcc673.html#Opening_a_Surgical_Site" rel="noopener noreferrer" title="Surgery">here</a>. After the damaged augment is located and exposed nanopaste can be applied to restore its function.
+<div class="mw-heading mw-heading2"><h2 id="Repairing_Augments">Repairing Augments</h2></div>
+<p>To repair a damaged augment, a surgeon is required to open a surgical site via the steps found <a href="../pages/surgery-022eaabcc673.html#Opening_a_Surgical_Site" title="Surgery" rel="noopener noreferrer">here</a>. After the damaged augment is located and exposed nanopaste can be applied to restore its function.
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="List_of_Augments">List of Augments</h2></div>
+<div class="mw-heading mw-heading2"><h2 id="List_of_Augments">List of Augments</h2></div>
 <div class="toccolours mw-collapsible">
 <div class="mw-heading mw-heading3"><h3 id="None_whitelisted_Augments">None whitelisted Augments</h3></div>
 <p>These augments do not require a whitelist to be selectable from the loadout, but may be unusable by whitelisted species.
@@ -321,7 +334,7 @@ All augments function as organs, can be found via the medical scanner and damage
 <p>These augments do require a whitelist to be selectable from the loadout and will only spawn if playing as the required species.
 </p>
 <div class="mw-collapsible-content">
-<p><br/>
+<p><br>
 </p>
 <div class="table-scroll"><table class="sortable">
 <tbody><tr>
@@ -546,6 +559,9 @@ All augments function as organs, can be found via the medical scanner and damage
 </td></tr>
 </tbody></table></div>
 </div></div>
+
+
+
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Augments">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Guide to NTSL2++ · Aurora Information Uplink</title>
-  <link rel="stylesheet" href="../assets/guides-editor.css?v=ebe19e52e990">
-  <script type="module" src="../assets/guides-editor.js?v=b2ce41c73d72"></script>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=9de05de85db8">
+  <script type="module" src="../assets/guides-editor.js?v=71824fc0b92d"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,19 @@
           <button type="button" data-command="insertUnorderedList">Bullets</button>
           <button type="button" data-command="insertOrderedList">Numbered list</button>
           <button type="button" data-command="createLink">Link</button>
+          <label>Heading <select id="guides-heading">
+            <option value="">Style</option><option value="p">Paragraph</option>
+            <option value="h2">Heading 2</option><option value="h3">Heading 3</option>
+            <option value="h4">Heading 4</option><option value="h5">Heading 5</option>
+            <option value="h6">Heading 6</option>
+          </select></label>
+          <button type="button" id="guides-image">Image</button>
+        </div>
+        <div id="guides-image-panel" hidden>
+          <label>Image URL <input type="text" id="guides-image-url" inputmode="url"></label>
+          <label>Alt text <input type="text" id="guides-image-alt"></label>
+          <button type="button" id="guides-image-apply">Apply image</button>
+          <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
@@ -68,25 +81,26 @@
 </p>
 <p>This article or section is outdated and the information contained in it should not be relied upon, but the page is being preserved.</p>
 </center></div>
+
 <h2><span class="mw-headline" id="Basic_Syntax">Basic Syntax</span></h2>
-<h3><span class="mw-headline" id="Comments">Comments</span></h3><div data-guides-section="Comments" data-section-label="Comments">
+<h3><span class="mw-headline" id="Comments">Comments</span></h3>
 <p>First, let's acknowledge how to comment our code. Comments are lines of text that are for humans to read and aren't executed. You can comment out a line or a block of lines.
 </p>
-</div><div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>// This is a single comment line.
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>// This is a single comment line.
 /* While this is start of a comment block
 Comment block content
 And end of comment block
 */</pre></div>
-<h3><span class="mw-headline" id="Variable_Types">Variable Types</span></h3><div data-guides-section="Variable_Types" data-section-label="Variable Types">
+<h3><span class="mw-headline" id="Variable_Types">Variable Types</span></h3>
 <p>NTSL2++ is a loosely typed language. This means that when defining a variable, you don't have to assign its type in advance. There are a few ways to define a variable.
 </p>
-</div><div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>var varX // A function scoped variable
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>var varX // A function scoped variable
 let varY // A block scoped variable. Recommended type.
 const varZ = ... // A constant variable, it's contents can't be reassigned.</pre></div>
-<h3><span class="mw-headline" id="Values_and_Their_Types">Values and Their Types</span></h3><div data-guides-section="Values_and_Their_Types" data-section-label="Values and Their Types">
+<h3><span class="mw-headline" id="Values_and_Their_Types">Values and Their Types</span></h3>
 <p>When we have variables, we then can assign different values to them.
 </p>
-</div><div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>// Numbers
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>// Numbers
 varX = 5 // Just 5
 varX = 3.14 // Number with decimal point
 varX = 1e6 // 1000000 - Exponetial
@@ -119,19 +133,19 @@ typeof('Hello') // "string"
 typeof(true) // "boolean"
 typeof([1]) // "object"
 typeof({moo: 'oh'}) // "object"</pre></div>
-<h3><span class="mw-headline" id="Arrays_and_Objects">Arrays and Objects</span></h3><div data-guides-section="Arrays_and_Objects" data-section-label="Arrays and Objects">
+<h3><span class="mw-headline" id="Arrays_and_Objects">Arrays and Objects</span></h3>
 <p>Let's explore in depth arrays and objects.
 Arrays are simple lists containing ordered items. They indexed by whole numbers, starting from zero assigned to first element.
 </p>
-</div><div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>let arr = [1, 'Hi', 5] // Defining array
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>let arr = [1, 'Hi', 5] // Defining array
 arr.length // 3
 arr[0] // 1
 arr[0] = 'Welcome' // This sets first item to "Welcome"
 arr.pop() // Returns last item from array and removes it.
-arr.push('op') // Adds item to the end of array.</pre></div><div data-guides-section="Arrays_and_Objects--2" data-section-label="Arrays and Objects (2)">
+arr.push('op') // Adds item to the end of array.</pre></div>
 <p>Objects are like arrays, but they have keys instead of indexes to reference items.
 </p>
-</div><div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>let obj = {} // Defining empty object
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>let obj = {} // Defining empty object
 // Keys can be only strings.
 obj['first'] = 1 // Sets 'first' item to one.
 // You can also access object values with dot.
@@ -143,11 +157,11 @@ obj = {
   'my-key': 3 // To use special characters you must enclose key in qoutes.
 }
 obj['my-key'] // And only access using quotes.</pre></div>
-<h3><span class="mw-headline" id="Functions">Functions</span></h3><div data-guides-section="Functions" data-section-label="Functions">
+<h3><span class="mw-headline" id="Functions">Functions</span></h3>
 <p>Functions are little segments of code meant to be executed independently from other functions.
 To define a function you can do it in multiple of ways:
 </p>
-</div><div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>function myFunction(/* arguments */) { // Defines named function
+<div class="mw-highlight mw-highlight-lang-javascript mw-content-ltr" dir="ltr"><pre>function myFunction(/* arguments */) { // Defines named function
   // code...
   return 5
 }
@@ -171,12 +185,12 @@ let obj = {
 }
 
 obj.func() // Calls previously defined function</pre></div>
-<h2><span class="mw-headline" id="Sample_scripts">Sample scripts</span></h2><div data-guides-section="Sample_scripts" data-section-label="Sample scripts">
+<h2><span class="mw-headline" id="Sample_scripts">Sample scripts</span></h2>
 <ul><li><a class="external text" href="https://gist.github.com/Karolis2011/8eb557386a75778af823b1180e71984c" rel="noopener noreferrer">Very basic calculator</a></li></ul>
-</div><h2><span class="mw-headline" id="Runtime_reference">Runtime reference</span></h2><div data-guides-section="Runtime_reference" data-section-label="Runtime reference">
+<h2><span class="mw-headline" id="Runtime_reference">Runtime reference</span></h2>
 <p>NTSL2++ is based on ancient language called Javascript. Reference to all its functionalities can be obtained from <a class="external text" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects" rel="noopener noreferrer">here</a>
 </p>
-</div><h3><span class="mw-headline" id="Term_library">Term library</span></h3>
+<h3><span class="mw-headline" id="Term_library">Term library</span></h3>
 <div class="table-scroll"><table class="wikitable sortable">
 <tbody><tr>
 <th>Function</th>

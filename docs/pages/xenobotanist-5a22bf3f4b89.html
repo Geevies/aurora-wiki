@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="../assets/site.css?v=d1444019c9a3">
   <script defer src="../assets/site.js" data-root=".././"></script>
   <title>Xenobotanist · Aurora Information Uplink</title>
-  <link rel="stylesheet" href="../assets/guides-editor.css?v=ebe19e52e990">
-  <script type="module" src="../assets/guides-editor.js?v=b2ce41c73d72"></script>
+  <link rel="stylesheet" href="../assets/guides-editor.css?v=9de05de85db8">
+  <script type="module" src="../assets/guides-editor.js?v=71824fc0b92d"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,19 @@
           <button type="button" data-command="insertUnorderedList">Bullets</button>
           <button type="button" data-command="insertOrderedList">Numbered list</button>
           <button type="button" data-command="createLink">Link</button>
+          <label>Heading <select id="guides-heading">
+            <option value="">Style</option><option value="p">Paragraph</option>
+            <option value="h2">Heading 2</option><option value="h3">Heading 3</option>
+            <option value="h4">Heading 4</option><option value="h5">Heading 5</option>
+            <option value="h6">Heading 6</option>
+          </select></label>
+          <button type="button" id="guides-image">Image</button>
+        </div>
+        <div id="guides-image-panel" hidden>
+          <label>Image URL <input type="text" id="guides-image-url" inputmode="url"></label>
+          <label>Alt text <input type="text" id="guides-image-alt"></label>
+          <button type="button" id="guides-image-apply">Apply image</button>
+          <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
@@ -67,13 +80,14 @@
 <td colspan="2"><b>RESEARCH STAFF</b>
 </td></tr>
 <tr>
-<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Scientist.png" rel="noopener noreferrer" title="Xenobotanist"><img alt="Xenobotanist" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/c/c3/Scientist.png" width="64"/></a></span> <br/> <b>Xenobotanist</b>
+<td><span><a class="mw-file-description" href="https://wiki.aurorastation.org/index.php/File:Scientist.png" title="Xenobotanist" rel="noopener noreferrer"><img alt="Xenobotanist" class="mw-file-element" height="64" loading="lazy" src="https://wiki.aurorastation.org/images/c/c3/Scientist.png" width="64"></a></span> <br> <b>Xenobotanist</b>
 </td>
-<td><b>Access:</b> <a href="../pages/job-guides-1c4d25e3ea6e.html#Research" rel="noopener noreferrer" title="Job Guides">Research</a>, <a href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Xenobiologist">Xenobiology</a>, Xenobotany<br/><b>Qualifications:</b> At least 30 years of age, holds a PhD in Xenobontany or Botany, and meets the <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>.<br/><b>Employers:</b> Not defined<br/><b>Supervisors:</b> <a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director">Research Director</a><br/><b>Duties:</b> Splice plants and research their genes.<br/><b>Guides:</b> This is the guide, <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>, <a href="../pages/guide-to-away-missions-b3f0209ade62.html" rel="noopener noreferrer" title="Guide to Away Missions">Guide to Away Missions</a>
-</td></tr></tbody></table></div><div data-guides-section="intro" data-section-label="Introduction">
+<td><b>Access:</b> <a href="../pages/job-guides-1c4d25e3ea6e.html#Research" title="Job Guides" rel="noopener noreferrer">Research</a>, <a href="../pages/xenobiologist-ad6f81e338d6.html" title="Xenobiologist" rel="noopener noreferrer">Xenobiology</a>, Xenobotany<br><b>Qualifications:</b> At least 30 years of age, holds a PhD in Xenobontany or Botany, and meets the <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>.<br><b>Employers:</b> Not defined<br><b>Supervisors:</b> <a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer">Research Director</a><br><b>Duties:</b> Splice plants and research their genes.<br><b>Guides:</b> This is the guide, <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>, <a href="../pages/guide-to-away-missions-b3f0209ade62.html" title="Guide to Away Missions" rel="noopener noreferrer">Guide to Away Missions</a>
+</td></tr></tbody></table></div>
 <p>Arguably one of the most dangerous places on the ship, Xenobotany deals with the growth, maintenance, study, and splicing of plants. The Xenobotany laboratory consists of these rooms: the main laboratory, where you will modify plants; the storage room, where you will find two xenobotanist's lockers; the containment area, where you will grow plants; and the Hazardous Specimens room, for dangerous plants.
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="Your_Equipment">Your Equipment</h2></div><div data-guides-section="Your_Equipment" data-section-label="Your Equipment">
+
+<div class="mw-heading mw-heading2"><h2 id="Your_Equipment">Your Equipment</h2></div>
 <p>Here is a list of machines in your laboratory, and a brief description of their function.
 </p>
 <ul><li><b>All-in-one Grinder:</b> Reduces produce to its chemical ingredients. To use, insert produce, grind, and remove beaker.</li>
@@ -82,14 +96,14 @@
 <li><b>Chemical Dispenser:</b> Dispenses chemicals into containers. Yours starts out empty, but if you order reagent cartridges, it becomes useful for making mutagen and fertilizer. Use a screwdriver to remove cartridges.</li>
 <li><b>ChemMaster 3000:</b> Isolates and bottles chemicals; makes pills. Insert a beaker of chemicals to use.</li>
 <li><b>Flora Data Disk:</b> Holds the genetic blueprint of a plant. Alone, it is not very useful. However, when used with the two machines below, it becomes a tool for splicing plants together to create a new species. Gene data stored on a disk is perfectly preserved and never decays, regardless of how many time it is spliced into a plant. To erase a disk for re-use, activate it.</li>
-<li><b>Atmospherics Control System:</b> Pipes laid along the floor of the Hazardous Specimens room and Containment area, used for dealing with plants that produce gases or have special temperature requirements. Use the gas heater or cooler to change temperature. See <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Atmospherics</a> for more details.</li>
-<li><b>Hydroponics Trays:</b> Grow plants in 'em. See <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a> for more details.</li>
+<li><b>Atmospherics Control System:</b> Pipes laid along the floor of the Hazardous Specimens room and Containment area, used for dealing with plants that produce gases or have special temperature requirements. Use the gas heater or cooler to change temperature. See <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Atmospherics</a> for more details.</li>
+<li><b>Hydroponics Trays:</b> Grow plants in 'em. See <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a> for more details.</li>
 <li><b>Lysis-isolation Centrifuge:</b> Isolates a gene from a seed. Insert a data disk and a seed or spore, open the machine's interface, and select "Process Genome" to see the plant's genome. This destroys the seed and lets you load one of the plant's twelve genes onto the disk. A genetic sample stored in the centrifuge is not stable; the more you extract from it, the more integrity it will lose, to the point where it will not be viable. Most plant genomes can survive two or three extractions before a fresh sample is needed.</li>
-<li><b>NutriMax:</b> Contains the chemicals that you will use to help manage your plants. Doing so is essentially identical to <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Hydroponics</a>; but your NutriMax also carries Unstable Mutagen, which you can use to modify plants.</li>
+<li><b>NutriMax:</b> Contains the chemicals that you will use to help manage your plants. Doing so is essentially identical to <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Hydroponics</a>; but your NutriMax also carries Unstable Mutagen, which you can use to modify plants.</li>
 <li><b>Seed Dispenser:</b> Dispenses the base seeds needed for your job. Beware, however - it has limited stores, so if you want to avoid running out, you should generate new ones by extracting seeds from fruit or taking clippings from plants.</li>
 <li><b>Seed Extractor:</b> Insert produce and get a few packets of seeds.</li>
 <li><b>SmartFridge:</b> Store your fruit here. Your seeds too, if you're lazy and don't care about seeing seed stats.</li></ul>
-</div><div class="mw-heading mw-heading2"><h2 id="The_Tools">The Tools</h2></div>
+<div class="mw-heading mw-heading2"><h2 id="The_Tools">The Tools</h2></div>
 <div class="table-scroll"><table>
 <tbody><tr>
 <th>Name
@@ -204,33 +218,33 @@
 <td>Laboratory; Containment (NutriMax)
 </td></tr>
 </tbody></table></div>
-<div class="mw-heading mw-heading2"><h2 id="Getting_Started">Getting Started</h2></div><div data-guides-section="Getting_Started" data-section-label="Getting Started">
-<p>First, follow <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a> to get your plants growing.
+<div class="mw-heading mw-heading2"><h2 id="Getting_Started">Getting Started</h2></div>
+<p>First, follow <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a> to get your plants growing.
 </p><p>Once that's done, there are three paths you may follow:
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Splice">Splice</h3></div><div data-guides-section="Splice" data-section-label="Splice">
-<p>Difficulty: Easy<br/>Potential: Low
-</p><p>Using the plants available to you, combine the genes to create a custom plant. The process is simple: Extract a gene from one plant using the <a class="mw-redirect" href="https://wiki.aurorastation.org/index.php/Guide_to_Xenobotany#Lysis-Isolation_Centrifuge" rel="noopener noreferrer" title="Guide to Xenobotany">Centrifuge</a> and splice the gene into a second plant with the <a class="mw-redirect" href="https://wiki.aurorastation.org/index.php/Guide_to_Xenobotany#Bioballistic_Delivery_System" rel="noopener noreferrer" title="Guide to Xenobotany">injection machine</a>. Use the plant analyzer to figure out what changes you have made.
+<div class="mw-heading mw-heading3"><h3 id="Splice">Splice</h3></div>
+<p>Difficulty: Easy<br>Potential: Low
+</p><p>Using the plants available to you, combine the genes to create a custom plant. The process is simple: Extract a gene from one plant using the <a class="mw-redirect" href="https://wiki.aurorastation.org/index.php/Guide_to_Xenobotany#Lysis-Isolation_Centrifuge" title="Guide to Xenobotany" rel="noopener noreferrer">Centrifuge</a> and splice the gene into a second plant with the <a class="mw-redirect" href="https://wiki.aurorastation.org/index.php/Guide_to_Xenobotany#Bioballistic_Delivery_System" title="Guide to Xenobotany" rel="noopener noreferrer">injection machine</a>. Use the plant analyzer to figure out what changes you have made.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Mutate">Mutate</h3></div><div data-guides-section="Mutate" data-section-label="Mutate">
-<p>Difficulty: Medium<br/>Potential:  Medium
+<div class="mw-heading mw-heading3"><h3 id="Mutate">Mutate</h3></div>
+<p>Difficulty: Medium<br>Potential:  Medium
 </p><p>Add a mutagen to a plant's hydroponics tray or soil and watch its genes change randomly. Some plants have the potential to change subspecies, as well. Mutagens include radium and the Unstable Mutagen from your NutriMax. Mutagens can kill your plants, and some mutations are dangerous.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Design">Design</h3></div><div data-guides-section="Design" data-section-label="Design">
-<p>Difficulty: High<br/>Potential: Extreme
+<div class="mw-heading mw-heading3"><h3 id="Design">Design</h3></div>
+<p>Difficulty: High<br>Potential: Extreme
 </p><p>Splicing + Mutation. Using mutation, you access the full range of possible plant genes; using splicing, create a customized plant.
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="Mutants_&amp;_Rare_Plants"><span id="Mutants_.26_Rare_Plants"></span>Mutants &amp; Rare Plants</h2></div><div data-guides-section="Mutants_&amp;_Rare_Plants" data-section-label="Mutants &amp; Rare Plants">
+<div class="mw-heading mw-heading2"><h2 id="Mutants_&amp;_Rare_Plants"><span id="Mutants_.26_Rare_Plants"></span>Mutants &amp; Rare Plants</h2></div>
 <p>Most of the plants available to you are the common plants also available in Hydroponics. These are the exceptions:
 </p>
-</div><div class="toccolours mw-collapsible">
-<p><b>Plant Chart</b><br/>
+<div class="toccolours mw-collapsible">
+<p><b>Plant Chart</b><br>
 </p>
 <div class="mw-collapsible-content">
-<p><b>Mouse over any white-box text to view that trait's corresponding gene for Xenobotany.</b><br/>
-<b>Yi = Yield.</b> Determines how many products per harvest.<br/>
-<b>Ma = Maturation time.</b> A lower number means faster maturation time.<br/>
-<b>Pr = Produce time.</b> A lower number means faster product growth.<br/>
+<p><b>Mouse over any white-box text to view that trait's corresponding gene for Xenobotany.</b><br>
+<b>Yi = Yield.</b> Determines how many products per harvest.<br>
+<b>Ma = Maturation time.</b> A lower number means faster maturation time.<br>
+<b>Pr = Produce time.</b> A lower number means faster product growth.<br>
 '<i>Po = Potency.<b> Determines the amount of reagents, and strength of special effects.'</b></i>
 </p>
 <div class="table-scroll"><table class="wikitable sortable">
@@ -1036,13 +1050,13 @@
 </td></tr>
 </tbody></table></div>
 </div>
-</div><div data-guides-section="Mutants_&amp;_Rare_Plants--2" data-section-label="Mutants &amp; Rare Plants (2)">
-<p><br/>
+</div>
+<p><br>
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="Plant_Genes">Plant Genes</h2></div><div data-guides-section="Plant_Genes" data-section-label="Plant Genes">
+<div class="mw-heading mw-heading2"><h2 id="Plant_Genes">Plant Genes</h2></div>
 <p>Plants have twelve genes. Each gene contains several traits. When you transfer a gene, you transfer all the traits it contains.
 </p>
-</div><div class="table-scroll"><table class="wikitable">
+<div class="table-scroll"><table class="wikitable">
 <tbody><tr>
 <th>Gene
 </th>
@@ -1065,14 +1079,14 @@
 <tr>
 <td>Potency
 </td>
-<td>Amount of reagents contained in produce, strength of explosions,<br/>strength of splashes<br/>
+<td>Amount of reagents contained in produce, strength of explosions,<br>strength of splashes<br>
 </td></tr>
 <tr>
 <td rowspan="3">Output
 </td>
 <td>Power Production
 </td>
-<td>Can be wired up to create a battery.<br/>
+<td>Can be wired up to create a battery.<br>
 </td></tr>
 <tr>
 <td>Bioluminescent
@@ -1080,7 +1094,7 @@
 <td>Produces light.
 </td></tr>
 <tr>
-<td>Bioluminescent and<br/>Power Production<br/>
+<td>Bioluminescent and<br>Power Production<br>
 </td>
 <td>Produces light, and can be wired up to create a battery.
 </td></tr>
@@ -1121,7 +1135,7 @@
 <tr>
 <td>Endurance
 </td>
-<td>How much health the plant starts with.<br/>
+<td>How much health the plant starts with.<br>
 </td></tr>
 <tr>
 <td rowspan="3">Metabolism
@@ -1250,7 +1264,7 @@
 </td>
 <td>Spines
 </td>
-<td>Whether the produce has spines that will inject its reagents <br/>into anyone who picks it up with bare hands.
+<td>Whether the produce has spines that will inject its reagents <br>into anyone who picks it up with bare hands.
 </td></tr>
 <tr>
 <td>Explosive
@@ -1279,39 +1293,39 @@
 </td>
 <td>Immutable
 </td>
-<td>Any plant with this trait will never mutate and cannot be modified.<br/>
+<td>Any plant with this trait will never mutate and cannot be modified.<br>
 </td></tr></tbody></table></div>
 <div class="mw-heading mw-heading2"><h2 id="Hazards">Hazards</h2></div>
-<div class="mw-heading mw-heading3"><h3 id="Gas_Production">Gas Production</h3></div><div data-guides-section="Gas_Production" data-section-label="Gas Production">
+<div class="mw-heading mw-heading3"><h3 id="Gas_Production">Gas Production</h3></div>
 <p>Some mutant plants create gases, some of which can poison or suffocate you. Protect yourself with a gas mask and an oxygen supply, and flip the lid on a hydroponics basin to isolate a plant. Grow gas-producing plants in the Hazardous Specimens room.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="K'ois"><span id="K.27ois"></span>K'ois</h3></div><div data-guides-section="K&#x27;ois" data-section-label="K&#x27;ois">
+<div class="mw-heading mw-heading3"><h3 id="K'ois"><span id="K.27ois"></span>K'ois</h3></div>
 <p>K'ois is a Vaurca delicacy which is highly poisonous because it contains phoron. When it matures, it spreads spores in a gaseous cloud that will poison anyone who inhales it. If you inhale it, call for Medical immediately. Protect yourself with a gas mask or face mask. K'ois will also inject K'ois into any nearby containers or produce. Best grown in the Hazardous Specimens room.
 </p><p>K'ois Mycosis is a disease caused by breathing, swallowing, or injecting large amounts of K'ois. In its early stages, symptoms include lung damage, hypoxia, and liver damage. The last stage of K'ois mycosis is highly contagious. Infected individuals will cough large clouds of spores identical to those spread by the plant itself, seeding new growth of k'ois adjacent to the infected individual and administering k'ois via inhalation to those nearby. This spore distribution stops when the individual dies. K'ois mycosis can only be cured with surgery to remove k'ois from the lungs.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Spines,_Explosions,_and_Juiciness"><span id="Spines.2C_Explosions.2C_and_Juiciness"></span>Spines, Explosions, and Juiciness</h3></div><div data-guides-section="Spines,_Explosions,_and_Juiciness" data-section-label="Spines, Explosions, and Juiciness">
+<div class="mw-heading mw-heading3"><h3 id="Spines,_Explosions,_and_Juiciness"><span id="Spines.2C_Explosions.2C_and_Juiciness"></span>Spines, Explosions, and Juiciness</h3></div>
 <p>Plants that mutate spines can apply the chemicals they contain to anyone who touches them. Protect yourself with thick gardening gloves. Plants that explode, or are very juicy, will also spread their contents when thrown.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Vines">Vines</h3></div><div data-guides-section="Vines" data-section-label="Vines">
+<div class="mw-heading mw-heading3"><h3 id="Vines">Vines</h3></div>
 <p>Plants with the "Vine" trait will spread out of their tray and onto the ground. If they're harmless plants, they're merely annoying. But beware of modifications: If they have spines, they will inject you with whatever chemical they hold.
 </p>
-</div><div class="mw-heading mw-heading2"><h2 id="Expeditions">Expeditions</h2></div><div data-guides-section="Expeditions" data-section-label="Expeditions">
-<p>While much of a Xenobotanist's work can be performed on the Horizon alone, there exist numerous xenoflora across away sites that can be studied. This involves joining an expedition, cataloging environmental data, and clipping flora trimmings for seeds to plant on the Horizon. Upon return, all of the data and plants you have collected allow for replication for further lab studying. You should coordinate with the <a href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Xenoarcheologist">Xenoarcheologist</a> and <a href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Xenobiologist">Xenobiologist</a> when planning an expedition.
+<div class="mw-heading mw-heading2"><h2 id="Expeditions">Expeditions</h2></div>
+<p>While much of a Xenobotanist's work can be performed on the Horizon alone, there exist numerous xenoflora across away sites that can be studied. This involves joining an expedition, cataloging environmental data, and clipping flora trimmings for seeds to plant on the Horizon. Upon return, all of the data and plants you have collected allow for replication for further lab studying. You should coordinate with the <a href="../pages/xenoarcheologist-bbcadb46233e.html" title="Xenoarcheologist" rel="noopener noreferrer">Xenoarcheologist</a> and <a href="../pages/xenobiologist-ad6f81e338d6.html" title="Xenobiologist" rel="noopener noreferrer">Xenobiologist</a> when planning an expedition.
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Preparing_the_Quark">Preparing the Quark</h3></div><div data-guides-section="Preparing_the_Quark" data-section-label="Preparing the Quark">
-<p><i>See also: <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a></i>
+<div class="mw-heading mw-heading3"><h3 id="Preparing_the_Quark">Preparing the Quark</h3></div>
+<p><i>See also: <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a></i>
 The Quark is the science department's shuttle, and as such is equipped with anything you might need to have a safe, productive expedition. Sometimes the Quark might not be the best option or is out of action for a variety of reasons. In these cases, you may also use the Intrepid.
 </p><p>Naturally, your equipment is going to need to go on the Quark in its cargo bay, before anything else. Thankfully, a hallway leads from your storage space by EVA right to the hangars. Some extra equipment may be in the Intrepid Hangar as well, so always make sure you double check you have everything!
 </p><p>After everything is stowed in the cargo bay, head into the main compartment and turn on the yellow-marked pump by the large, red-striped tank. Set the pressure to 5,000 kPa (you can max the pump out, but you don't need more than 5,000kPa). Now, set the pump leading from the CO2 canister nearby to the same value. Congrats, you're filling the Quark's thrusters! It's recommended, if you're going on a long voyage, to fill up the CO2 canister a bit more at Fuel Storage, next to the Intrepid Hangar, so you don't randomly run out of thrust. You can always ask for a Hangar Technician to do this if you're busy with other preparations.
 </p><p>When you're taking off, make sure to turn on your thrusters at the <b>engine console</b>. A good value for the thruster limiters is 50-60%. You can also boost your <b>acceleration limiter</b> at the <b>helm control console</b>, which allows you to move faster than the speed of nothing.
-</p><p>If you lack confidence in your ability to drive, you can also ask a <a href="../pages/bridge-crewman-a8a16d2c960f.html" rel="noopener noreferrer" title="Bridge Crewman">Bridge Crewman</a> to pilot the Quark for you. Chances are they'll be happy to help!
+</p><p>If you lack confidence in your ability to drive, you can also ask a <a href="../pages/bridge-crewman-a8a16d2c960f.html" title="Bridge Crewman" rel="noopener noreferrer">Bridge Crewman</a> to pilot the Quark for you. Chances are they'll be happy to help!
 </p>
-</div><div class="mw-heading mw-heading3"><h3 id="Where_do_I_go_again?"><span id="Where_do_I_go_again.3F"></span>Where do I go again?</h3></div><div data-guides-section="Where_do_I_go_again?" data-section-label="Where do I go again?">
+<div class="mw-heading mw-heading3"><h3 id="Where_do_I_go_again?"><span id="Where_do_I_go_again.3F"></span>Where do I go again?</h3></div>
 <p>Sometimes, Command or Engineering is lazy and either doesn't move the Horizon, or doesn't set up thrusters. In either case, it's your job to head to the away site of your choice and start spelunking!
 </p><p>By default, the Quark doesn't come equipped with the coordinates for every away site in the sector. However, at the start of every round, a <b>sensors readout</b> will be printed at every command console on the Horizon. This sensor readout tells you the bearing, in angular degrees, of where the away sites are from the original location of the Horizon. If a mysterious asteroid is bearing 90 degrees, the Horizon moving to the right means the bearing will be different. Make sure to mark down the location of the Horizon at the start of the shift!
-</p><p>You can get a sensor readout from the Pilot Room, which is to the right of the Intrepid Hangar. Walk right in and pick up the paper. If you are lazy, the <a href="../pages/bridge-crewman-a8a16d2c960f.html" rel="noopener noreferrer" title="Bridge Crewman">Bridge Crewman</a> can also fax you one.
+</p><p>You can get a sensor readout from the Pilot Room, which is to the right of the Intrepid Hangar. Walk right in and pick up the paper. If you are lazy, the <a href="../pages/bridge-crewman-a8a16d2c960f.html" title="Bridge Crewman" rel="noopener noreferrer">Bridge Crewman</a> can also fax you one.
 </p>
-</div><center>
+<center>
 <div class="table-scroll"><table>
 <tbody><tr>
 <td colspan="2"><div><b>Research Department</b></div>
@@ -1319,17 +1333,17 @@ The Quark is the science department's shuttle, and as such is equipped with anyt
 <tr>
 <td><b>Head of department</b>
 </td>
-<td><a href="../pages/research-director-6ca6428c8624.html" rel="noopener noreferrer" title="Research Director">Research Director</a>
+<td><a href="../pages/research-director-6ca6428c8624.html" title="Research Director" rel="noopener noreferrer">Research Director</a>
 </td></tr>
 <tr>
 <td><b>Personnel</b>
 </td>
-<td><a href="../pages/scientist-1532e258d9c4.html" rel="noopener noreferrer" title="Scientist">Scientist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Xenobiologist">Xenobiologist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Xenoarcheologist">Xenoarcheologist</a> - <a class="mw-redirect" href="../pages/machinist-57c1cdb9d5e8.html" rel="noopener noreferrer" title="Roboticist">Roboticist</a>
+<td><a href="../pages/scientist-1532e258d9c4.html" title="Scientist" rel="noopener noreferrer">Scientist</a> - <a href="../pages/xenobiologist-ad6f81e338d6.html" title="Xenobiologist" rel="noopener noreferrer">Xenobiologist</a> - <a href="../pages/xenoarcheologist-bbcadb46233e.html" title="Xenoarcheologist" rel="noopener noreferrer">Xenoarcheologist</a> - <a class="mw-redirect" href="../pages/machinist-57c1cdb9d5e8.html" title="Roboticist" rel="noopener noreferrer">Roboticist</a>
 </td></tr>
 <tr>
 <td><b>Useful guides</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> - <a href="../pages/integrated-electronics-74964710d6db.html" rel="noopener noreferrer" title="Integrated Electronics">Integrated Electronics</a> - <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a> - <a href="../pages/guide-to-modular-weaponry-bc5b8ce30cf1.html" rel="noopener noreferrer" title="Guide to Modular Weaponry">Guide to Modular Weaponry</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> - <a href="../pages/integrated-electronics-74964710d6db.html" title="Integrated Electronics" rel="noopener noreferrer">Integrated Electronics</a> - <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a> - <a href="../pages/guide-to-modular-weaponry-bc5b8ce30cf1.html" title="Guide to Modular Weaponry" rel="noopener noreferrer">Guide to Modular Weaponry</a>
 </td></tr></tbody></table></div>
 </center>
 <center>
@@ -1340,54 +1354,58 @@ The Quark is the science department's shuttle, and as such is equipped with anyt
 <tr>
 <td><b>General</b>
 </td>
-<td><a href="../pages/getting-started-7ec824c1a1ff.html" rel="noopener noreferrer" title="Getting Started">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" rel="noopener noreferrer" title="Combat">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" rel="noopener noreferrer" title="Guide to EVA">Guide to EVA</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" rel="noopener noreferrer" title="Guide to Communication Devices">Guide to Communication</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" rel="noopener noreferrer" title="Stellar Corporate Conglomerate Occupation Qualifications">Stellar Corporate Conglomerate Occupation Qualifications</a>
+<td><a href="../pages/getting-started-7ec824c1a1ff.html" title="Getting Started" rel="noopener noreferrer">Getting Started</a> - <a class="mw-redirect" href="../pages/guide-to-combat-83191226ca15.html" title="Combat" rel="noopener noreferrer">Guide to Combat</a> - <a href="../pages/guide-to-eva-662ec612748d.html" title="Guide to EVA" rel="noopener noreferrer">Guide to EVA</a> - <a href="../pages/guide-to-communication-devices-59f22e84ab84.html" title="Guide to Communication Devices" rel="noopener noreferrer">Guide to Communication</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/stellar-corporate-conglomerate-occupation-qualifications-435bedb5ba38.html" title="Stellar Corporate Conglomerate Occupation Qualifications" rel="noopener noreferrer">Stellar Corporate Conglomerate Occupation Qualifications</a>
 </td></tr>
 <tr>
 <td><b>Command</b>
 </td>
-<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" rel="noopener noreferrer" title="Guide to Command">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" rel="noopener noreferrer" title="Guide to Paperwork">Guide to Paperwork</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" rel="noopener noreferrer" title="Guide to Faxes">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" rel="noopener noreferrer" title="Chain of Command">Chain of Command</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a>
+<td><a href="../pages/guide-to-command-1dc3c50ba6d2.html" title="Guide to Command" rel="noopener noreferrer">Guide to Command</a> - <a href="../pages/guide-to-paperwork-0907b5777bff.html" title="Guide to Paperwork" rel="noopener noreferrer">Guide to Paperwork</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a> - <a href="../pages/guide-to-faxes-95a7be966efa.html" title="Guide to Faxes" rel="noopener noreferrer">Guide to Faxes</a> - <a href="../pages/chain-of-command-4d897d10f26d.html" title="Chain of Command" rel="noopener noreferrer">Chain of Command</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a>
 </td></tr>
 <tr>
 <td><b>Security</b>
 </td>
-<td><a href="../pages/security-officer-0f25834dcaf7.html" rel="noopener noreferrer" title="Security Officer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" rel="noopener noreferrer" title="Guide to Contraband">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" rel="noopener noreferrer" title="Corporate Regulations">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" rel="noopener noreferrer" title="Guide to Cadavers">Guide to Cadavers</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" rel="noopener noreferrer" title="Standard Operating Procedure">Standard Operating Procedure</a>
+<td><a href="../pages/security-officer-0f25834dcaf7.html" title="Security Officer" rel="noopener noreferrer">Guide to Security</a> - <a href="../pages/guide-to-contraband-87a87da1f3c2.html" title="Guide to Contraband" rel="noopener noreferrer">Guide to Contraband</a> - <a href="../pages/corporate-regulations-56e2c9690e95.html" title="Corporate Regulations" rel="noopener noreferrer">Corporate Regulations</a> - <a href="../pages/guide-to-cadavers-0f334520c60a.html" title="Guide to Cadavers" rel="noopener noreferrer">Guide to Cadavers</a> - <a href="../pages/standard-operating-procedure-7e63e0a77d36.html" title="Standard Operating Procedure" rel="noopener noreferrer">Standard Operating Procedure</a>
 </td></tr>
 <tr>
 <td><b>Engineering</b>
 </td>
-<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Construction">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" rel="noopener noreferrer" title="Guide to Advanced Construction">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" rel="noopener noreferrer" title="Hacking">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" rel="noopener noreferrer" title="Guide to Atmospherics">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" rel="noopener noreferrer" title="Supermatter Engine">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" rel="noopener noreferrer" title="Guide to the INDRA">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" rel="noopener noreferrer" title="Solars">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" rel="noopener noreferrer" title="Telecommunications">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" rel="noopener noreferrer" title="Guide to Shields">Shields</a>
+<td><a href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Construction" rel="noopener noreferrer">Guide to Construction</a> - <a class="mw-redirect" href="../pages/guide-to-construction-6605e88a4ebb.html" title="Guide to Advanced Construction" rel="noopener noreferrer">Guide to Advanced Construction</a> - <a class="mw-redirect" href="../pages/guide-to-hacking-6c9b023d3313.html" title="Hacking" rel="noopener noreferrer">Hacking</a> - <a href="../pages/guide-to-atmospherics-805a863b9418.html" title="Guide to Atmospherics" rel="noopener noreferrer">Guide to Atmospherics</a> - <a class="mw-redirect" href="../pages/supermatter-reactor-ccec3e20586f.html" title="Supermatter Engine" rel="noopener noreferrer">Supermatter Engine</a> - <a href="../pages/guide-to-the-indra-ac173767925e.html" title="Guide to the INDRA" rel="noopener noreferrer">INDRA Engine</a> - <a href="../pages/solars-cdf229918d9b.html" title="Solars" rel="noopener noreferrer">Setting up the Solar Array</a> - <a href="../pages/telecommunications-1d2eb916fd24.html" title="Telecommunications" rel="noopener noreferrer">Telecommunications</a> - <a href="../pages/guide-to-shields-ebad7196b950.html" title="Guide to Shields" rel="noopener noreferrer">Shields</a>
 </td></tr>
 <tr>
 <td><b>Medical</b>
 </td>
-<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" rel="noopener noreferrer" title="Guide to Medicine">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" rel="noopener noreferrer" title="Surgery">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" rel="noopener noreferrer" title="Guide to Chemistry">Guide to Chemistry</a>
+<td><a href="../pages/guide-to-medicine-746ce4b5bf25.html" title="Guide to Medicine" rel="noopener noreferrer">Guide to Medicine</a> - <a href="../pages/surgery-022eaabcc673.html" title="Surgery" rel="noopener noreferrer">Guide to Surgery</a> - <a href="../pages/guide-to-chemistry-7a7b170818bc.html" title="Guide to Chemistry" rel="noopener noreferrer">Guide to Chemistry</a>
 </td></tr>
 <tr>
 <td><b>Research</b>
 </td>
-<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" rel="noopener noreferrer" title="Guide to Research and Development">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" rel="noopener noreferrer" title="Guide to Xenobiology">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" rel="noopener noreferrer" title="Guide to Xenobotany">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" rel="noopener noreferrer" title="Guide to Xenoarchaeology">Guide to Xenoarchaeology</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" rel="noopener noreferrer" title="Guide to Telescience">Guide to Telescience</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" rel="noopener noreferrer" title="Guide to Piloting">Guide to Piloting</a>
+<td><a href="../pages/guide-to-research-and-development-7dc7dfd0c4f0.html" title="Guide to Research and Development" rel="noopener noreferrer">Guide to Research and Development</a> - <a class="mw-redirect" href="../pages/xenobiologist-ad6f81e338d6.html" title="Guide to Xenobiology" rel="noopener noreferrer">Guide to Xenobiology</a> - <a class="mw-redirect" href="../pages/xenobotanist-5a22bf3f4b89.html" title="Guide to Xenobotany" rel="noopener noreferrer">Guide to Xenobotany</a> - <a class="mw-redirect" href="../pages/xenoarcheologist-bbcadb46233e.html" title="Guide to Xenoarchaeology" rel="noopener noreferrer">Guide to Xenoarchaeology</a> -  <a href="../pages/guide-to-telescience-28cd03f3b4ed.html" title="Guide to Telescience" rel="noopener noreferrer">Guide to Telescience</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html" title="Guide to Piloting" rel="noopener noreferrer">Guide to Piloting</a>
 </td></tr>
 <tr>
 <td><b>Operations</b>
 </td>
-<td><a href="../pages/guide-to-mining-738263bb8077.html" rel="noopener noreferrer" title="Guide to Mining">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" rel="noopener noreferrer" title="Guide to Robotics">Guide to Robotics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html#Shuttle_Maintenance" rel="noopener noreferrer" title="Guide to Piloting">Guide to Shuttle Maintenance</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html#Operations" rel="noopener noreferrer" title="Guide to Gunnery">Guide to Gunnery</a>
+<td><a href="../pages/guide-to-mining-738263bb8077.html" title="Guide to Mining" rel="noopener noreferrer">Guide to Mining</a> - <a href="../pages/guide-to-robotics-c7d04966e2db.html" title="Guide to Robotics" rel="noopener noreferrer">Guide to Robotics</a> - <a href="../pages/guide-to-piloting-26ea8b9374f8.html#Shuttle_Maintenance" title="Guide to Piloting" rel="noopener noreferrer">Guide to Shuttle Maintenance</a> - <a href="../pages/guide-to-gunnery-c99d8242a274.html#Operations" title="Guide to Gunnery" rel="noopener noreferrer">Guide to Gunnery</a>
 </td></tr>
 <tr>
 <td><b>Civilian</b>
 </td>
-<td><a href="../pages/guide-to-food-c2c88df5ff68.html" rel="noopener noreferrer" title="Guide to Food">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" rel="noopener noreferrer" title="Guide to Drinks">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" rel="noopener noreferrer" title="Guide to Hydroponics">Guide to Hydroponics</a>
+<td><a href="../pages/guide-to-food-c2c88df5ff68.html" title="Guide to Food" rel="noopener noreferrer">Guide to Food</a> - <a href="../pages/guide-to-drinks-450b0b0afbb7.html" title="Guide to Drinks" rel="noopener noreferrer">Guide to Drinks</a> - <a href="../pages/guide-to-hydroponics-c500c139cb6f.html" title="Guide to Hydroponics" rel="noopener noreferrer">Guide to Hydroponics</a>
 </td></tr>
 <tr>
 <td><b>Non-human</b>
 </td>
-<td><a href="../pages/cyborg-b98c9f3a3872.html" rel="noopener noreferrer" title="Cyborg">Cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" rel="noopener noreferrer" title="AI">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" rel="noopener noreferrer" title="Psionics">Guide to Psionics</a>
+<td><a href="../pages/cyborg-b98c9f3a3872.html" title="Cyborg" rel="noopener noreferrer">Cyborg</a> - <a href="../pages/ai-11fb682be0a0.html" title="AI" rel="noopener noreferrer">AI</a> - <a href="../pages/psionics-dda3bc3777c0.html" title="Psionics" rel="noopener noreferrer">Guide to Psionics</a>
 </td></tr>
 <tr>
 <td><b>Special</b>
 </td>
-<td><a href="../pages/odyssey-29215b5404a6.html" rel="noopener noreferrer" title="Odyssey">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" rel="noopener noreferrer" title="Mercenary">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" rel="noopener noreferrer" title="Ninja">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" rel="noopener noreferrer" title="Changeling">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" rel="noopener noreferrer" title="Vampire">Vampire</a> - <a href="../pages/raider-73e910602efb.html" rel="noopener noreferrer" title="Raider">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" rel="noopener noreferrer" title="Revolutionary">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" rel="noopener noreferrer" title="Cult">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" rel="noopener noreferrer" title="Technomancer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" rel="noopener noreferrer" title="Improvised Weapons">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" rel="noopener noreferrer" title="Uplink">Uplink</a>
+<td><a href="../pages/odyssey-29215b5404a6.html" title="Odyssey" rel="noopener noreferrer">Odyssey</a> - <a href="../pages/mercenary-9455d6da063c.html" title="Mercenary" rel="noopener noreferrer">Mercenary</a> - <a class="mw-redirect" href="../pages/operative-cdb377b65d5c.html" title="Ninja" rel="noopener noreferrer">Ninja</a> - <a href="../pages/changeling-b27c131dd047.html" title="Changeling" rel="noopener noreferrer">Changeling</a> - <a href="../pages/vampire-ef177717b2d6.html" title="Vampire" rel="noopener noreferrer">Vampire</a> - <a href="../pages/raider-73e910602efb.html" title="Raider" rel="noopener noreferrer">Raider</a> - <a href="../pages/revolutionary-d76a48c9d538.html" title="Revolutionary" rel="noopener noreferrer">Revolutionary</a> - <a href="../pages/cult-f874c2dbca46.html" title="Cult" rel="noopener noreferrer">Cultist</a> - <a href="../pages/technomancer-ec45f2f5d687.html" title="Technomancer" rel="noopener noreferrer">Technomancer</a> - <a href="../pages/improvised-weapons-abe968737283.html" title="Improvised Weapons" rel="noopener noreferrer">Guide to Improvised Weapons</a> - <a href="../pages/uplink-e9413f86c25a.html" title="Uplink" rel="noopener noreferrer">Uplink</a>
 </td></tr></tbody></table></div>
 </center>
+
+
+
+
 </div></article></div></main>
   <footer><div class="frame footer-inner"><div><strong>Aurora Information Uplink</strong>
     <p>Community wiki mirror · <a href="https://wiki.aurorastation.org/index.php/Guide_to_Xenobotany">Original wiki</a> · <a href="../articles.html">All articles</a></p></div>

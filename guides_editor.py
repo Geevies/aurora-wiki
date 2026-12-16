@@ -1,7 +1,11 @@
 """Render and publish editable sections of the wiki's guides."""
 
 import argparse
+import base64
+import binascii
+import gzip
 import hashlib
+import io
 import json
 import re
 import subprocess
@@ -16,6 +20,7 @@ from bs4 import BeautifulSoup, Tag
 GUIDES_INDEX = "guides-572cd72feb9a"
 GUIDE_ID = re.compile(r"[a-z0-9][a-z0-9-]*-[a-f0-9]{12}")
 ARTICLE = re.compile(r'(<article class="wiki-content">)(.*?)(</article>)', re.S)
+SIDEBAR = re.compile(r'(<div class="article-layout">)(?:<aside><nav aria-label="On this page">.*?</nav></aside>)?(?=<article class="wiki-content">)', re.S)
 EDIT_BUTTON = '<button type="button" class="button secondary" id="guides-edit" hidden>Edit</button>'
 EDITOR = """    <section class="guides-editor" data-guides-page="{guide}" data-guides-state="{state}" data-guides-revision="{revision}" aria-label="Guide editor" hidden>
       <div id="guides-editor-controls">
@@ -25,6 +30,19 @@ EDITOR = """    <section class="guides-editor" data-guides-page="{guide}" data-g
           <button type="button" data-command="insertUnorderedList">Bullets</button>
           <button type="button" data-command="insertOrderedList">Numbered list</button>
           <button type="button" data-command="createLink">Link</button>
+          <label>Heading <select id="guides-heading">
+            <option value="">Style</option><option value="p">Paragraph</option>
+            <option value="h2">Heading 2</option><option value="h3">Heading 3</option>
+            <option value="h4">Heading 4</option><option value="h5">Heading 5</option>
+            <option value="h6">Heading 6</option>
+          </select></label>
+          <button type="button" id="guides-image">Image</button>
+        </div>
+        <div id="guides-image-panel" hidden>
+          <label>Image URL <input type="text" id="guides-image-url" inputmode="url"></label>
+          <label>Alt text <input type="text" id="guides-image-alt"></label>
+          <button type="button" id="guides-image-apply">Apply image</button>
+          <button type="button" id="guides-image-remove" hidden>Remove image</button>
         </div>
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
@@ -56,6 +74,69 @@ ALLOWED_TAGS = {
     "a", "b", "blockquote", "br", "code", "div", "em", "i", "img", "li",
     "ol", "p", "s", "span", "strong", "sub", "sup", "u", "ul",
 }
+ARTICLE_CLEANER = dict(
+    tags=set(nh3.ALLOWED_TAGS) | {
+        "center", "details", "summary", "figure", "figcaption", "kbd", "samp", "wbr", "hr", "mark",
+    },
+    clean_content_tags={"script", "style", "iframe", "form", "object", "template"},
+    attributes={
+        "*": {"id", "class", "title", "lang", "dir"},
+        "a": {"href"},
+        "img": {"src", "alt", "width", "height", "loading"},
+        "ol": {"start", "type"},
+        "td": {"colspan", "rowspan", "headers"},
+        "th": {"colspan", "rowspan", "scope", "headers"},
+    },
+    url_schemes={"http", "https", "mailto", "byond"},
+    link_rel="noopener noreferrer",
+)
+MAX_ARTICLE_BYTES = 2_000_000
+MAX_ENCODED_ARTICLE = 63_000
+
+
+def unpack_article(encoded):
+    if not isinstance(encoded, str) or len(encoded) > MAX_ENCODED_ARTICLE:
+        raise ValueError("The compressed draft exceeds the publication limit.")
+    try:
+        compressed = base64.b64decode(encoded, validate=True)
+        with gzip.GzipFile(fileobj=io.BytesIO(compressed)) as stream:
+            data = stream.read(MAX_ARTICLE_BYTES + 1)
+        if len(data) > MAX_ARTICLE_BYTES:
+            raise ValueError("The guide exceeds the article size limit.")
+        return data.decode("utf-8")
+    except (binascii.Error, EOFError, OSError, UnicodeError) as error:
+        raise ValueError("The guide request could not be decoded.") from error
+
+
+def sidebar_markup(outline):
+    if not outline:
+        return ""
+    contents = "".join(f'<li><a href="#{escape(anchor)}">{escape(label)}</a></li>' for anchor, label in outline)
+    return f'<aside><nav aria-label="On this page"><strong>On this page</strong><ul>{contents}</ul></nav></aside>'
+
+
+def layout_article(html, add_ids=False):
+    article = BeautifulSoup(html, "html.parser")
+    taken = {node["id"] for node in article.find_all(id=True)}
+    outline = []
+    for heading in article.select("h2, h3, h4, h5, h6"):
+        label = heading.get_text(" ", strip=True)
+        anchor = heading if heading.get("id") else heading.find(id=True)
+        if not label:
+            continue
+        if not anchor and add_ids:
+            stem = re.sub(r"[^\w-]+", "-", label.casefold()).strip("-") or "heading"
+            candidate = stem
+            number = 2
+            while candidate in taken:
+                candidate = f"{stem}-{number}"
+                number += 1
+            heading["id"] = candidate
+            taken.add(candidate)
+            anchor = heading
+        if anchor:
+            outline.append((anchor["id"], label))
+    return str(article) if add_ids else html, outline
 
 
 def digest(value):
@@ -150,25 +231,27 @@ def section_blocks(nodes):
 
 
 def render(docs, guide, state, imported):
-    edits = state.get("sections", state)
-    parts = article_sections(imported)
-    sections = {section_id: html for section_id, _, html in parts if section_id}
-    if not sections:
-        raise ValueError("No editable sections were found in this guide.")
-    for section_id, edit in edits.items():
-        if section_id not in sections or edit["import"] != digest(sections[section_id]):
-            raise ValueError(f"The imported {section_id} section changed. Reconcile its saved edit before publishing.")
-        if edit["html"] != clean_section(edit["html"]):
-            raise ValueError(f"Saved section {section_id} does not contain approved HTML.")
-    article = "".join(
-        f'<div data-guides-section="{escape(section_id)}" data-section-label="{escape(label)}">'
-        f'{edits.get(section_id, {}).get("html", html)}</div>' if section_id else html
-        for section_id, label, html in parts
-    )
+    if "article" in state:
+        edit = state["article"]
+        if edit["import"] != digest(imported):
+            raise ValueError("The imported guide changed. Reconcile its saved article before publishing.")
+        article, outline = layout_article(nh3.clean(edit["html"], **ARTICLE_CLEANER), add_ids=True)
+    else:
+        edits = state.get("sections", state)
+        parts = article_sections(imported)
+        sections = {section_id: html for section_id, _, html in parts if section_id}
+        for section_id, edit in edits.items():
+            if section_id not in sections or edit["import"] != digest(sections[section_id]):
+                raise ValueError(f"The imported {section_id} section changed. Reconcile its saved edit before publishing.")
+            if edit["html"] != clean_section(edit["html"]):
+                raise ValueError(f"Saved section {section_id} does not contain approved HTML.")
+        article = "".join(edits.get(section_id, {}).get("html", html) for section_id, _, html in parts) if edits else imported
+        article, outline = layout_article(article)
     revision = digest(encode([imported, state]))
     page = docs / page_path(guide)
     source = page.read_text(encoding="utf-8")
     source = EDITOR_BLOCK.sub("", EDITOR_ASSETS.sub("", source)).replace(EDIT_BUTTON, "")
+    source = SIDEBAR.sub(lambda match: match[1] + sidebar_markup(outline), source)
     source, count = ARTICLE.subn(lambda match: match[1] + article + match[3], source)
     if count != 1:
         raise ValueError("Could not replace the guide article.")
@@ -191,12 +274,14 @@ def read_json(path):
 
 def rollback(ref, state_path):
     if ref == "original":
-        return {}
+        return {"sections": {}}
     if not isinstance(ref, str) or not re.fullmatch(r"[0-9a-f]{40}", ref):
         raise ValueError("Select an existing revision or the original import.")
     subprocess.run(["git", "merge-base", "--is-ancestor", ref, "HEAD"], check=True)
     state = json.loads(subprocess.check_output(["git", "show", f"{ref}:{state_path.as_posix()}"], encoding="utf-8"))
-    return state.get("sections", state)
+    if "article" in state:
+        return {"article": state["article"]}
+    return {"sections": state.get("sections", state)}
 
 
 def publish(docs, request):
@@ -218,8 +303,13 @@ def publish(docs, request):
     if request.get("base") != digest(encode([imported, state])):
         raise ValueError("This guide changed since you opened the editor. Reload before publishing.")
     if set(request) == {"base", "restore"}:
-        edits = rollback(request["restore"], state_path)
+        updated = rollback(request["restore"], state_path)
+    elif set(request) == {"base", "article_gzip"}:
+        html = unpack_article(request["article_gzip"])
+        updated = {"article": {"import": digest(imported), "html": nh3.clean(html, **ARTICLE_CLEANER)}}
     elif set(request) in ({"base", "section", "html"}, {"base", "sections"}):
+        if "article" in state:
+            raise ValueError("Open the current editor to update the full article.")
         if "section" in request:
             if not isinstance(request["section"], str):
                 raise ValueError("Select an editable guide section.")
@@ -235,11 +325,12 @@ def publish(docs, request):
             if section_id not in sections:
                 raise ValueError("The request includes an unknown guide section.")
             edits[section_id] = {"import": digest(sections[section_id]), "html": clean_section(html)}
+        updated = {"sections": edits}
     else:
         raise ValueError("Paste the publish request copied from the guide editor.")
     # Restoring content still creates a new revision. A draft prepared before
     # a publish and rollback must be reviewed again before it can overwrite it.
-    state = {"revision": uuid4().hex, "sections": edits}
+    state = {"revision": uuid4().hex, **updated}
     render(docs, guide, state, imported)
     state_path.parent.mkdir(exist_ok=True)
     state_path.write_text(encode(state), encoding="utf-8", newline="\n")
