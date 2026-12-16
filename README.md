@@ -21,8 +21,8 @@ The crawler uses the public MediaWiki article list when it responds, then follow
 
 ## Edit or restore a guide
 
-1. Open the guide you want to change and choose **Edit** in its header. Select a section. The editor supports text, emphasis, lists, and links. Imported headings and navigation tables stay in place.
-2. Choose **Preview** to see the draft on the real page. Choose **Copy request**, then **Open GitHub to publish**.
+1. Open the guide you want to change and choose **Edit** in its header. Click the text you want to change. You can edit multiple sections in one draft using the formatting toolbar at the bottom of the screen.
+2. Choose **Preview** to see all your edits in the wiki layout. Choose **Copy request**, then **Open GitHub to publish**.
 3. Sign in to GitHub with an account that has write access to this repository. Choose **Run workflow** on `main`, paste the copied text into **Publish request**, and run it. The workflow commits the edit and deploys Pages. Open the run to see its progress.
 4. To roll back, choose **Version history** in the editor, select an older revision or the original import, and choose **Prepare rollback**. Copy and publish that request the same way. Restoring adds a commit to the history.
 

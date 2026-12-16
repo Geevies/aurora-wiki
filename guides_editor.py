@@ -18,13 +18,7 @@ GUIDE_ID = re.compile(r"[a-z0-9][a-z0-9-]*-[a-f0-9]{12}")
 ARTICLE = re.compile(r'(<article class="wiki-content">)(.*?)(</article>)', re.S)
 EDIT_BUTTON = '<button type="button" class="button secondary" id="guides-edit" hidden>Edit</button>'
 EDITOR = """    <section class="guides-editor" data-guides-page="{guide}" data-guides-state="{state}" data-guides-revision="{revision}" aria-label="Guide editor" hidden>
-      <div id="guides-editor-controls" hidden>
-        <div class="guides-editor-row">
-          <label for="guides-section">Section</label>
-          <select id="guides-section"></select>
-          <a href="https://github.com/login?return_to=%2FGeevies%2Faurora-wiki%2Factions%2Fworkflows%2Fwiki-pages.yml" target="_blank" rel="noopener">Sign in to GitHub</a>
-          <button type="button" id="guides-history">Version history</button>
-        </div>
+      <div id="guides-editor-controls">
         <div class="guides-editor-row" id="guides-format" role="group" aria-label="Text formatting">
           <button type="button" data-command="bold">Bold</button>
           <button type="button" data-command="italic">Italic</button>
@@ -35,6 +29,7 @@ EDITOR = """    <section class="guides-editor" data-guides-page="{guide}" data-g
         <div class="guides-editor-row">
           <button type="button" id="guides-preview">Preview</button>
           <button type="button" id="guides-resume" hidden>Keep editing</button>
+          <button type="button" id="guides-history" aria-controls="guides-history-panel" aria-expanded="false">Version history</button>
           <button type="button" id="guides-discard">Discard draft</button>
         </div>
         <div id="guides-history-panel" hidden>
@@ -207,6 +202,7 @@ def rollback(ref, state_path):
 def publish(docs, request):
     if not isinstance(request, dict):
         raise ValueError("Paste the request copied from the guide editor.")
+    request = request.copy()
     guide = request.pop("page", GUIDES_INDEX)
     if not isinstance(guide, str) or not GUIDE_ID.fullmatch(guide):
         raise ValueError("Unknown guide.")
@@ -223,13 +219,22 @@ def publish(docs, request):
         raise ValueError("This guide changed since you opened the editor. Reload before publishing.")
     if set(request) == {"base", "restore"}:
         edits = rollback(request["restore"], state_path)
-    elif set(request) == {"base", "section", "html"}:
-        edits = state.get("sections", state)
+    elif set(request) in ({"base", "section", "html"}, {"base", "sections"}):
+        if "section" in request:
+            if not isinstance(request["section"], str):
+                raise ValueError("Select an editable guide section.")
+            changes = {request["section"]: request["html"]}
+        else:
+            changes = request["sections"]
+            size = len(json.dumps(request, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+            if not isinstance(changes, dict) or not changes or size > 48000:
+                raise ValueError("Send a publish request with edits totaling at most 48 KB.")
+        edits = state.get("sections", state).copy()
         sections = {section_id: html for section_id, _, html in article_sections(imported) if section_id}
-        section_id = request["section"]
-        if not isinstance(section_id, str) or section_id not in sections:
-            raise ValueError("Select an editable guide section.")
-        edits[section_id] = {"import": digest(sections[section_id]), "html": clean_section(request["html"])}
+        for section_id, html in changes.items():
+            if section_id not in sections:
+                raise ValueError("The request includes an unknown guide section.")
+            edits[section_id] = {"import": digest(sections[section_id]), "html": clean_section(html)}
     else:
         raise ValueError("Paste the publish request copied from the guide editor.")
     # Restoring content still creates a new revision. A draft prepared before

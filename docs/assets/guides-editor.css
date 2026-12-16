@@ -1,5 +1,23 @@
 .guides-editor {
-  margin-block: 0 1.4rem;
+  position: fixed;
+  inset: auto 0 .75rem;
+  z-index: 5;
+  width: min(46rem, 100% - 1.5rem);
+  margin-inline: auto;
+  max-height: 50vh;
+  overflow: auto;
+  border: 1px solid var(--edge);
+  border-radius: .65rem;
+  background: var(--surface);
+  box-shadow: 0 .4rem 1.5rem #0008;
+}
+
+html:has(.guides-editor:not([hidden])) {
+  scroll-padding-bottom: calc(var(--guide-toolbar-height, 8rem) + 1.5rem);
+}
+
+body:has(.guides-editor:not([hidden])) {
+  padding-bottom: calc(var(--guide-toolbar-height, 8rem) + 1.5rem);
 }
 
 #guides-edit {
@@ -9,19 +27,15 @@
 }
 
 #guides-editor-controls {
-  margin-top: .75rem;
-  padding: .9rem;
-  border: 1px solid var(--edge);
-  border-radius: .5rem;
-  background: var(--surface);
+  padding: .45rem .75rem;
 }
 
 .guides-editor-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: .5rem .75rem;
-  margin-block: .5rem;
+  gap: .35rem .5rem;
+  margin-block: .25rem;
 }
 
 .guides-editor :is(button, select, textarea) {
@@ -44,12 +58,17 @@
 }
 
 #guides-message {
-  margin: .6rem 0 0;
+  margin: .35rem 0 0;
   color: var(--muted);
+  font-size: .86rem;
 }
 
-.wiki-content .guides-draft {
-  outline: 1px dashed var(--aurora);
+.wiki-content [data-guides-section][contenteditable] {
+  outline: 1px dashed var(--edge);
   outline-offset: .3rem;
-  min-height: 2rem;
+  min-height: 1.5rem;
+}
+
+.wiki-content [data-guides-section][contenteditable]:focus {
+  outline-color: var(--aurora);
 }

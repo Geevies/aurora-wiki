@@ -1,35 +1,46 @@
 const editor = document.querySelector(".guides-editor");
 const get = (id) => document.getElementById(`guides-${id}`);
-const controls = get("editor-controls");
-const sections = new Map(
-  [...document.querySelectorAll("[data-guides-section]")].map((block) => [block.dataset.guidesSection, block]),
-);
-const selector = get("section");
+const sections = [...document.querySelectorAll("[data-guides-section]")];
+const originals = new Map(sections.map((block) => [block, block.innerHTML]));
 const revision = editor.dataset.guidesRevision;
 const guide = editor.dataset.guidesPage;
 const message = get("message");
 const request = get("request");
 let active;
-let original;
-let previewing = false;
 let lastSelection;
 
-for (const [id, block] of sections) {
-  selector.add(new Option(block.dataset.sectionLabel, id));
-}
+new ResizeObserver(() => {
+  document.documentElement.style.setProperty("--guide-toolbar-height", `${editor.offsetHeight}px`);
+}).observe(editor);
 
-function setEditable(editable) {
-  if (editable) {
-    active.contentEditable = "true";
-    active.setAttribute("role", "textbox");
-    active.setAttribute("aria-multiline", "true");
-    active.setAttribute("aria-label", selector.selectedOptions[0].textContent);
-  } else {
-    for (const attribute of ["contenteditable", "role", "aria-multiline", "aria-label"]) {
-      active.removeAttribute(attribute);
+function setMode(mode) {
+  const editable = mode === "edit";
+  const open = mode !== "closed";
+  for (const block of sections) {
+    if (editable) {
+      block.contentEditable = "true";
+      block.setAttribute("role", "textbox");
+      block.setAttribute("aria-multiline", "true");
+      block.setAttribute("aria-label", block.dataset.sectionLabel);
+    } else {
+      for (const attribute of ["contenteditable", "role", "aria-multiline", "aria-label"]) {
+        block.removeAttribute(attribute);
+      }
     }
   }
+  editor.hidden = !open;
+  get("edit").setAttribute("aria-expanded", String(open));
+  get("edit").textContent = open ? "Close editor" : "Edit";
   get("format").hidden = !editable;
+  get("preview").hidden = !editable;
+  get("resume").hidden = mode !== "preview";
+  if (!editable) lastSelection = null;
+}
+
+function changes() {
+  return Object.fromEntries(sections
+    .filter((block) => block.innerHTML !== originals.get(block))
+    .map((block) => [block.dataset.guidesSection, block.innerHTML]));
 }
 
 function clearRequest() {
@@ -38,49 +49,34 @@ function clearRequest() {
   request.value = "";
 }
 
-function openSection() {
-  if (active) {
-    active.replaceChildren(...original.map((node) => node.cloneNode(true)));
-    setEditable(false);
-    active.classList.remove("guides-draft");
+function resetDraft() {
+  for (const block of sections) {
+    if (block.innerHTML !== originals.get(block)) block.innerHTML = originals.get(block);
   }
-  active = sections.get(selector.value);
-  original = [...active.childNodes].map((node) => node.cloneNode(true));
-  previewing = false;
   lastSelection = null;
-  get("resume").hidden = true;
-  get("preview").hidden = false;
   clearRequest();
-  active.classList.add("guides-draft");
-  setEditable(true);
-  message.textContent = "Edit the highlighted section below.";
 }
 
 get("edit").addEventListener("click", () => {
-  const opening = controls.hidden;
-  editor.hidden = !opening;
-  controls.hidden = !opening;
-  get("edit").setAttribute("aria-expanded", String(opening));
-  if (opening) {
-    openSection();
-    selector.focus();
+  if (editor.hidden) {
+    setMode("edit");
+    message.textContent = "Click any outlined text to edit it.";
+    sections[0].focus({ preventScroll: true });
   } else {
-    get("discard").click();
-    setEditable(false);
-    active.classList.remove("guides-draft");
+    if (Object.keys(changes()).length && !confirm("Close the editor and discard this draft?")) return;
+    resetDraft();
+    get("history-panel").hidden = true;
+    get("history").setAttribute("aria-expanded", "false");
+    setMode("closed");
+    get("edit").focus();
   }
 });
-selector.addEventListener("change", () => {
-  const copy = document.createElement("div");
-  copy.append(...original.map((node) => node.cloneNode(true)));
-  if (active.innerHTML !== copy.innerHTML && !confirm("Discard this draft and switch sections?")) {
-    selector.value = active.dataset.guidesSection;
-    return;
-  }
-  openSection();
-  active.scrollIntoView({ block: "nearest" });
+get("discard").addEventListener("click", () => {
+  if (Object.keys(changes()).length && !confirm("Discard all edits in this draft?")) return;
+  resetDraft();
+  setMode("edit");
+  message.textContent = "Draft discarded.";
 });
-get("discard").addEventListener("click", openSection);
 
 document.addEventListener("selectionchange", () => {
   const selection = getSelection();
@@ -94,7 +90,7 @@ get("format").addEventListener("click", (event) => {
   const command = event.target.closest("button")?.dataset.command;
   if (!command || !lastSelection) return;
   const selection = getSelection();
-  active.focus();
+  active.focus({ preventScroll: true });
   selection.removeAllRanges();
   selection.addRange(lastSelection);
   if (command === "createLink") {
@@ -112,9 +108,13 @@ get("format").addEventListener("click", (event) => {
   }
 });
 
-for (const block of sections.values()) {
+for (const block of sections) {
+  block.addEventListener("focusin", () => {
+    if (active !== block) lastSelection = null;
+    active = block;
+  });
   block.addEventListener("paste", (event) => {
-    if (block !== active || previewing || !block.isContentEditable) return;
+    if (!block.isContentEditable) return;
     event.preventDefault();
     document.execCommand("insertText", false, event.clipboardData.getData("text/plain"));
   });
@@ -134,26 +134,26 @@ function prepare(payload, status) {
 }
 
 get("preview").addEventListener("click", () => {
-  if (active.innerHTML.length > 24000) {
-    message.textContent = "This section is too long to publish.";
+  const draft = changes();
+  const edits = Object.values(draft);
+  if (!edits.length) {
+    message.textContent = "Make an edit before previewing.";
     return;
   }
-  previewing = true;
-  setEditable(false);
-  active.classList.remove("guides-draft");
-  get("preview").hidden = true;
-  get("resume").hidden = false;
-  prepare({ section: selector.value, html: active.innerHTML }, "Previewing your draft in the wiki theme.");
+  const size = new TextEncoder().encode(JSON.stringify({ base: revision, sections: draft })).length;
+  if (edits.some((html) => html.length > 24000) || size > 48000) {
+    message.textContent = "This draft is too large. Publish a smaller set of changes.";
+    return;
+  }
+  setMode("preview");
+  prepare({ sections: draft }, "Previewing the guide with your edits.");
+  get("resume").focus();
 });
 get("resume").addEventListener("click", () => {
-  previewing = false;
-  setEditable(true);
-  active.classList.add("guides-draft");
-  get("preview").hidden = false;
-  get("resume").hidden = true;
+  setMode("edit");
   clearRequest();
-  active.focus();
-  message.textContent = "Editing draft.";
+  active?.focus({ preventScroll: true });
+  message.textContent = "Click any outlined text to edit it.";
 });
 get("copy").addEventListener("click", async () => {
   try {
@@ -169,6 +169,7 @@ get("copy").addEventListener("click", async () => {
 get("history").addEventListener("click", async () => {
   const panel = get("history-panel");
   panel.hidden = !panel.hidden;
+  get("history").setAttribute("aria-expanded", String(!panel.hidden));
   if (panel.hidden) return;
   const options = get("revisions");
   options.replaceChildren(new Option("Original imported guide", "original"));
@@ -189,9 +190,13 @@ get("history").addEventListener("click", async () => {
 });
 get("restore").addEventListener("click", () => {
   const restore = get("revisions").value;
+  if (!restore) return;
+  if (Object.keys(changes()).length && !confirm("Discard this draft and prepare the rollback?")) return;
   const label = get("revisions").selectedOptions[0].textContent;
+  resetDraft();
+  setMode("preview");
   prepare({ restore }, `Ready to restore ${label}`);
 });
-get("edit").setAttribute("aria-controls", controls.id);
+get("edit").setAttribute("aria-controls", "guides-editor-controls");
 get("edit").setAttribute("aria-expanded", "false");
 get("edit").hidden = false;
